@@ -1,0 +1,7 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-mail">
+  <title id="title-mail">邮件 / Mail</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect class="icon-accent" x="2" y="4" width="20" height="16" rx="2" />
+</svg>

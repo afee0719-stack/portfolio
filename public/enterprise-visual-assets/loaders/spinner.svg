@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-spinner">
+  <title id="title-spinner">环形旋转 / Spinner</title>
+  <circle cx="32" cy="32" r="18" opacity=".14"/><path d="M32 14a18 18 0 0 1 18 18" stroke="#1E6BFF" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 32 32" to="360 32 32" dur=".9s" repeatCount="indefinite"/></path>
+</svg>

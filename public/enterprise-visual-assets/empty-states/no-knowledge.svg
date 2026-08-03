@@ -1,0 +1,13 @@
+<!-- AFEE Enterprise Empty State System; icon geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" fill="none" role="img" aria-labelledby="title-no-knowledge">
+  <title id="title-no-knowledge">暂无知识 / No Knowledge</title>
+  <defs><linearGradient id="surface" x1="56" y1="24" x2="190" y2="150"><stop stop-color="#F8FAFD"/><stop offset="1" stop-color="#EAF1FF"/></linearGradient></defs>
+  <ellipse cx="120" cy="148" rx="57" ry="8" fill="#D9E4F5" opacity=".42"/>
+  <circle cx="120" cy="82" r="58" fill="url(#surface)" stroke="#DFE7F2"/>
+  <path d="M72 57h18M155 45h13M68 112h12M162 121h10" stroke="#B9CAE3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="75" cy="42" r="3" fill="#1E6BFF" opacity=".9"/>
+  <circle cx="170" cy="71" r="4" fill="#C7D9FF"/>
+  <rect x="164" y="101" width="8" height="8" rx="2.5" fill="#1E6BFF" opacity=".18" transform="rotate(18 168 105)"/>
+  <g transform="translate(82 44) scale(3.16)" fill="none" stroke="#172033" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path class="icon-accent" d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></g>
+</svg>

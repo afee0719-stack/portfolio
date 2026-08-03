@@ -1,0 +1,7 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-feature-flags">
+  <title id="title-feature-flags">功能开关 / Feature Flags</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <circle class="icon-accent" cx="15" cy="12" r="3" />
+  <rect width="20" height="14" x="2" y="5" rx="7" />
+</svg>

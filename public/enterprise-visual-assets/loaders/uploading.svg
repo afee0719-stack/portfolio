@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-uploading">
+  <title id="title-uploading">上传进度 / Uploading</title>
+  <path d="M19 44h-2a10 10 0 0 1 1-20 15 15 0 0 1 28-3 9 9 0 0 1 1 18h-2"/><g stroke="#1E6BFF"><path d="M32 47V27M25 34l7-7 7 7"/><animateTransform attributeName="transform" type="translate" values="0 3;0 -3;0 3" dur="1.1s" repeatCount="indefinite"/></g>
+</svg>

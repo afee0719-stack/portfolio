@@ -1,0 +1,7 @@
+<!-- AFEE Enterprise Status Badge System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-labelledby="title-draft">
+  <title id="title-draft">草稿 / Draft</title>
+  <rect x=".5" y=".5" width="159" height="43" rx="21.5" fill="#F3F5F8" stroke="#DCE2EA"/>
+  <circle cx="22" cy="22" r="5" fill="#98A2B3"/>
+  <text x="36" y="27" fill="#667085" font-family="'Noto Sans SC Thin','PingFang SC',sans-serif" font-size="14" font-weight="650">草稿</text>
+</svg>

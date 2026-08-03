@@ -1,0 +1,10 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-release-plan">
+  <title id="title-release-plan">发布计划 / Release Plan</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path class="icon-accent" d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="m9 15 2 2 4-4" />
+</svg>

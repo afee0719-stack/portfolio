@@ -1,0 +1,9 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-endpoint-management">
+  <title id="title-endpoint-management">终端管理 / Endpoint Management</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" />
+  <path d="M10 19v-3.96 3.15" />
+  <path class="icon-accent" d="M7 19h5" />
+  <rect width="6" height="10" x="16" y="12" rx="2" />
+</svg>

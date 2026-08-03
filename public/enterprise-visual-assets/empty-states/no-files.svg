@@ -1,0 +1,12 @@
+<!-- AFEE Enterprise Empty State System; icon geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" fill="none" role="img" aria-labelledby="title-no-files">
+  <title id="title-no-files">暂无文件 / No Files</title>
+  <defs><linearGradient id="surface" x1="56" y1="24" x2="190" y2="150"><stop stop-color="#F8FAFD"/><stop offset="1" stop-color="#EAF1FF"/></linearGradient></defs>
+  <ellipse cx="120" cy="148" rx="57" ry="8" fill="#D9E4F5" opacity=".42"/>
+  <circle cx="120" cy="82" r="58" fill="url(#surface)" stroke="#DFE7F2"/>
+  <path d="M72 57h18M155 45h13M68 112h12M162 121h10" stroke="#B9CAE3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="75" cy="42" r="3" fill="#1E6BFF" opacity=".9"/>
+  <circle cx="170" cy="71" r="4" fill="#C7D9FF"/>
+  <rect x="164" y="101" width="8" height="8" rx="2.5" fill="#1E6BFF" opacity=".18" transform="rotate(18 168 105)"/>
+  <g transform="translate(82 44) scale(3.16)" fill="none" stroke="#172033" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2" /></g>
+</svg>

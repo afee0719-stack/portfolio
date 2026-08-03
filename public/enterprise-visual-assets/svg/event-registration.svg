@@ -1,0 +1,8 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-event-registration">
+  <title id="title-event-registration">活动报名 / Event Registration</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  <path class="icon-accent" d="m9 14 2 2 4-4" />
+</svg>

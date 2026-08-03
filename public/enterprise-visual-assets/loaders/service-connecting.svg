@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-service-connecting">
+  <title id="title-service-connecting">服务连接 / Connecting</title>
+  <circle cx="16" cy="32" r="7"/><circle cx="48" cy="20" r="7"/><circle cx="48" cy="44" r="7"/><path d="M23 30 41 22M23 34l18 8" stroke="#1E6BFF" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="18;0" dur=".9s" repeatCount="indefinite"/></path><circle cx="16" cy="32" r="3" fill="#1E6BFF" stroke="none"><animate attributeName="opacity" values=".3;1;.3" dur="1.2s" repeatCount="indefinite"/></circle>
+</svg>

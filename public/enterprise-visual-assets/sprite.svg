@@ -1,0 +1,3620 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
+<style>.icon-accent{stroke:#1E6BFF}</style>
+  <symbol id="icon-resource-layout" viewBox="0 0 24 24">
+    <title>资源排布 / Resource Layout</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M3 15h18" />
+      <path d="M9 3v18" />
+      <path d="M15 3v18" />
+  </symbol>
+  <symbol id="icon-inventory" viewBox="0 0 24 24">
+    <title>库存管理 / Inventory</title>
+    <path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" />
+      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" />
+      <path class="icon-accent" d="M6 13h12" />
+      <path d="M6 17h12" />
+  </symbol>
+  <symbol id="icon-production-planning" viewBox="0 0 24 24">
+    <title>生产计划 / Production Planning</title>
+    <path d="M12 16h.01" />
+      <path d="M16 16h.01" />
+      <path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" />
+      <path class="icon-accent" d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-quality" viewBox="0 0 24 24">
+    <title>质量管理 / Quality</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-device-management" viewBox="0 0 24 24">
+    <title>设备管理 / Device Management</title>
+    <path d="M12 20v2" />
+      <path d="M12 2v2" />
+      <path d="M17 20v2" />
+      <path d="M17 2v2" />
+      <path d="M2 12h2" />
+      <path d="M2 17h2" />
+      <path class="icon-accent" d="M2 7h2" />
+      <path d="M20 12h2" />
+      <path d="M20 17h2" />
+      <path d="M20 7h2" />
+      <path d="M7 20v2" />
+      <path d="M7 2v2" />
+      <rect x="4" y="4" width="16" height="16" rx="2" />
+      <rect x="8" y="8" width="8" height="8" rx="1" />
+  </symbol>
+  <symbol id="icon-data-reports" viewBox="0 0 24 24">
+    <title>数据报表 / Data Reports</title>
+    <path class="icon-accent" d="M12 16v5" />
+      <path d="M16 14.639V21" />
+      <path d="M20 10.656V21" />
+      <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+      <path d="M4 18.463V21" />
+      <path d="M8 14.656V21" />
+  </symbol>
+  <symbol id="icon-warehouse-management" viewBox="0 0 24 24">
+    <title>仓储管理 / Warehouse</title>
+    <path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" />
+      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" />
+      <path class="icon-accent" d="M6 13h12" />
+      <path d="M6 17h12" />
+  </symbol>
+  <symbol id="icon-maintenance-order" viewBox="0 0 24 24">
+    <title>维保工单 / Maintenance</title>
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+  </symbol>
+  <symbol id="icon-access-control" viewBox="0 0 24 24">
+    <title>权限控制 / Access Control</title>
+    <path class="icon-accent" d="M12 13v3" />
+      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z" />
+      <circle cx="12" cy="11" r="2" />
+  </symbol>
+  <symbol id="icon-notifications" viewBox="0 0 24 24">
+    <title>消息通知 / Notifications</title>
+    <path class="icon-accent" d="M10.268 21a2 2 0 0 0 3.464 0" />
+      <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+  </symbol>
+  <symbol id="icon-global-search" viewBox="0 0 24 24">
+    <title>全局搜索 / Global Search</title>
+    <path class="icon-accent" d="m21 21-4.34-4.34" />
+      <circle cx="11" cy="11" r="8" />
+  </symbol>
+  <symbol id="icon-workflow" viewBox="0 0 24 24">
+    <title>流程 / Workflow</title>
+    <rect width="8" height="8" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M7 11v4a2 2 0 0 0 2 2h4" />
+      <rect width="8" height="8" x="13" y="13" rx="2" />
+  </symbol>
+  <symbol id="icon-ranking" viewBox="0 0 24 24">
+    <title>排行榜 / Ranking</title>
+    <path class="icon-accent" d="M5 21v-6" />
+      <path d="M12 21V9" />
+      <path d="M19 21V3" />
+  </symbol>
+  <symbol id="icon-categories" viewBox="0 0 24 24">
+    <title>分类 / Categories</title>
+    <rect class="icon-accent" width="7" height="7" x="3" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="14" rx="1" />
+      <rect width="7" height="7" x="3" y="14" rx="1" />
+  </symbol>
+  <symbol id="icon-trending-topics" viewBox="0 0 24 24">
+    <title>热门话题 / Trending Topics</title>
+    <line class="icon-accent" x1="4" x2="20" y1="9" y2="9" />
+      <line x1="4" x2="20" y1="15" y2="15" />
+      <line x1="10" x2="8" y1="3" y2="21" />
+      <line x1="16" x2="14" y1="3" y2="21" />
+  </symbol>
+  <symbol id="icon-audio-books" viewBox="0 0 24 24">
+    <title>喜马拉雅 / Audio Books</title>
+    <path d="M12 6v7" />
+      <path d="M16 8v3" />
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+      <path class="icon-accent" d="M8 8v3" />
+  </symbol>
+  <symbol id="icon-sci-fi" viewBox="0 0 24 24">
+    <title>科幻基地 / Sci-Fi</title>
+    <path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" />
+      <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" />
+      <circle class="icon-accent" cx="12" cy="12" r="3" />
+      <circle cx="19" cy="5" r="2" />
+      <circle cx="5" cy="19" r="2" />
+  </symbol>
+  <symbol id="icon-energy-music" viewBox="0 0 24 24">
+    <title>提神音乐 / Energy Music</title>
+    <path class="icon-accent" d="M2 10v3" />
+      <path d="M6 6v11" />
+      <path d="M10 3v18" />
+      <path d="M14 8v7" />
+      <path d="M18 5v13" />
+      <path d="M22 10v3" />
+  </symbol>
+  <symbol id="icon-broadcast" viewBox="0 0 24 24">
+    <title>广播 / Broadcast</title>
+    <path d="M16.247 7.761a6 6 0 0 1 0 8.478" />
+      <path d="M19.075 4.933a10 10 0 0 1 0 14.134" />
+      <path d="M4.925 19.067a10 10 0 0 1 0-14.134" />
+      <path d="M7.753 16.239a6 6 0 0 1 0-8.478" />
+      <circle class="icon-accent" cx="12" cy="12" r="2" />
+  </symbol>
+  <symbol id="icon-today-news" viewBox="0 0 24 24">
+    <title>今日热点 / Today’s News</title>
+    <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" />
+  </symbol>
+  <symbol id="icon-music-radio" viewBox="0 0 24 24">
+    <title>热歌电台 / Music Radio</title>
+    <circle cx="8" cy="18" r="4" />
+      <path class="icon-accent" d="M12 18V2l7 4" />
+  </symbol>
+  <symbol id="icon-comedy" viewBox="0 0 24 24">
+    <title>相声小品 / Comedy</title>
+    <path d="M2 10s3-3 3-8" />
+      <path d="M22 10s-3-3-3-8" />
+      <path d="M10 2c0 4.4-3.6 8-8 8" />
+      <path d="M14 2c0 4.4 3.6 8 8 8" />
+      <path d="M2 10s2 2 2 5" />
+      <path d="M22 10s-2 2-2 5" />
+      <path class="icon-accent" d="M8 15h8" />
+      <path d="M2 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1" />
+      <path d="M14 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1" />
+  </symbol>
+  <symbol id="icon-camera" viewBox="0 0 24 24">
+    <title>拍照 / Camera</title>
+    <path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+      <circle class="icon-accent" cx="12" cy="13" r="3" />
+  </symbol>
+  <symbol id="icon-word-capture" viewBox="0 0 24 24">
+    <title>取词 / Word Capture</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path class="icon-accent" d="M7 8h8" />
+      <path d="M7 12h10" />
+      <path d="M7 16h6" />
+  </symbol>
+  <symbol id="icon-dialogue" viewBox="0 0 24 24">
+    <title>对话 / Dialogue</title>
+    <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+  </symbol>
+  <symbol id="icon-interpretation" viewBox="0 0 24 24">
+    <title>同传 / Interpretation</title>
+    <path d="m5 8 6 6" />
+      <path d="m4 14 6-6 2-3" />
+      <path d="M2 5h12" />
+      <path class="icon-accent" d="M7 2h1" />
+      <path d="m22 22-5-10-5 10" />
+      <path d="M14 18h6" />
+  </symbol>
+  <symbol id="icon-dictionary-pen" viewBox="0 0 24 24">
+    <title>词典笔 / Dictionary Pen</title>
+    <path class="icon-accent" d="m9 11-6 6v3h9l3-3" />
+      <path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" />
+  </symbol>
+  <symbol id="icon-grammar-analysis" viewBox="0 0 24 24">
+    <title>句法分析 / Grammar Analysis</title>
+    <path class="icon-accent" d="M21 5H3" />
+      <path d="M10 12H3" />
+      <path d="M10 19H3" />
+      <circle cx="17" cy="15" r="3" />
+      <path d="m21 19-1.9-1.9" />
+  </symbol>
+  <symbol id="icon-check-in-circle" viewBox="0 0 24 24">
+    <title>打卡圈 / Check-in</title>
+    <path d="M 19 3 L 5 3" />
+      <path d="M 21 13 L 21 5" />
+      <path d="M 21 5 A2 2 0 0 0 19 3" />
+      <path d="M 3 19 A2 2 0 0 0 5 21" />
+      <path d="M 3 5 L 3 19" />
+      <path d="M 5 3 A2 2 0 0 0 3 5" />
+      <path d="m16 19 2 2 4-4" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path d="M5 21 L12.5 21" />
+      <path class="icon-accent" d="M8 2v3" />
+  </symbol>
+  <symbol id="icon-essay-review" viewBox="0 0 24 24">
+    <title>作文批改 / Essay Review</title>
+    <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+      <path class="icon-accent" d="M2 6h4" />
+      <path d="M2 10h4" />
+      <path d="M2 14h4" />
+      <path d="M2 18h4" />
+      <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+  </symbol>
+  <symbol id="icon-human-translation" viewBox="0 0 24 24">
+    <title>人工翻译 / Human Translation</title>
+    <path d="m5 8 6 6" />
+      <path d="m4 14 6-6 2-3" />
+      <path d="M2 5h12" />
+      <path class="icon-accent" d="M7 2h1" />
+      <path d="m22 22-5-10-5 10" />
+      <path d="M14 18h6" />
+  </symbol>
+  <symbol id="icon-more" viewBox="0 0 24 24">
+    <title>更多 / More</title>
+    <circle class="icon-accent" cx="12" cy="12" r="1" />
+      <circle cx="19" cy="12" r="1" />
+      <circle cx="5" cy="12" r="1" />
+  </symbol>
+  <symbol id="icon-shared-rent" viewBox="0 0 24 24">
+    <title>合租 / Shared Rent</title>
+    <path class="icon-accent" d="M11 20H2" />
+      <path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z" />
+      <path d="M11 4H8a2 2 0 0 0-2 2v14" />
+      <path d="M14 12h.01" />
+      <path d="M22 20h-3" />
+  </symbol>
+  <symbol id="icon-master-room" viewBox="0 0 24 24">
+    <title>主卧独卫 / Master Room</title>
+    <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
+      <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
+      <path class="icon-accent" d="M12 4v6" />
+      <path d="M2 18h20" />
+  </symbol>
+  <symbol id="icon-whole-rent" viewBox="0 0 24 24">
+    <title>整租 / Whole Rent</title>
+    <path class="icon-accent" d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+      <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+  </symbol>
+  <symbol id="icon-metro-homes" viewBox="0 0 24 24">
+    <title>地铁好房 / Metro Homes</title>
+    <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
+      <path class="icon-accent" d="m9 15-1-1" />
+      <path d="m15 15 1-1" />
+      <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
+      <path d="m8 19-2 3" />
+      <path d="m16 19 2 3" />
+  </symbol>
+  <symbol id="icon-apartment" viewBox="0 0 24 24">
+    <title>自如寓 / Apartment</title>
+    <path d="M10 12h4" />
+      <path class="icon-accent" d="M10 8h4" />
+      <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+      <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+      <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+  </symbol>
+  <symbol id="icon-inn" viewBox="0 0 24 24">
+    <title>自如驿 / Inn</title>
+    <path d="M10 22v-6.57" />
+      <path d="M12 11h.01" />
+      <path d="M12 7h.01" />
+      <path d="M14 15.43V22" />
+      <path d="M15 16a5 5 0 0 0-6 0" />
+      <path d="M16 11h.01" />
+      <path d="M16 7h.01" />
+      <path d="M8 11h.01" />
+      <path class="icon-accent" d="M8 7h.01" />
+      <rect x="4" y="2" width="16" height="20" rx="2" />
+  </symbol>
+  <symbol id="icon-short-rent" viewBox="0 0 24 24">
+    <title>短租 / Short-term Rent</title>
+    <path class="icon-accent" d="M8 2v3" />
+      <path d="M16 2v3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18" />
+      <path d="M8 13h.01" />
+      <path d="M12 13h.01" />
+      <path d="M16 13h.01" />
+      <path d="M8 17h.01" />
+      <path d="M12 17h.01" />
+      <path d="M16 17h.01" />
+  </symbol>
+  <symbol id="icon-youjia" viewBox="0 0 24 24">
+    <title>友家6.0 / Youjia 6.0</title>
+    <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" />
+      <path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" />
+      <path class="icon-accent" d="M4 18v2" />
+      <path d="M20 18v2" />
+      <path d="M12 4v9" />
+  </symbol>
+  <symbol id="icon-approval" viewBox="0 0 24 24">
+    <title>审批 / Approval</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-dashboard" viewBox="0 0 24 24">
+    <title>看板 / Dashboard</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M9 21V9" />
+  </symbol>
+  <symbol id="icon-finance" viewBox="0 0 24 24">
+    <title>财务 / Finance</title>
+    <circle cx="12" cy="12" r="10" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-projects" viewBox="0 0 24 24">
+    <title>项目 / Projects</title>
+    <path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" />
+  </symbol>
+  <symbol id="icon-warning" viewBox="0 0 24 24">
+    <title>预警 / Warning</title>
+    <path d="M7 18v-6a5 5 0 1 1 10 0v6" />
+      <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" />
+      <path d="M21 12h1" />
+      <path d="M18.5 4.5 18 5" />
+      <path class="icon-accent" d="M2 12h1" />
+      <path d="M12 2v1" />
+      <path d="m4.929 4.929.707.707" />
+      <path d="M12 12v6" />
+  </symbol>
+  <symbol id="icon-cloud-services" viewBox="0 0 24 24">
+    <title>云服务 / Cloud Services</title>
+    <path d="m10.852 19.772-.383.924" />
+      <path d="m13.148 14.228.383-.923" />
+      <path d="M13.148 19.772a3 3 0 1 0-2.296-5.544l-.383-.923" />
+      <path d="m13.53 20.696-.382-.924a3 3 0 1 1-2.296-5.544" />
+      <path d="m14.772 15.852.923-.383" />
+      <path class="icon-accent" d="m14.772 18.148.923.383" />
+      <path d="M4.2 15.1a7 7 0 1 1 9.93-9.858A7 7 0 0 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.2" />
+      <path d="m9.228 15.852-.923-.383" />
+      <path d="m9.228 18.148-.923.383" />
+  </symbol>
+  <symbol id="icon-security" viewBox="0 0 24 24">
+    <title>安全 / Security</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-ai-assistant" viewBox="0 0 24 24">
+    <title>AI助手 / AI Assistant</title>
+    <path d="M12 8V4H8" />
+      <rect width="16" height="12" x="4" y="8" rx="2" />
+      <path class="icon-accent" d="M2 14h2" />
+      <path d="M20 14h2" />
+      <path d="M15 13v2" />
+      <path d="M9 13v2" />
+  </symbol>
+  <symbol id="icon-digital-twin" viewBox="0 0 24 24">
+    <title>数字孪生 / Digital Twin</title>
+    <path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z" />
+      <path d="m7 16.5-4.74-2.85" />
+      <path d="m7 16.5 5-3" />
+      <path d="M7 16.5v5.17" />
+      <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z" />
+      <path d="m17 16.5-5-3" />
+      <path d="m17 16.5 4.74-2.85" />
+      <path d="M17 16.5v5.17" />
+      <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z" />
+      <path d="M12 8 7.26 5.15" />
+      <path d="m12 8 4.74-2.85" />
+      <path class="icon-accent" d="M12 13.5V8" />
+  </symbol>
+  <symbol id="icon-automation" viewBox="0 0 24 24">
+    <title>自动化 / Automation</title>
+    <path class="icon-accent" d="M10 2h4" />
+      <path d="M12 14v-4" />
+      <path d="M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6" />
+      <path d="M9 17H4v5" />
+  </symbol>
+  <symbol id="icon-smart-analytics" viewBox="0 0 24 24">
+    <title>智能分析 / Smart Analytics</title>
+    <path class="icon-accent" d="M3 3v16a2 2 0 0 0 2 2h16" />
+      <path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" />
+  </symbol>
+  <symbol id="icon-iot-platform" viewBox="0 0 24 24">
+    <title>物联网平台 / IoT Platform</title>
+    <rect x="16" y="16" width="6" height="6" rx="1" />
+      <rect x="2" y="16" width="6" height="6" rx="1" />
+      <rect x="9" y="2" width="6" height="6" rx="1" />
+      <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+      <path class="icon-accent" d="M12 12V8" />
+  </symbol>
+  <symbol id="icon-data-governance" viewBox="0 0 24 24">
+    <title>数据治理 / Data Governance</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5V19A9 3 0 0 0 15 21.84" />
+      <path class="icon-accent" d="M21 5V8" />
+      <path d="M21 12L18 17H22L19 22" />
+      <path d="M3 12A9 3 0 0 0 14.59 14.87" />
+  </symbol>
+  <symbol id="icon-command-center" viewBox="0 0 24 24">
+    <title>指挥中心 / Command Center</title>
+    <path d="M12 17v4" />
+      <path d="m14.305 7.53.923-.382" />
+      <path d="m15.228 4.852-.923-.383" />
+      <path d="m16.852 3.228-.383-.924" />
+      <path d="m16.852 8.772-.383.923" />
+      <path d="m19.148 3.228.383-.924" />
+      <path d="m19.53 9.696-.382-.924" />
+      <path d="m20.772 4.852.924-.383" />
+      <path d="m20.772 7.148.924.383" />
+      <path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7" />
+      <path class="icon-accent" d="M8 21h8" />
+      <circle cx="18" cy="6" r="3" />
+  </symbol>
+  <symbol id="icon-model-training" viewBox="0 0 24 24">
+    <title>模型训练 / Model Training</title>
+    <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+      <path d="M9 13a4.5 4.5 0 0 0 3-4" />
+      <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+      <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+      <path d="M6 18a4 4 0 0 1-1.967-.516" />
+      <path d="M12 13h4" />
+      <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+      <path class="icon-accent" d="M12 8h8" />
+      <path d="M16 8V5a2 2 0 0 1 2-2" />
+      <circle cx="16" cy="13" r=".5" />
+      <circle cx="18" cy="3" r=".5" />
+      <circle cx="20" cy="21" r=".5" />
+      <circle cx="20" cy="8" r=".5" />
+  </symbol>
+  <symbol id="icon-attendance" viewBox="0 0 24 24">
+    <title>考勤打卡 / Attendance</title>
+    <path class="icon-accent" d="M12 6v6l4 2" />
+      <path d="M22 12a10 10 0 1 0-11 9.95" />
+      <path d="m22 16-5.5 5.5L14 19" />
+  </symbol>
+  <symbol id="icon-work-hours" viewBox="0 0 24 24">
+    <title>工时管理 / Work Hours</title>
+    <line class="icon-accent" x1="10" x2="14" y1="2" y2="2" />
+      <line x1="12" x2="15" y1="14" y2="11" />
+      <circle cx="12" cy="14" r="8" />
+  </symbol>
+  <symbol id="icon-timesheet" viewBox="0 0 24 24">
+    <title>工时填报 / Timesheet</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <path d="m3 7 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-project-plan" viewBox="0 0 24 24">
+    <title>项目计划 / Project Plan</title>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <path d="M17 13h-6" />
+      <path d="M13 17H7" />
+      <path d="M7 13h.01" />
+      <path d="M17 17h.01" />
+  </symbol>
+  <symbol id="icon-task-tracking" viewBox="0 0 24 24">
+    <title>任务跟踪 / Task Tracking</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-milestone-plan" viewBox="0 0 24 24">
+    <title>里程碑计划 / Milestone Plan</title>
+    <path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" />
+      <circle class="icon-accent" cx="12" cy="8" r="2" />
+      <path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712" />
+  </symbol>
+  <symbol id="icon-milestone" viewBox="0 0 24 24">
+    <title>里程碑 / Milestone</title>
+    <path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" />
+  </symbol>
+  <symbol id="icon-organization" viewBox="0 0 24 24">
+    <title>组织架构 / Organization</title>
+    <rect x="16" y="16" width="6" height="6" rx="1" />
+      <rect x="2" y="16" width="6" height="6" rx="1" />
+      <rect x="9" y="2" width="6" height="6" rx="1" />
+      <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+      <path class="icon-accent" d="M12 12V8" />
+  </symbol>
+  <symbol id="icon-outbox" viewBox="0 0 24 24">
+    <title>发件箱 / Outbox</title>
+    <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+      <path class="icon-accent" d="m21.854 2.147-10.94 10.939" />
+  </symbol>
+  <symbol id="icon-overtime" viewBox="0 0 24 24">
+    <title>加班管理 / Overtime</title>
+    <path d="M12 6v6l3.644 1.822" />
+      <path class="icon-accent" d="M16 19h6" />
+      <path d="M19 16v6" />
+      <path d="M21.92 13.267a10 10 0 1 0-8.653 8.653" />
+  </symbol>
+  <symbol id="icon-payslip" viewBox="0 0 24 24">
+    <title>薪资单 / Payslip</title>
+    <path d="M13 16H8" />
+      <path class="icon-accent" d="M14 8H8" />
+      <path d="M16 12H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-accounts-payable" viewBox="0 0 24 24">
+    <title>应付管理 / Accounts Payable</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M12 18v-6" />
+      <path d="m9 15 3 3 3-3" />
+  </symbol>
+  <symbol id="icon-payment-request" viewBox="0 0 24 24">
+    <title>付款申请 / Payment Request</title>
+    <rect width="20" height="14" x="2" y="5" rx="2" />
+      <line class="icon-accent" x1="2" x2="22" y1="10" y2="10" />
+  </symbol>
+  <symbol id="icon-performance" viewBox="0 0 24 24">
+    <title>绩效考核 / Performance</title>
+    <circle class="icon-accent" cx="12" cy="12" r="10" />
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="12" cy="12" r="2" />
+  </symbol>
+  <symbol id="icon-permissions" viewBox="0 0 24 24">
+    <title>权限管理 / Permissions</title>
+    <circle class="icon-accent" cx="12" cy="16" r="1" />
+      <rect x="3" y="10" width="18" height="12" rx="2" />
+      <path d="M7 10V7a5 5 0 0 1 10 0v3" />
+  </symbol>
+  <symbol id="icon-positions" viewBox="0 0 24 24">
+    <title>职位管理 / Positions</title>
+    <path class="icon-accent" d="M12 12h.01" />
+      <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+      <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+      <rect width="20" height="14" x="2" y="6" rx="2" />
+  </symbol>
+  <symbol id="icon-confirmation" viewBox="0 0 24 24">
+    <title>转正管理 / Confirmation</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-process-management" viewBox="0 0 24 24">
+    <title>流程管理 / Process Management</title>
+    <rect width="8" height="8" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M7 11v4a2 2 0 0 0 2 2h4" />
+      <rect width="8" height="8" x="13" y="13" rx="2" />
+  </symbol>
+  <symbol id="icon-production-schedule" viewBox="0 0 24 24">
+    <title>生产排程 / Production Schedule</title>
+    <path d="m15.228 16.852-.923-.383" />
+      <path d="m15.228 19.148-.923.383" />
+      <path d="M16 2v3" />
+      <path d="m16.47 14.305.382.923" />
+      <path d="m16.852 20.772-.383.924" />
+      <path d="m19.148 15.228.383-.923" />
+      <path d="m19.53 21.696-.382-.924" />
+      <path d="m20.773 16.852.924-.383" />
+      <path d="m20.773 19.148.924.383" />
+      <path d="M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="18" cy="18" r="3" />
+  </symbol>
+  <symbol id="icon-progress" viewBox="0 0 24 24">
+    <title>进度管理 / Progress</title>
+    <path class="icon-accent" d="M6 5h12" />
+      <path d="M4 12h10" />
+      <path d="M12 19h8" />
+  </symbol>
+  <symbol id="icon-project-acceptance" viewBox="0 0 24 24">
+    <title>项目验收 / Project Acceptance</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-project-archive" viewBox="0 0 24 24">
+    <title>项目归档 / Project Archive</title>
+    <rect width="20" height="5" x="2" y="3" rx="1" />
+      <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" />
+      <path class="icon-accent" d="M10 12h4" />
+  </symbol>
+  <symbol id="icon-project-budget" viewBox="0 0 24 24">
+    <title>项目预算 / Project Budget</title>
+    <path d="M3 11h3.75a2 2 0 0 1 1.6.8l.45.6a4 4 0 0 0 6.4 0l.45-.6a2 2 0 0 1 1.6-.8H21" />
+      <path class="icon-accent" d="M3 7h18" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-project-collaboration" viewBox="0 0 24 24">
+    <title>项目协同 / Project Collaboration</title>
+    <circle cx="18" cy="18" r="3" />
+      <circle cx="6" cy="6" r="3" />
+      <path class="icon-accent" d="M6 21V9a9 9 0 0 0 9 9" />
+  </symbol>
+  <symbol id="icon-project-delivery" viewBox="0 0 24 24">
+    <title>项目交付 / Project Delivery</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16 17 2 2 4-4" />
+      <path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-project-initiation" viewBox="0 0 24 24">
+    <title>项目立项 / Project Initiation</title>
+    <path d="M12 10v6" />
+      <path class="icon-accent" d="M9 13h6" />
+      <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+  </symbol>
+  <symbol id="icon-project-management" viewBox="0 0 24 24">
+    <title>项目管理 / Project Management</title>
+    <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
+      <path class="icon-accent" d="M8 10v4" />
+      <path d="M12 10v2" />
+      <path d="M16 10v6" />
+  </symbol>
+  <symbol id="icon-project-resources" viewBox="0 0 24 24">
+    <title>项目资源 / Project Resources</title>
+    <path d="M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z" />
+      <path d="M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z" />
+      <path class="icon-accent" d="M3 5a2 2 0 0 0 2 2h3" />
+      <path d="M3 3v13a2 2 0 0 0 2 2h3" />
+  </symbol>
+  <symbol id="icon-accounts-receivable" viewBox="0 0 24 24">
+    <title>应收管理 / Accounts Receivable</title>
+    <path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17" />
+      <path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9" />
+      <path class="icon-accent" d="m2 16 6 6" />
+      <circle cx="16" cy="9" r="2.9" />
+      <circle cx="6" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-recruitment" viewBox="0 0 24 24">
+    <title>招聘管理 / Recruitment</title>
+    <circle cx="10" cy="7" r="4" />
+      <path d="M10.3 15H7a4 4 0 0 0-4 4v2" />
+      <circle cx="17" cy="17" r="3" />
+      <path class="icon-accent" d="m21 21-1.9-1.9" />
+  </symbol>
+  <symbol id="icon-requirements" viewBox="0 0 24 24">
+    <title>需求管理 / Requirements</title>
+    <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+      <path class="icon-accent" d="M9 18h6" />
+      <path d="M10 22h4" />
+  </symbol>
+  <symbol id="icon-resource-calendar" viewBox="0 0 24 24">
+    <title>资源日历 / Resource Calendar</title>
+    <path class="icon-accent" d="M12 2v2" />
+      <path d="M15.726 21.01A2 2 0 0 1 14 22H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2" />
+      <path d="M18 2v2" />
+      <path d="M2 13h2" />
+      <path d="M8 8h14" />
+      <rect x="8" y="3" width="14" height="14" rx="2" />
+  </symbol>
+  <symbol id="icon-risk-management" viewBox="0 0 24 24">
+    <title>风险管理 / Risk Management</title>
+    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+      <path class="icon-accent" d="M12 9v4" />
+      <path d="M12 17h.01" />
+  </symbol>
+  <symbol id="icon-payroll" viewBox="0 0 24 24">
+    <title>薪资管理 / Payroll</title>
+    <path d="M3 11h3.75a2 2 0 0 1 1.6.8l.45.6a4 4 0 0 0 6.4 0l.45-.6a2 2 0 0 1 1.6-.8H21" />
+      <path class="icon-accent" d="M3 7h18" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-schedule" viewBox="0 0 24 24">
+    <title>日程管理 / Schedule</title>
+    <path class="icon-accent" d="M8 2v3" />
+      <path d="M16 2v3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18" />
+      <path d="m9 15 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-settlement" viewBox="0 0 24 24">
+    <title>结算管理 / Settlement</title>
+    <path class="icon-accent" d="M12 17V7" />
+      <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-shift-management" viewBox="0 0 24 24">
+    <title>排班管理 / Shift Management</title>
+    <path d="M16 14v2.2l1.6 1" />
+      <path d="M16 2v3" />
+      <path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338" />
+      <path d="M3 9h5.859" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="16" cy="16" r="6" />
+  </symbol>
+  <symbol id="icon-social-security" viewBox="0 0 24 24">
+    <title>社保管理 / Social Security</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path d="M6.376 18.91a6 6 0 0 1 11.249.003" />
+      <circle class="icon-accent" cx="12" cy="11" r="4" />
+  </symbol>
+  <symbol id="icon-talent-pool" viewBox="0 0 24 24">
+    <title>人才库 / Talent Pool</title>
+    <circle cx="10" cy="8" r="5" />
+      <path d="M2 21a8 8 0 0 1 10.434-7.62" />
+      <circle cx="18" cy="18" r="3" />
+      <path class="icon-accent" d="m22 22-1.9-1.9" />
+  </symbol>
+  <symbol id="icon-tasks" viewBox="0 0 24 24">
+    <title>任务管理 / Tasks</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="M12 11h4" />
+      <path d="M12 16h4" />
+      <path d="M8 11h.01" />
+      <path d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-tax" viewBox="0 0 24 24">
+    <title>税务管理 / Tax</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-team-discussion" viewBox="0 0 24 24">
+    <title>团队讨论 / Team Discussion</title>
+    <path class="icon-accent" d="M18 21a8 8 0 0 0-16 0" />
+      <circle cx="10" cy="8" r="5" />
+      <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+  </symbol>
+  <symbol id="icon-todo" viewBox="0 0 24 24">
+    <title>待办事项 / To-do</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <rect x="3" y="4" width="6" height="6" rx="1" />
+  </symbol>
+  <symbol id="icon-training" viewBox="0 0 24 24">
+    <title>培训管理 / Training</title>
+    <path class="icon-accent" d="M12 5v16" />
+      <path d="m16 12 2 2 4-4" />
+      <path d="M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344" />
+  </symbol>
+  <symbol id="icon-position-transfer" viewBox="0 0 24 24">
+    <title>调岗管理 / Position Transfer</title>
+    <path d="M8 3 4 7l4 4" />
+      <path class="icon-accent" d="M4 7h16" />
+      <path d="m16 21 4-4-4-4" />
+      <path d="M20 17H4" />
+  </symbol>
+  <symbol id="icon-work-orders" viewBox="0 0 24 24">
+    <title>工单管理 / Work Orders</title>
+    <rect class="icon-accent" width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  </symbol>
+  <symbol id="icon-workload-analysis" viewBox="0 0 24 24">
+    <title>负荷分析 / Workload Analysis</title>
+    <path class="icon-accent" d="m12 14 4-4" />
+      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+  </symbol>
+  <symbol id="icon-announcements" viewBox="0 0 24 24">
+    <title>通知公告 / Announcements</title>
+    <path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+      <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+      <path class="icon-accent" d="M8 6v8" />
+  </symbol>
+  <symbol id="icon-approval-request" viewBox="0 0 24 24">
+    <title>审批申请 / Approval Request</title>
+    <path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="m14 20 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-approval-processing" viewBox="0 0 24 24">
+    <title>审批处理 / Approval Processing</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-asset-claim" viewBox="0 0 24 24">
+    <title>资产领用 / Asset Claim</title>
+    <path d="M2 21a8 8 0 0 1 13.292-6" />
+      <circle cx="10" cy="8" r="5" />
+      <path class="icon-accent" d="m16 19 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-assets" viewBox="0 0 24 24">
+    <title>资产管理 / Assets</title>
+    <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+      <path class="icon-accent" d="M12 22V12" />
+      <polyline points="3.29 7 12 12 20.71 7" />
+      <path d="m7.5 4.27 9 5.15" />
+  </symbol>
+  <symbol id="icon-asset-return" viewBox="0 0 24 24">
+    <title>资产归还 / Asset Return</title>
+    <path class="icon-accent" d="M9 14 4 9l5-5" />
+      <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" />
+  </symbol>
+  <symbol id="icon-attendance-report" viewBox="0 0 24 24">
+    <title>考勤报表 / Attendance Report</title>
+    <path d="M16 22h2a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v2.85" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M8 14v2.2l1.6 1" />
+      <circle cx="8" cy="16" r="6" />
+  </symbol>
+  <symbol id="icon-attendance-rules" viewBox="0 0 24 24">
+    <title>考勤规则 / Attendance Rules</title>
+    <path class="icon-accent" d="M8 2v3" />
+      <path d="M16 2v3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18" />
+      <path d="m9 15 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-bills" viewBox="0 0 24 24">
+    <title>票据管理 / Bills</title>
+    <path d="M13 16H8" />
+      <path class="icon-accent" d="M14 8H8" />
+      <path d="M16 12H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-budget-analysis" viewBox="0 0 24 24">
+    <title>预算分析 / Budget Analysis</title>
+    <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z" />
+      <path class="icon-accent" d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+  </symbol>
+  <symbol id="icon-budget-execution" viewBox="0 0 24 24">
+    <title>预算执行 / Budget Execution</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <path d="m3 7 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-budget" viewBox="0 0 24 24">
+    <title>预算管理 / Budget</title>
+    <circle cx="12" cy="12" r="10" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-business-travel" viewBox="0 0 24 24">
+    <title>出差管理 / Business Travel</title>
+    <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />
+  </symbol>
+  <symbol id="icon-calendar" viewBox="0 0 24 24">
+    <title>日历 / Calendar</title>
+    <path class="icon-accent" d="M8 2v3" />
+      <path d="M16 2v3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18" />
+      <path d="M8 13h.01" />
+      <path d="M12 13h.01" />
+      <path d="M16 13h.01" />
+      <path d="M8 17h.01" />
+      <path d="M12 17h.01" />
+      <path d="M16 17h.01" />
+  </symbol>
+  <symbol id="icon-change-management" viewBox="0 0 24 24">
+    <title>变更管理 / Change Management</title>
+    <path class="icon-accent" d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+      <path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z" />
+  </symbol>
+  <symbol id="icon-collections" viewBox="0 0 24 24">
+    <title>收款管理 / Collections</title>
+    <path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17" />
+      <path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9" />
+      <path class="icon-accent" d="m2 16 6 6" />
+      <circle cx="16" cy="9" r="2.9" />
+      <circle cx="6" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-contract-approval" viewBox="0 0 24 24">
+    <title>合同审批 / Contract Approval</title>
+    <path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13" />
+      <path d="M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z" />
+      <path class="icon-accent" d="M5 22h14" />
+  </symbol>
+  <symbol id="icon-contracts" viewBox="0 0 24 24">
+    <title>合同管理 / Contracts</title>
+    <path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z" />
+      <path d="M14.487 7.858A1 1 0 0 1 14 7V2" />
+      <path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516" />
+      <path class="icon-accent" d="M8 18h1" />
+  </symbol>
+  <symbol id="icon-cost-management" viewBox="0 0 24 24">
+    <title>成本管理 / Cost Management</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+      <path class="icon-accent" d="M3 12A9 3 0 0 0 21 12" />
+  </symbol>
+  <symbol id="icon-defects" viewBox="0 0 24 24">
+    <title>缺陷管理 / Defects</title>
+    <path d="M12 20v-9" />
+      <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
+      <path d="M14.12 3.88 16 2" />
+      <path d="M21 21a4 4 0 0 0-3.81-4" />
+      <path d="M21 5a4 4 0 0 1-3.55 3.97" />
+      <path d="M22 13h-4" />
+      <path d="M3 21a4 4 0 0 1 3.81-4" />
+      <path d="M3 5a4 4 0 0 0 3.55 3.97" />
+      <path class="icon-accent" d="M6 13H2" />
+      <path d="m8 2 1.88 1.88" />
+      <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />
+  </symbol>
+  <symbol id="icon-document-center" viewBox="0 0 24 24">
+    <title>文档中心 / Document Center</title>
+    <path class="icon-accent" d="M12 5v16" />
+      <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  </symbol>
+  <symbol id="icon-document-sharing" viewBox="0 0 24 24">
+    <title>文档共享 / Document Sharing</title>
+    <circle cx="18" cy="5" r="3" />
+      <circle cx="6" cy="12" r="3" />
+      <circle cx="18" cy="19" r="3" />
+      <line class="icon-accent" x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+      <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+  </symbol>
+  <symbol id="icon-warning-management" viewBox="0 0 24 24">
+    <title>预警管理 / Warning Management</title>
+    <path d="M7 18v-6a5 5 0 1 1 10 0v6" />
+      <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" />
+      <path d="M21 12h1" />
+      <path d="M18.5 4.5 18 5" />
+      <path class="icon-accent" d="M2 12h1" />
+      <path d="M12 2v1" />
+      <path d="m4.929 4.929.707.707" />
+      <path d="M12 12v6" />
+  </symbol>
+  <symbol id="icon-onboarding" viewBox="0 0 24 24">
+    <title>员工入职 / Onboarding</title>
+    <path d="M2 21a8 8 0 0 1 13.292-6" />
+      <circle cx="10" cy="8" r="5" />
+      <path class="icon-accent" d="M19 16v6" />
+      <path d="M22 19h-6" />
+  </symbol>
+  <symbol id="icon-employee-profiles" viewBox="0 0 24 24">
+    <title>员工档案 / Employee Profiles</title>
+    <path d="M16 2v2" />
+      <path d="M17.915 21a6 6 0 10-12 0" />
+      <path class="icon-accent" d="M8 2v2" />
+      <circle cx="12" cy="11" r="4" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-expense-request" viewBox="0 0 24 24">
+    <title>费用申请 / Expense Request</title>
+    <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+      <path class="icon-accent" d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+  </symbol>
+  <symbol id="icon-reimbursement" viewBox="0 0 24 24">
+    <title>费用报销 / Reimbursement</title>
+    <path class="icon-accent" d="M12 17V7" />
+      <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-outwork" viewBox="0 0 24 24">
+    <title>外出管理 / Outwork</title>
+    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+      <circle class="icon-accent" cx="12" cy="10" r="3" />
+  </symbol>
+  <symbol id="icon-file-transfer" viewBox="0 0 24 24">
+    <title>文件传输 / File Transfer</title>
+    <path d="M2 7.5V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-1.5" />
+      <path class="icon-accent" d="M2 13h10" />
+      <path d="m5 10-3 3 3 3" />
+  </symbol>
+  <symbol id="icon-financial-reports" viewBox="0 0 24 24">
+    <title>财务报表 / Financial Reports</title>
+    <path class="icon-accent" d="M12 16v5" />
+      <path d="M16 14.639V21" />
+      <path d="M20 10.656V21" />
+      <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+      <path d="M4 18.463V21" />
+      <path d="M8 14.656V21" />
+  </symbol>
+  <symbol id="icon-gantt" viewBox="0 0 24 24">
+    <title>甘特图 / Gantt</title>
+    <path class="icon-accent" d="M6 5h12" />
+      <path d="M4 12h10" />
+      <path d="M12 19h8" />
+  </symbol>
+  <symbol id="icon-work-hour-statistics" viewBox="0 0 24 24">
+    <title>工时统计 / Work-hour Statistics</title>
+    <path class="icon-accent" d="M3 3v16a2 2 0 0 0 2 2h16" />
+      <path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" />
+  </symbol>
+  <symbol id="icon-housing-fund" viewBox="0 0 24 24">
+    <title>公积金管理 / Housing Fund</title>
+    <path d="M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35" />
+      <path d="M14.8 12.4A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8" />
+      <path class="icon-accent" d="M15 18h6" />
+      <path d="M18 15v6" />
+  </symbol>
+  <symbol id="icon-inbox" viewBox="0 0 24 24">
+    <title>收件箱 / Inbox</title>
+    <polyline class="icon-accent" points="22 12 16 12 14 15 10 15 8 12 2 12" />
+      <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  </symbol>
+  <symbol id="icon-instant-messaging" viewBox="0 0 24 24">
+    <title>即时通讯 / Instant Messaging</title>
+    <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+      <path d="M12 11h.01" />
+      <path d="M16 11h.01" />
+      <path class="icon-accent" d="M8 11h.01" />
+  </symbol>
+  <symbol id="icon-invoices" viewBox="0 0 24 24">
+    <title>发票管理 / Invoices</title>
+    <path class="icon-accent" d="M12 17V7" />
+      <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-board-management" viewBox="0 0 24 24">
+    <title>看板管理 / Board Management</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M9 21V9" />
+  </symbol>
+  <symbol id="icon-knowledge-base" viewBox="0 0 24 24">
+    <title>知识库 / Knowledge Base</title>
+    <rect width="8" height="18" x="3" y="3" rx="1" />
+      <path class="icon-accent" d="M7 3v18" />
+      <path d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z" />
+  </symbol>
+  <symbol id="icon-leave" viewBox="0 0 24 24">
+    <title>请假管理 / Leave</title>
+    <path d="M16 2v3" />
+      <path d="m2 2 20 20" />
+      <path d="M21 9h-5.5" />
+      <path class="icon-accent" d="M3 9h6" />
+      <path d="M3.586 3.586A2 2 0 003 5v14a2 2 0 002 2h14a2 2 0 001.414-.586" />
+      <path d="M8.656 3H19a2 2 0 012 2v10.344" />
+  </symbol>
+  <symbol id="icon-mail" viewBox="0 0 24 24">
+    <title>邮件 / Mail</title>
+    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+      <rect class="icon-accent" x="2" y="4" width="20" height="16" rx="2" />
+  </symbol>
+  <symbol id="icon-materials" viewBox="0 0 24 24">
+    <title>物料管理 / Materials</title>
+    <path class="icon-accent" d="M12 22v-9" />
+      <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" />
+      <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" />
+      <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" />
+  </symbol>
+  <symbol id="icon-meetings" viewBox="0 0 24 24">
+    <title>会议管理 / Meetings</title>
+    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+      <circle class="icon-accent" cx="9" cy="7" r="4" />
+  </symbol>
+  <symbol id="icon-meeting-rooms" viewBox="0 0 24 24">
+    <title>会议室预订 / Meeting Rooms</title>
+    <path class="icon-accent" d="M11 20H2" />
+      <path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z" />
+      <path d="M11 4H8a2 2 0 0 0-2 2v14" />
+      <path d="M14 12h.01" />
+      <path d="M22 20h-3" />
+  </symbol>
+  <symbol id="icon-reminders" viewBox="0 0 24 24">
+    <title>消息提醒 / Reminders</title>
+    <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+      <path class="icon-accent" d="M22 8c0-2.3-.8-4.3-2-6" />
+      <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+      <path d="M4 2C2.8 3.7 2 5.7 2 8" />
+  </symbol>
+  <symbol id="icon-predictive-insights" viewBox="0 0 24 24">
+    <title>预测洞察 / Predictive Insights</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <circle cx="12" cy="12" r="3" />
+      <path class="icon-accent" d="m16 16-1.9-1.9" />
+  </symbol>
+  <symbol id="icon-recycle-bin" viewBox="0 0 24 24">
+    <title>回收站 / Recycle Bin</title>
+    <path d="M10 11v6" />
+      <path d="M14 11v6" />
+      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+      <path class="icon-accent" d="M3 6h18" />
+      <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+  </symbol>
+  <symbol id="icon-refresh" viewBox="0 0 24 24">
+    <title>刷新 / Refresh</title>
+    <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+      <path d="M21 3v5h-5" />
+      <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+      <path class="icon-accent" d="M8 16H3v5" />
+  </symbol>
+  <symbol id="icon-report-center" viewBox="0 0 24 24">
+    <title>报表中心 / Report Center</title>
+    <path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" />
+      <path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z" />
+      <path class="icon-accent" d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1" />
+  </symbol>
+  <symbol id="icon-role-permissions" viewBox="0 0 24 24">
+    <title>角色权限 / Role Permissions</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path d="M6.376 18.91a6 6 0 0 1 11.249.003" />
+      <circle class="icon-accent" cx="12" cy="11" r="4" />
+  </symbol>
+  <symbol id="icon-security-audit" viewBox="0 0 24 24">
+    <title>安全审计 / Security Audit</title>
+    <path d="m10.929 14.467-.383.924" />
+      <path class="icon-accent" d="M10.929 8.923 10.546 8" />
+      <path d="M13.225 8.923 13.608 8" />
+      <path d="m13.607 15.391-.382-.924" />
+      <path d="m14.849 10.547.923-.383" />
+      <path d="m14.849 12.843.923.383" />
+      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path d="m9.305 10.547-.923-.383" />
+      <path d="m9.305 12.843-.923.383" />
+      <circle cx="12.077" cy="11.695" r="3" />
+  </symbol>
+  <symbol id="icon-system-settings" viewBox="0 0 24 24">
+    <title>系统设置 / System Settings</title>
+    <path class="icon-accent" d="M14 17H5" />
+      <path d="M19 7h-9" />
+      <circle cx="17" cy="17" r="3" />
+      <circle cx="7" cy="7" r="3" />
+  </symbol>
+  <symbol id="icon-smart-command" viewBox="0 0 24 24">
+    <title>智能指挥 / Smart Command</title>
+    <path d="M12 17v4" />
+      <path d="m14.305 7.53.923-.382" />
+      <path d="m15.228 4.852-.923-.383" />
+      <path d="m16.852 3.228-.383-.924" />
+      <path d="m16.852 8.772-.383.923" />
+      <path d="m19.148 3.228.383-.924" />
+      <path d="m19.53 9.696-.382-.924" />
+      <path d="m20.772 4.852.924-.383" />
+      <path d="m20.772 7.148.924.383" />
+      <path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7" />
+      <path class="icon-accent" d="M8 21h8" />
+      <circle cx="18" cy="6" r="3" />
+  </symbol>
+  <symbol id="icon-data-sync" viewBox="0 0 24 24">
+    <title>数据同步 / Data Sync</title>
+    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+      <path class="icon-accent" d="M3 3v5h5" />
+      <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+      <path d="M16 16h5v5" />
+  </symbol>
+  <symbol id="icon-tags" viewBox="0 0 24 24">
+    <title>标签管理 / Tags</title>
+    <path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z" />
+      <path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193" />
+      <circle class="icon-accent" cx="10.5" cy="6.5" r=".5" fill="currentColor" />
+  </symbol>
+  <symbol id="icon-task-center" viewBox="0 0 24 24">
+    <title>任务中心 / Task Center</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <path d="m3 7 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-endpoint-management" viewBox="0 0 24 24">
+    <title>终端管理 / Endpoint Management</title>
+    <path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" />
+      <path d="M10 19v-3.96 3.15" />
+      <path class="icon-accent" d="M7 19h5" />
+      <rect width="6" height="10" x="16" y="12" rx="2" />
+  </symbol>
+  <symbol id="icon-upload" viewBox="0 0 24 24">
+    <title>上传 / Upload</title>
+    <path class="icon-accent" d="M12 13v8" />
+      <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" />
+      <path d="m8 17 4-4 4 4" />
+  </symbol>
+  <symbol id="icon-users" viewBox="0 0 24 24">
+    <title>用户管理 / Users</title>
+    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+      <circle class="icon-accent" cx="9" cy="7" r="4" />
+  </symbol>
+  <symbol id="icon-workflow-orchestration" viewBox="0 0 24 24">
+    <title>流程编排 / Workflow Orchestration</title>
+    <circle cx="12" cy="18" r="3" />
+      <circle cx="6" cy="6" r="3" />
+      <circle cx="18" cy="6" r="3" />
+      <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+      <path class="icon-accent" d="M12 12v3" />
+  </symbol>
+  <symbol id="icon-alert-center" viewBox="0 0 24 24">
+    <title>告警中心 / Alert Center</title>
+    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+      <path class="icon-accent" d="M12 9v4" />
+      <path d="M12 17h.01" />
+  </symbol>
+  <symbol id="icon-algorithm-models" viewBox="0 0 24 24">
+    <title>算法模型 / Algorithm Models</title>
+    <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+      <path d="M9 13a4.5 4.5 0 0 0 3-4" />
+      <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+      <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+      <path d="M6 18a4 4 0 0 1-1.967-.516" />
+      <path d="M12 13h4" />
+      <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+      <path class="icon-accent" d="M12 8h8" />
+      <path d="M16 8V5a2 2 0 0 1 2-2" />
+      <circle cx="16" cy="13" r=".5" />
+      <circle cx="18" cy="3" r=".5" />
+      <circle cx="20" cy="21" r=".5" />
+      <circle cx="20" cy="8" r=".5" />
+  </symbol>
+  <symbol id="icon-data-analytics" viewBox="0 0 24 24">
+    <title>数据分析 / Data Analytics</title>
+    <path class="icon-accent" d="M12 16v5" />
+      <path d="M16 14.639V21" />
+      <path d="M20 10.656V21" />
+      <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+      <path d="M4 18.463V21" />
+      <path d="M8 14.656V21" />
+  </symbol>
+  <symbol id="icon-api-integration" viewBox="0 0 24 24">
+    <title>API集成 / API Integration</title>
+    <path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" />
+      <rect class="icon-accent" x="14" y="2" width="8" height="8" rx="1" />
+  </symbol>
+  <symbol id="icon-app-center" viewBox="0 0 24 24">
+    <title>应用中心 / App Center</title>
+    <rect class="icon-accent" width="7" height="7" x="3" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="14" rx="1" />
+      <rect width="7" height="7" x="3" y="14" rx="1" />
+  </symbol>
+  <symbol id="icon-approval-workflow" viewBox="0 0 24 24">
+    <title>审批流程 / Approval Workflow</title>
+    <rect width="8" height="8" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M7 11v4a2 2 0 0 0 2 2h4" />
+      <rect width="8" height="8" x="13" y="13" rx="2" />
+  </symbol>
+  <symbol id="icon-backup-restore" viewBox="0 0 24 24">
+    <title>备份恢复 / Backup &amp; Restore</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 12a9 3 0 0 0 5 2.69" />
+      <path class="icon-accent" d="M21 9.3V5" />
+      <path d="M3 5v14a9 3 0 0 0 6.47 2.88" />
+      <path d="M12 12v4h4" />
+      <path d="M13 20a5 5 0 0 0 9-3 4.5 4.5 0 0 0-4.5-4.5c-1.33 0-2.54.54-3.41 1.41L12 16" />
+  </symbol>
+  <symbol id="icon-schedule-planning" viewBox="0 0 24 24">
+    <title>日程计划 / Schedule Planning</title>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <path d="M17 13h-6" />
+      <path d="M13 17H7" />
+      <path d="M7 13h.01" />
+      <path d="M17 17h.01" />
+  </symbol>
+  <symbol id="icon-online-chat" viewBox="0 0 24 24">
+    <title>在线沟通 / Online Chat</title>
+    <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+  </symbol>
+  <symbol id="icon-compliance" viewBox="0 0 24 24">
+    <title>合规管理 / Compliance</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-customers" viewBox="0 0 24 24">
+    <title>客户管理 / Customers</title>
+    <path d="M16 2v2" />
+      <path d="M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2" />
+      <path class="icon-accent" d="M8 2v2" />
+      <circle cx="12" cy="10" r="3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-instrument-panel" viewBox="0 0 24 24">
+    <title>仪表盘 / Dashboard</title>
+    <path class="icon-accent" d="m12 14 4-4" />
+      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+  </symbol>
+  <symbol id="icon-data-visualization" viewBox="0 0 24 24">
+    <title>数据可视化 / Data Visualization</title>
+    <path class="icon-accent" d="M12 16v5" />
+      <path d="M16 14.639V21" />
+      <path d="M20 10.656V21" />
+      <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+      <path d="M4 18.463V21" />
+      <path d="M8 14.656V21" />
+  </symbol>
+  <symbol id="icon-data-assets" viewBox="0 0 24 24">
+    <title>数据资产 / Data Assets</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+      <path class="icon-accent" d="M3 12A9 3 0 0 0 21 12" />
+  </symbol>
+  <symbol id="icon-digital-factory" viewBox="0 0 24 24">
+    <title>数字工厂 / Digital Factory</title>
+    <path d="M12 16h.01" />
+      <path d="M16 16h.01" />
+      <path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" />
+      <path class="icon-accent" d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-download" viewBox="0 0 24 24">
+    <title>下载 / Download</title>
+    <path d="M12 13v8l-4-4" />
+      <path class="icon-accent" d="m12 21 4-4" />
+      <path d="M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284" />
+  </symbol>
+  <symbol id="icon-edge-computing" viewBox="0 0 24 24">
+    <title>边缘计算 / Edge Computing</title>
+    <path d="m10.852 14.772-.383.923" />
+      <path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923" />
+      <path d="m13.148 9.228.383-.923" />
+      <path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544" />
+      <path d="m14.772 10.852.923-.383" />
+      <path d="m14.772 13.148.923.383" />
+      <path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5" />
+      <path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5" />
+      <path d="M6 18h.01" />
+      <path class="icon-accent" d="M6 6h.01" />
+      <path d="m9.228 10.852-.923-.383" />
+      <path d="m9.228 13.148-.923.383" />
+  </symbol>
+  <symbol id="icon-favorites" viewBox="0 0 24 24">
+    <title>收藏 / Favorites</title>
+    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+  </symbol>
+  <symbol id="icon-files" viewBox="0 0 24 24">
+    <title>文件管理 / Files</title>
+    <path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" />
+      <path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z" />
+      <path class="icon-accent" d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1" />
+  </symbol>
+  <symbol id="icon-filter" viewBox="0 0 24 24">
+    <title>筛选 / Filter</title>
+    <path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" />
+  </symbol>
+  <symbol id="icon-financial-settlement" viewBox="0 0 24 24">
+    <title>财务结算 / Financial Settlement</title>
+    <circle cx="12" cy="12" r="10" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-repository" viewBox="0 0 24 24">
+    <title>资料库 / Repository</title>
+    <path d="M20 5a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z" />
+      <path class="icon-accent" d="M3 8.268a2 2 0 0 0-1 1.738V19a2 2 0 0 0 2 2h11a2 2 0 0 0 1.732-1" />
+  </symbol>
+  <symbol id="icon-form-configuration" viewBox="0 0 24 24">
+    <title>表单配置 / Form Configuration</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="M12 11h4" />
+      <path d="M12 16h4" />
+      <path d="M8 11h.01" />
+      <path d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-home" viewBox="0 0 24 24">
+    <title>首页 / Home</title>
+    <path class="icon-accent" d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+      <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+  </symbol>
+  <symbol id="icon-import-export" viewBox="0 0 24 24">
+    <title>导入导出 / Import / Export</title>
+    <path d="M8 3 4 7l4 4" />
+      <path class="icon-accent" d="M4 7h16" />
+      <path d="m16 21 4-4-4-4" />
+      <path d="M20 17H4" />
+  </symbol>
+  <symbol id="icon-aiops" viewBox="0 0 24 24">
+    <title>智能运维 / AIOps</title>
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+  </symbol>
+  <symbol id="icon-kanban-view" viewBox="0 0 24 24">
+    <title>看板视图 / Kanban View</title>
+    <path class="icon-accent" d="M5 3v14" />
+      <path d="M12 3v8" />
+      <path d="M19 3v18" />
+  </symbol>
+  <symbol id="icon-knowledge-graph" viewBox="0 0 24 24">
+    <title>知识图谱 / Knowledge Graph</title>
+    <rect x="16" y="16" width="6" height="6" rx="1" />
+      <rect x="2" y="16" width="6" height="6" rx="1" />
+      <rect x="9" y="2" width="6" height="6" rx="1" />
+      <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+      <path class="icon-accent" d="M12 12V8" />
+  </symbol>
+  <symbol id="icon-locations" viewBox="0 0 24 24">
+    <title>位置区域 / Locations</title>
+    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+      <circle class="icon-accent" cx="12" cy="10" r="3" />
+  </symbol>
+  <symbol id="icon-logistics" viewBox="0 0 24 24">
+    <title>物流配送 / Logistics</title>
+    <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+      <path class="icon-accent" d="M15 18H9" />
+      <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+      <circle cx="17" cy="18" r="2" />
+      <circle cx="7" cy="18" r="2" />
+  </symbol>
+  <symbol id="icon-low-code-platform" viewBox="0 0 24 24">
+    <title>低代码平台 / Low-code Platform</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M9 21V9" />
+  </symbol>
+  <symbol id="icon-mobile" viewBox="0 0 24 24">
+    <title>移动端 / Mobile</title>
+    <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+      <path class="icon-accent" d="M12 18h.01" />
+  </symbol>
+  <symbol id="icon-module-menu" viewBox="0 0 24 24">
+    <title>模块菜单 / Module Menu</title>
+    <path d="M3 5h.01" />
+      <path d="M3 12h.01" />
+      <path d="M3 19h.01" />
+      <path class="icon-accent" d="M8 5h13" />
+      <path d="M8 12h13" />
+      <path d="M8 19h13" />
+  </symbol>
+  <symbol id="icon-monitoring" viewBox="0 0 24 24">
+    <title>运行监控 / Monitoring</title>
+    <path d="M12 17v4" />
+      <path d="M22 12.307V15a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8.693" />
+      <path class="icon-accent" d="M8 21h8" />
+      <circle cx="19" cy="6" r="3" />
+  </symbol>
+  <symbol id="icon-orders" viewBox="0 0 24 24">
+    <title>订单管理 / Orders</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16 17 2 2 4-4" />
+      <path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-new-document" viewBox="0 0 24 24">
+    <title>新建文档 / New Document</title>
+    <path d="M11.35 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5.35" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M14 19h6" />
+      <path d="M17 16v6" />
+  </symbol>
+  <symbol id="icon-edit-document" viewBox="0 0 24 24">
+    <title>编辑文档 / Edit Document</title>
+    <path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z" />
+      <path d="M14.487 7.858A1 1 0 0 1 14 7V2" />
+      <path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516" />
+      <path class="icon-accent" d="M8 18h1" />
+  </symbol>
+  <symbol id="icon-online-document" viewBox="0 0 24 24">
+    <title>在线文档 / Online Document</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M10 9H8" />
+      <path d="M16 13H8" />
+      <path d="M16 17H8" />
+  </symbol>
+  <symbol id="icon-spreadsheet" viewBox="0 0 24 24">
+    <title>电子表格 / Spreadsheet</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+      <line class="icon-accent" x1="3" x2="21" y1="9" y2="9" />
+      <line x1="3" x2="21" y1="15" y2="15" />
+      <line x1="9" x2="9" y1="9" y2="21" />
+      <line x1="15" x2="15" y1="9" y2="21" />
+  </symbol>
+  <symbol id="icon-presentation" viewBox="0 0 24 24">
+    <title>演示文稿 / Presentation</title>
+    <path class="icon-accent" d="M2 3h20" />
+      <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+      <path d="m7 21 5-5 5 5" />
+  </symbol>
+  <symbol id="icon-pdf-document" viewBox="0 0 24 24">
+    <title>PDF文档 / PDF Document</title>
+    <path d="M12 22h6a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v6" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path d="M3 16v-1.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5V16" />
+      <path class="icon-accent" d="M6 22h2" />
+      <path d="M7 14v8" />
+  </symbol>
+  <symbol id="icon-save" viewBox="0 0 24 24">
+    <title>保存 / Save</title>
+    <path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" />
+      <path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7" />
+      <path class="icon-accent" d="M7 3v4a1 1 0 0 0 1 1h7" />
+  </symbol>
+  <symbol id="icon-save-as" viewBox="0 0 24 24">
+    <title>另存为 / Save As</title>
+    <path class="icon-accent" d="M10 2v3a1 1 0 0 0 1 1h5" />
+      <path d="M18 18v-6a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v6" />
+      <path d="M18 22H4a2 2 0 0 1-2-2V6" />
+      <path d="M8 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9.172a2 2 0 0 1 1.414.586l2.828 2.828A2 2 0 0 1 22 6.828V16a2 2 0 0 1-2.01 2z" />
+  </symbol>
+  <symbol id="icon-print" viewBox="0 0 24 24">
+    <title>打印 / Print</title>
+    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+      <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" />
+      <rect class="icon-accent" x="6" y="14" width="12" height="8" rx="1" />
+  </symbol>
+  <symbol id="icon-copy" viewBox="0 0 24 24">
+    <title>复制 / Copy</title>
+    <rect class="icon-accent" width="14" height="14" x="8" y="8" rx="2" ry="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+  </symbol>
+  <symbol id="icon-paste" viewBox="0 0 24 24">
+    <title>粘贴 / Paste</title>
+    <path class="icon-accent" d="M11 14h10" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v1.344" />
+      <path d="m17 18 4-4-4-4" />
+      <path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113" />
+      <rect x="8" y="2" width="8" height="4" rx="1" />
+  </symbol>
+  <symbol id="icon-cut" viewBox="0 0 24 24">
+    <title>剪切 / Cut</title>
+    <circle cx="6" cy="6" r="3" />
+      <path class="icon-accent" d="M8.12 8.12 12 12" />
+      <path d="M20 4 8.12 15.88" />
+      <circle cx="6" cy="18" r="3" />
+      <path d="M14.8 14.8 20 20" />
+  </symbol>
+  <symbol id="icon-undo" viewBox="0 0 24 24">
+    <title>撤销 / Undo</title>
+    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+      <path class="icon-accent" d="M3 3v5h5" />
+  </symbol>
+  <symbol id="icon-redo" viewBox="0 0 24 24">
+    <title>重做 / Redo</title>
+    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+      <path class="icon-accent" d="M21 3v5h-5" />
+  </symbol>
+  <symbol id="icon-attachment" viewBox="0 0 24 24">
+    <title>附件 / Attachment</title>
+    <path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551" />
+  </symbol>
+  <symbol id="icon-add-attachment" viewBox="0 0 24 24">
+    <title>添加附件 / Add Attachment</title>
+    <path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551" />
+  </symbol>
+  <symbol id="icon-send-file" viewBox="0 0 24 24">
+    <title>文件发送 / Send File</title>
+    <path d="M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z" />
+      <path class="icon-accent" d="M6 12h16" />
+  </symbol>
+  <symbol id="icon-document-scan" viewBox="0 0 24 24">
+    <title>文档扫描 / Document Scan</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path class="icon-accent" d="M7 12h10" />
+  </symbol>
+  <symbol id="icon-text-recognition" viewBox="0 0 24 24">
+    <title>文字识别 / Text Recognition</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path class="icon-accent" d="M7 8h8" />
+      <path d="M7 12h10" />
+      <path d="M7 16h6" />
+  </symbol>
+  <symbol id="icon-voice-input" viewBox="0 0 24 24">
+    <title>语音输入 / Voice Input</title>
+    <path class="icon-accent" d="M12 19v3" />
+      <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+      <rect x="9" y="2" width="6" height="13" rx="3" />
+  </symbol>
+  <symbol id="icon-screen-recording" viewBox="0 0 24 24">
+    <title>屏幕录制 / Screen Recording</title>
+    <path d="M10.1 2.18a9.93 9.93 0 0 1 3.8 0" />
+      <path d="M17.6 3.71a9.95 9.95 0 0 1 2.69 2.7" />
+      <path d="M21.82 10.1a9.93 9.93 0 0 1 0 3.8" />
+      <path d="M20.29 17.6a9.95 9.95 0 0 1-2.7 2.69" />
+      <path d="M13.9 21.82a9.94 9.94 0 0 1-3.8 0" />
+      <path d="M6.4 20.29a9.95 9.95 0 0 1-2.69-2.7" />
+      <path d="M2.18 13.9a9.93 9.93 0 0 1 0-3.8" />
+      <path d="M3.71 6.4a9.95 9.95 0 0 1 2.7-2.69" />
+      <circle class="icon-accent" cx="12" cy="12" r="1" />
+  </symbol>
+  <symbol id="icon-calculator" viewBox="0 0 24 24">
+    <title>计算器 / Calculator</title>
+    <rect width="16" height="20" x="4" y="2" rx="2" />
+      <line x1="8" x2="16" y1="6" y2="6" />
+      <line x1="16" x2="16" y1="14" y2="18" />
+      <path d="M16 10h.01" />
+      <path d="M12 10h.01" />
+      <path class="icon-accent" d="M8 10h.01" />
+      <path d="M12 14h.01" />
+      <path d="M8 14h.01" />
+      <path d="M12 18h.01" />
+      <path d="M8 18h.01" />
+  </symbol>
+  <symbol id="icon-bookmarks" viewBox="0 0 24 24">
+    <title>书签 / Bookmarks</title>
+    <path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z" />
+  </symbol>
+  <symbol id="icon-recent-files" viewBox="0 0 24 24">
+    <title>最近文件 / Recent Files</title>
+    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+      <path class="icon-accent" d="M3 3v5h5" />
+      <path d="M12 7v5l4 2" />
+  </symbol>
+  <symbol id="icon-template-center" viewBox="0 0 24 24">
+    <title>模板中心 / Template Center</title>
+    <rect class="icon-accent" width="18" height="7" x="3" y="3" rx="1" />
+      <rect width="9" height="7" x="3" y="14" rx="1" />
+      <rect width="5" height="7" x="16" y="14" rx="1" />
+  </symbol>
+  <symbol id="icon-version-history" viewBox="0 0 24 24">
+    <title>版本历史 / Version History</title>
+    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+      <path class="icon-accent" d="M3 3v5h5" />
+      <path d="M12 7v5l4 2" />
+  </symbol>
+  <symbol id="icon-e-signature" viewBox="0 0 24 24">
+    <title>电子签名 / E-signature</title>
+    <path d="m21 17-2.156-1.868A.5.5 0 0 0 18 15.5v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1c0-2.545-3.991-3.97-8.5-4a1 1 0 0 0 0 5c4.153 0 4.745-11.295 5.708-13.5a2.5 2.5 0 1 1 3.31 3.284" />
+      <path class="icon-accent" d="M3 21h18" />
+  </symbol>
+  <symbol id="icon-batch-actions" viewBox="0 0 24 24">
+    <title>批量处理 / Batch Actions</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M21 9H3" />
+      <path d="M21 15H3" />
+  </symbol>
+  <symbol id="icon-cloud-drive" viewBox="0 0 24 24">
+    <title>云端硬盘 / Cloud Drive</title>
+    <path d="m16 6-4-4-4 4" />
+      <path class="icon-accent" d="M12 2v8" />
+      <rect width="20" height="8" x="2" y="14" rx="2" />
+      <path d="M6 18h.01" />
+      <path d="M10 18h.01" />
+  </symbol>
+  <symbol id="icon-shared-folder" viewBox="0 0 24 24">
+    <title>共享文件夹 / Shared Folder</title>
+    <path d="M2 9.35V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h7" />
+      <path class="icon-accent" d="m8 16 3-3-3-3" />
+  </symbol>
+  <symbol id="icon-desktop-shortcut" viewBox="0 0 24 24">
+    <title>桌面快捷方式 / Desktop Shortcut</title>
+    <rect x="2" y="4" width="20" height="16" rx="2" />
+      <path d="M10 4v4" />
+      <path d="M2 8h20" />
+      <path class="icon-accent" d="M6 4v4" />
+  </symbol>
+  <symbol id="icon-sticky-note" viewBox="0 0 24 24">
+    <title>便签 / Sticky Note</title>
+    <path d="M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z" />
+      <path class="icon-accent" d="M15 3v5a1 1 0 0 0 1 1h5" />
+  </symbol>
+  <symbol id="icon-meeting-invitation" viewBox="0 0 24 24">
+    <title>会议邀请 / Meeting Invitation</title>
+    <path d="M16 18h6" />
+      <path d="M16 2v3" />
+      <path d="M19 15v6" />
+      <path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+  </symbol>
+  <symbol id="icon-video-meeting" viewBox="0 0 24 24">
+    <title>视频会议 / Video Meeting</title>
+    <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+      <rect class="icon-accent" x="2" y="6" width="14" height="12" rx="2" />
+  </symbol>
+  <symbol id="icon-audio-meeting" viewBox="0 0 24 24">
+    <title>语音会议 / Audio Meeting</title>
+    <path class="icon-accent" d="M13 2a9 9 0 0 1 9 9" />
+      <path d="M13 6a5 5 0 0 1 5 5" />
+      <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+  </symbol>
+  <symbol id="icon-screen-sharing" viewBox="0 0 24 24">
+    <title>屏幕共享 / Screen Sharing</title>
+    <path d="M13 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3" />
+      <path class="icon-accent" d="M8 21h8" />
+      <path d="M12 17v4" />
+      <path d="m17 8 5-5" />
+      <path d="M17 3h5v5" />
+  </symbol>
+  <symbol id="icon-remote-assistance" viewBox="0 0 24 24">
+    <title>远程协助 / Remote Assistance</title>
+    <path d="m9 10 3-3 3 3" />
+      <path d="M12 13V7" />
+      <rect width="20" height="14" x="2" y="3" rx="2" />
+      <path d="M12 17v4" />
+      <path class="icon-accent" d="M8 21h8" />
+  </symbol>
+  <symbol id="icon-raise-hand" viewBox="0 0 24 24">
+    <title>举手发言 / Raise Hand</title>
+    <path class="icon-accent" d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2" />
+      <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" />
+      <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" />
+      <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+  </symbol>
+  <symbol id="icon-participants" viewBox="0 0 24 24">
+    <title>参会人员 / Participants</title>
+    <path class="icon-accent" d="m14.305 19.53.923-.382" />
+      <path d="m15.228 16.852-.923-.383" />
+      <path d="m16.852 15.228-.383-.923" />
+      <path d="m16.852 20.772-.383.924" />
+      <path d="m19.148 15.228.383-.923" />
+      <path d="m19.53 21.696-.382-.924" />
+      <path d="M2 21a8 8 0 0 1 10.434-7.62" />
+      <path d="m20.772 16.852.924-.383" />
+      <path d="m20.772 19.148.924.383" />
+      <circle cx="10" cy="8" r="5" />
+      <circle cx="18" cy="18" r="3" />
+  </symbol>
+  <symbol id="icon-meeting-notes" viewBox="0 0 24 24">
+    <title>会议纪要 / Meeting Notes</title>
+    <path class="icon-accent" d="M2 6h4" />
+      <path d="M2 10h4" />
+      <path d="M2 14h4" />
+      <path d="M2 18h4" />
+      <rect width="16" height="20" x="4" y="2" rx="2" />
+      <path d="M15 2v20" />
+      <path d="M15 7h5" />
+      <path d="M15 12h5" />
+      <path d="M15 17h5" />
+  </symbol>
+  <symbol id="icon-meeting-agenda" viewBox="0 0 24 24">
+    <title>会议议程 / Meeting Agenda</title>
+    <path d="M11 5h10" />
+      <path d="M11 12h10" />
+      <path d="M11 19h10" />
+      <path d="M4 4h1v5" />
+      <path class="icon-accent" d="M4 9h2" />
+      <path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" />
+  </symbol>
+  <symbol id="icon-meeting-vote" viewBox="0 0 24 24">
+    <title>会议投票 / Meeting Vote</title>
+    <path d="m9 12 2 2 4-4" />
+      <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z" />
+      <path class="icon-accent" d="M22 19H2" />
+  </symbol>
+  <symbol id="icon-online-whiteboard" viewBox="0 0 24 24">
+    <title>在线白板 / Online Whiteboard</title>
+    <path class="icon-accent" d="M2 3h20" />
+      <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+      <path d="m7 21 5-5 5 5" />
+  </symbol>
+  <symbol id="icon-comments" viewBox="0 0 24 24">
+    <title>评论消息 / Comments</title>
+    <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  </symbol>
+  <symbol id="icon-mentions" viewBox="0 0 24 24">
+    <title>提及我的 / Mentions</title>
+    <circle class="icon-accent" cx="12" cy="12" r="4" />
+      <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8" />
+  </symbol>
+  <symbol id="icon-group-chat" viewBox="0 0 24 24">
+    <title>群组会话 / Group Chat</title>
+    <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+  </symbol>
+  <symbol id="icon-direct-message" viewBox="0 0 24 24">
+    <title>私聊消息 / Direct Message</title>
+    <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+      <path class="icon-accent" d="M8 12h.01" />
+      <path d="M12 12h.01" />
+      <path d="M16 12h.01" />
+  </symbol>
+  <symbol id="icon-shared-calendar" viewBox="0 0 24 24">
+    <title>共享日历 / Shared Calendar</title>
+    <path d="M11 10v4h4" />
+      <path d="m11 14 1.535-1.605a5 5 0 018 1.5" />
+      <path d="M16 2v3" />
+      <path d="m21 18-1.535 1.605a5 5 0 01-8-1.5" />
+      <path d="M21 22v-4h-4" />
+      <path d="M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517" />
+      <path class="icon-accent" d="M3 9h4" />
+      <path d="M8 2v3" />
+  </symbol>
+  <symbol id="icon-schedule-conflict" viewBox="0 0 24 24">
+    <title>日程冲突 / Schedule Conflict</title>
+    <path d="M16 2v3" />
+      <path d="m17 16 5 5" />
+      <path d="m17 21 5-5" />
+      <path d="M21 12V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+  </symbol>
+  <symbol id="icon-focus-mode" viewBox="0 0 24 24">
+    <title>专注模式 / Focus Mode</title>
+    <circle cx="12" cy="12" r="3" />
+      <path class="icon-accent" d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  </symbol>
+  <symbol id="icon-collaboration-space" viewBox="0 0 24 24">
+    <title>协作空间 / Collaboration Space</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M9 21V9" />
+  </symbol>
+  <symbol id="icon-collaborative-tasks" viewBox="0 0 24 24">
+    <title>协作任务 / Collaborative Tasks</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <rect x="3" y="4" width="6" height="6" rx="1" />
+  </symbol>
+  <symbol id="icon-lead-management" viewBox="0 0 24 24">
+    <title>线索管理 / Lead Management</title>
+    <path d="M16 2v2" />
+      <path d="M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2" />
+      <path class="icon-accent" d="M8 2v2" />
+      <circle cx="12" cy="10" r="3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-opportunities" viewBox="0 0 24 24">
+    <title>商机管理 / Opportunities</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-customer-pool" viewBox="0 0 24 24">
+    <title>客户池 / Customer Pool</title>
+    <path class="icon-accent" d="M18 21a8 8 0 0 0-16 0" />
+      <circle cx="10" cy="8" r="5" />
+      <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+  </symbol>
+  <symbol id="icon-customer-tiers" viewBox="0 0 24 24">
+    <title>客户分级 / Customer Tiers</title>
+    <path class="icon-accent" d="M2 5h20" />
+      <path d="M6 12h12" />
+      <path d="M9 19h6" />
+  </symbol>
+  <symbol id="icon-customer-tags" viewBox="0 0 24 24">
+    <title>客户标签 / Customer Tags</title>
+    <path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z" />
+      <path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193" />
+      <circle class="icon-accent" cx="10.5" cy="6.5" r=".5" fill="currentColor" />
+  </symbol>
+  <symbol id="icon-contact-management" viewBox="0 0 24 24">
+    <title>联系人管理 / Contacts</title>
+    <path d="M16 2v2" />
+      <path d="M17.915 21a6 6 0 10-12 0" />
+      <path class="icon-accent" d="M8 2v2" />
+      <circle cx="12" cy="11" r="4" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-sales-follow-up" viewBox="0 0 24 24">
+    <title>销售跟进 / Sales Follow-up</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-sales-funnel" viewBox="0 0 24 24">
+    <title>销售漏斗 / Sales Funnel</title>
+    <path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" />
+  </symbol>
+  <symbol id="icon-sales-target" viewBox="0 0 24 24">
+    <title>销售目标 / Sales Target</title>
+    <circle class="icon-accent" cx="12" cy="12" r="10" />
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="12" cy="12" r="2" />
+  </symbol>
+  <symbol id="icon-sales-forecast" viewBox="0 0 24 24">
+    <title>销售预测 / Sales Forecast</title>
+    <path class="icon-accent" d="M3 3v16a2 2 0 0 0 2 2h16" />
+      <path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" />
+  </symbol>
+  <symbol id="icon-quotation" viewBox="0 0 24 24">
+    <title>报价单 / Quotation</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M8 13h2" />
+      <path d="M14 13h2" />
+      <path d="M8 17h2" />
+      <path d="M14 17h2" />
+  </symbol>
+  <symbol id="icon-price-book" viewBox="0 0 24 24">
+    <title>价格表 / Price Book</title>
+    <path d="M15 3v18" />
+      <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M21 9H3" />
+      <path d="M21 15H3" />
+  </symbol>
+  <symbol id="icon-contract-signing" viewBox="0 0 24 24">
+    <title>合同签署 / Contract Signing</title>
+    <path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z" />
+      <path d="M14.487 7.858A1 1 0 0 1 14 7V2" />
+      <path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516" />
+      <path class="icon-accent" d="M8 18h1" />
+  </symbol>
+  <symbol id="icon-order-review" viewBox="0 0 24 24">
+    <title>订单审核 / Order Review</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16 17 2 2 4-4" />
+      <path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-collection-plan" viewBox="0 0 24 24">
+    <title>回款计划 / Collection Plan</title>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <path d="M17 13h-6" />
+      <path d="M13 17H7" />
+      <path d="M7 13h.01" />
+      <path d="M17 17h.01" />
+  </symbol>
+  <symbol id="icon-sales-commission" viewBox="0 0 24 24">
+    <title>销售佣金 / Sales Commission</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="m15 9-6 6" />
+      <path class="icon-accent" d="M9 9h.01" />
+      <path d="M15 15h.01" />
+  </symbol>
+  <symbol id="icon-sales-territory" viewBox="0 0 24 24">
+    <title>销售区域 / Sales Territory</title>
+    <path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+      <path d="M15 5.764v15" />
+      <path class="icon-accent" d="M9 3.236v15" />
+  </symbol>
+  <symbol id="icon-visit-plan" viewBox="0 0 24 24">
+    <title>拜访计划 / Visit Plan</title>
+    <path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" />
+      <circle class="icon-accent" cx="12" cy="8" r="2" />
+      <path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712" />
+  </symbol>
+  <symbol id="icon-sales-daily" viewBox="0 0 24 24">
+    <title>销售日报 / Sales Daily</title>
+    <path class="icon-accent" d="M2 6h4" />
+      <path d="M2 10h4" />
+      <path d="M2 14h4" />
+      <path d="M2 18h4" />
+      <rect width="16" height="20" x="4" y="2" rx="2" />
+      <path d="M9.5 8h5" />
+      <path d="M9.5 12H16" />
+      <path d="M9.5 16H14" />
+  </symbol>
+  <symbol id="icon-competitors" viewBox="0 0 24 24">
+    <title>竞品管理 / Competitors</title>
+    <polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5" />
+      <line class="icon-accent" x1="13" x2="19" y1="19" y2="13" />
+      <line x1="16" x2="20" y1="16" y2="20" />
+      <line x1="19" x2="21" y1="21" y2="19" />
+      <polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5" />
+      <line x1="5" x2="9" y1="14" y2="18" />
+      <line x1="7" x2="4" y1="17" y2="20" />
+      <line x1="3" x2="5" y1="19" y2="21" />
+  </symbol>
+  <symbol id="icon-renewals" viewBox="0 0 24 24">
+    <title>续约管理 / Renewals</title>
+    <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+      <path d="M21 3v5h-5" />
+      <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+      <path class="icon-accent" d="M8 16H3v5" />
+  </symbol>
+  <symbol id="icon-customer-credit" viewBox="0 0 24 24">
+    <title>客户信用 / Customer Credit</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-customer-profile" viewBox="0 0 24 24">
+    <title>客户画像 / Customer Profile</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+      <path class="icon-accent" d="M9 9h.01" />
+      <path d="M15 9h.01" />
+  </symbol>
+  <symbol id="icon-sales-ranking" viewBox="0 0 24 24">
+    <title>销售排行 / Sales Ranking</title>
+    <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+      <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+      <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+      <path class="icon-accent" d="M4 22h16" />
+      <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+      <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+  </symbol>
+  <symbol id="icon-purchase-request" viewBox="0 0 24 24">
+    <title>采购申请 / Purchase Request</title>
+    <circle class="icon-accent" cx="8" cy="21" r="1" />
+      <circle cx="19" cy="21" r="1" />
+      <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+  </symbol>
+  <symbol id="icon-sourcing" viewBox="0 0 24 24">
+    <title>寻源管理 / Sourcing</title>
+    <path class="icon-accent" d="m21 21-4.34-4.34" />
+      <circle cx="11" cy="11" r="8" />
+  </symbol>
+  <symbol id="icon-supplier-management" viewBox="0 0 24 24">
+    <title>供应商管理 / Suppliers</title>
+    <path d="M10 12h4" />
+      <path class="icon-accent" d="M10 8h4" />
+      <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+      <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+      <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+  </symbol>
+  <symbol id="icon-supplier-evaluation" viewBox="0 0 24 24">
+    <title>供应商评估 / Supplier Evaluation</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-rfq-management" viewBox="0 0 24 24">
+    <title>询价管理 / RFQ Management</title>
+    <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+  </symbol>
+  <symbol id="icon-quote-management" viewBox="0 0 24 24">
+    <title>报价管理 / Quote Management</title>
+    <path d="M13 16H8" />
+      <path class="icon-accent" d="M14 8H8" />
+      <path d="M16 12H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-quote-comparison" viewBox="0 0 24 24">
+    <title>比价管理 / Quote Comparison</title>
+    <circle cx="18" cy="18" r="3" />
+      <circle cx="6" cy="6" r="3" />
+      <path class="icon-accent" d="M13 6h3a2 2 0 0 1 2 2v7" />
+      <path d="M11 18H8a2 2 0 0 1-2-2V9" />
+  </symbol>
+  <symbol id="icon-purchase-orders" viewBox="0 0 24 24">
+    <title>采购订单 / Purchase Orders</title>
+    <path d="M16 10a4 4 0 0 1-8 0" />
+      <path class="icon-accent" d="M3.103 6.034h17.794" />
+      <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" />
+  </symbol>
+  <symbol id="icon-purchase-contracts" viewBox="0 0 24 24">
+    <title>采购合同 / Purchase Contracts</title>
+    <path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z" />
+      <path d="M14.487 7.858A1 1 0 0 1 14 7V2" />
+      <path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516" />
+      <path class="icon-accent" d="M8 18h1" />
+  </symbol>
+  <symbol id="icon-arrival-notice" viewBox="0 0 24 24">
+    <title>到货通知 / Arrival Notice</title>
+    <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+      <path class="icon-accent" d="M15 18H9" />
+      <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+      <circle cx="17" cy="18" r="2" />
+      <circle cx="7" cy="18" r="2" />
+  </symbol>
+  <symbol id="icon-receiving" viewBox="0 0 24 24">
+    <title>收货管理 / Receiving</title>
+    <path class="icon-accent" d="M12 22v-9" />
+      <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" />
+      <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" />
+      <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" />
+  </symbol>
+  <symbol id="icon-incoming-inspection" viewBox="0 0 24 24">
+    <title>来料检验 / Incoming Inspection</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path class="icon-accent" d="M7 12h10" />
+  </symbol>
+  <symbol id="icon-putaway" viewBox="0 0 24 24">
+    <title>入库上架 / Putaway</title>
+    <path d="M12 22V12" />
+      <path class="icon-accent" d="M16 17h6" />
+      <path d="M19 14v6" />
+      <path d="M21 10.535V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.675-.955" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-picking" viewBox="0 0 24 24">
+    <title>出库拣货 / Picking</title>
+    <path class="icon-accent" d="M12 22v-9" />
+      <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" />
+      <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" />
+      <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" />
+  </symbol>
+  <symbol id="icon-stock-transfer" viewBox="0 0 24 24">
+    <title>库存调拨 / Stock Transfer</title>
+    <path d="m16 3 4 4-4 4" />
+      <path class="icon-accent" d="M20 7H4" />
+      <path d="m8 21-4-4 4-4" />
+      <path d="M4 17h16" />
+  </symbol>
+  <symbol id="icon-stocktaking" viewBox="0 0 24 24">
+    <title>库存盘点 / Stocktaking</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="M12 11h4" />
+      <path d="M12 16h4" />
+      <path d="M8 11h.01" />
+      <path d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-stock-warning" viewBox="0 0 24 24">
+    <title>库存预警 / Stock Warning</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="M20.27 18.27 22 20" />
+      <path d="M21 10.498V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.98-.559" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+      <circle cx="18.5" cy="16.5" r="2.5" />
+  </symbol>
+  <symbol id="icon-batch-traceability" viewBox="0 0 24 24">
+    <title>批次追溯 / Batch Traceability</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-logistics-tracking" viewBox="0 0 24 24">
+    <title>物流跟踪 / Logistics Tracking</title>
+    <path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" />
+      <circle class="icon-accent" cx="12" cy="8" r="2" />
+      <path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712" />
+  </symbol>
+  <symbol id="icon-purchase-returns" viewBox="0 0 24 24">
+    <title>采购退货 / Purchase Returns</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16.5 14.5 5 5" />
+      <path d="m16.5 19.5 5-5" />
+      <path d="M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-purchase-cost" viewBox="0 0 24 24">
+    <title>采购成本 / Purchase Cost</title>
+    <rect width="16" height="20" x="4" y="2" rx="2" />
+      <line x1="8" x2="16" y1="6" y2="6" />
+      <line x1="16" x2="16" y1="14" y2="18" />
+      <path d="M16 10h.01" />
+      <path d="M12 10h.01" />
+      <path class="icon-accent" d="M8 10h.01" />
+      <path d="M12 14h.01" />
+      <path d="M8 14h.01" />
+      <path d="M12 18h.01" />
+      <path d="M8 18h.01" />
+  </symbol>
+  <symbol id="icon-warehouse-operations" viewBox="0 0 24 24">
+    <title>仓库作业 / Warehouse Operations</title>
+    <path class="icon-accent" d="M12 22v-9" />
+      <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" />
+      <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" />
+      <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" />
+  </symbol>
+  <symbol id="icon-material-coding" viewBox="0 0 24 24">
+    <title>物料编码 / Material Coding</title>
+    <path class="icon-accent" d="M3 5v14" />
+      <path d="M8 5v14" />
+      <path d="M12 5v14" />
+      <path d="M17 5v14" />
+      <path d="M21 5v14" />
+  </symbol>
+  <symbol id="icon-bill-of-materials" viewBox="0 0 24 24">
+    <title>物料清单 / Bill of Materials</title>
+    <path class="icon-accent" d="M8 5h13" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="M3 10a2 2 0 0 0 2 2h3" />
+      <path d="M3 5v12a2 2 0 0 0 2 2h3" />
+  </symbol>
+  <symbol id="icon-ticket-intake" viewBox="0 0 24 24">
+    <title>工单受理 / Ticket Intake</title>
+    <polyline class="icon-accent" points="22 12 16 12 14 15 10 15 8 12 2 12" />
+      <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  </symbol>
+  <symbol id="icon-service-queue" viewBox="0 0 24 24">
+    <title>服务队列 / Service Queue</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M21 9H3" />
+      <path d="M21 15H3" />
+  </symbol>
+  <symbol id="icon-sla-management" viewBox="0 0 24 24">
+    <title>SLA管理 / SLA Management</title>
+    <line class="icon-accent" x1="10" x2="14" y1="2" y2="2" />
+      <line x1="12" x2="15" y1="14" y2="11" />
+      <circle cx="12" cy="14" r="8" />
+  </symbol>
+  <symbol id="icon-smart-assignment" viewBox="0 0 24 24">
+    <title>智能分派 / Smart Assignment</title>
+    <path d="m18 14 4 4-4 4" />
+      <path class="icon-accent" d="m18 2 4 4-4 4" />
+      <path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" />
+      <path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" />
+      <path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" />
+  </symbol>
+  <symbol id="icon-ticket-escalation" viewBox="0 0 24 24">
+    <title>工单升级 / Ticket Escalation</title>
+    <circle cx="12" cy="12" r="10" />
+      <path d="m16 12-4-4-4 4" />
+      <path class="icon-accent" d="M12 16V8" />
+  </symbol>
+  <symbol id="icon-service-follow-up" viewBox="0 0 24 24">
+    <title>服务跟进 / Service Follow-up</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-knowledge-suggestions" viewBox="0 0 24 24">
+    <title>知识推荐 / Knowledge Suggestions</title>
+    <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+      <path class="icon-accent" d="M9 18h6" />
+      <path d="M10 22h4" />
+  </symbol>
+  <symbol id="icon-bot-support" viewBox="0 0 24 24">
+    <title>机器人客服 / Bot Support</title>
+    <path d="M12 8V4H8" />
+      <rect width="16" height="12" x="4" y="8" rx="2" />
+      <path class="icon-accent" d="M2 14h2" />
+      <path d="M20 14h2" />
+      <path d="M15 13v2" />
+      <path d="M9 13v2" />
+  </symbol>
+  <symbol id="icon-human-support" viewBox="0 0 24 24">
+    <title>人工客服 / Human Support</title>
+    <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" />
+      <path class="icon-accent" d="M21 16v2a4 4 0 0 1-4 4h-5" />
+  </symbol>
+  <symbol id="icon-call-center" viewBox="0 0 24 24">
+    <title>呼叫中心 / Call Center</title>
+    <path class="icon-accent" d="M13 2a9 9 0 0 1 9 9" />
+      <path d="M13 6a5 5 0 0 1 5 5" />
+      <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+  </symbol>
+  <symbol id="icon-online-support" viewBox="0 0 24 24">
+    <title>在线客服 / Online Support</title>
+    <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+  </symbol>
+  <symbol id="icon-voice-of-customer" viewBox="0 0 24 24">
+    <title>客户之声 / Voice of Customer</title>
+    <path class="icon-accent" d="M2 10v3" />
+      <path d="M6 6v11" />
+      <path d="M10 3v18" />
+      <path d="M14 8v7" />
+      <path d="M18 5v13" />
+      <path d="M22 10v3" />
+  </symbol>
+  <symbol id="icon-satisfaction" viewBox="0 0 24 24">
+    <title>满意度评价 / Satisfaction</title>
+    <circle cx="12" cy="12" r="10" />
+      <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+      <line class="icon-accent" x1="9" x2="9.01" y1="9" y2="9" />
+      <line x1="15" x2="15.01" y1="9" y2="9" />
+  </symbol>
+  <symbol id="icon-complaints" viewBox="0 0 24 24">
+    <title>投诉管理 / Complaints</title>
+    <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+      <path d="M12 15h.01" />
+      <path class="icon-accent" d="M12 7v4" />
+  </symbol>
+  <symbol id="icon-refunds" viewBox="0 0 24 24">
+    <title>退款处理 / Refunds</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-returns-exchanges" viewBox="0 0 24 24">
+    <title>退换货 / Returns &amp; Exchanges</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16.5 14.5 5 5" />
+      <path d="m16.5 19.5 5-5" />
+      <path d="M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-repair-service" viewBox="0 0 24 24">
+    <title>返修管理 / Repair Service</title>
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+  </symbol>
+  <symbol id="icon-remote-support" viewBox="0 0 24 24">
+    <title>远程支持 / Remote Support</title>
+    <path d="M13 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3" />
+      <path class="icon-accent" d="M8 21h8" />
+      <path d="M12 17v4" />
+      <path d="m17 8 5-5" />
+      <path d="M17 3h5v5" />
+  </symbol>
+  <symbol id="icon-service-report" viewBox="0 0 24 24">
+    <title>服务报告 / Service Report</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M8 18v-1" />
+      <path d="M12 18v-6" />
+      <path d="M16 18v-3" />
+  </symbol>
+  <symbol id="icon-blacklist" viewBox="0 0 24 24">
+    <title>黑名单管理 / Blacklist</title>
+    <circle class="icon-accent" cx="12" cy="12" r="10" />
+      <path d="M4.929 4.929 19.07 19.071" />
+  </symbol>
+  <symbol id="icon-visitor-management" viewBox="0 0 24 24">
+    <title>访客管理 / Visitor Management</title>
+    <path d="M16 2v2" />
+      <path d="M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2" />
+      <path class="icon-accent" d="M8 2v2" />
+      <circle cx="12" cy="10" r="3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-vehicle-management" viewBox="0 0 24 24">
+    <title>车辆管理 / Vehicle Management</title>
+    <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+      <path d="M7 14h.01" />
+      <path d="M17 14h.01" />
+      <rect width="18" height="8" x="3" y="10" rx="2" />
+      <path class="icon-accent" d="M5 18v2" />
+      <path d="M19 18v2" />
+  </symbol>
+  <symbol id="icon-parking-management" viewBox="0 0 24 24">
+    <title>停车管理 / Parking</title>
+    <circle class="icon-accent" cx="12" cy="12" r="10" />
+      <path d="M9 17V7h4a3 3 0 0 1 0 6H9" />
+  </symbol>
+  <symbol id="icon-access-management" viewBox="0 0 24 24">
+    <title>门禁管理 / Access Management</title>
+    <path d="M10 12h.01" />
+      <path d="M18 20V6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14" />
+      <path class="icon-accent" d="M2 20h20" />
+  </symbol>
+  <symbol id="icon-desk-booking" viewBox="0 0 24 24">
+    <title>工位预订 / Desk Booking</title>
+    <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" />
+      <path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" />
+      <path class="icon-accent" d="M5 18v2" />
+      <path d="M19 18v2" />
+  </symbol>
+  <symbol id="icon-room-schedule" viewBox="0 0 24 24">
+    <title>会议室排期 / Room Schedule</title>
+    <path class="icon-accent" d="M8 2v3" />
+      <path d="M16 2v3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18" />
+      <path d="M8 13h.01" />
+      <path d="M12 13h.01" />
+      <path d="M16 13h.01" />
+      <path d="M8 17h.01" />
+      <path d="M12 17h.01" />
+      <path d="M16 17h.01" />
+  </symbol>
+  <symbol id="icon-office-supplies" viewBox="0 0 24 24">
+    <title>办公用品 / Office Supplies</title>
+    <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+      <path class="icon-accent" d="M12 22V12" />
+      <polyline points="3.29 7 12 12 20.71 7" />
+      <path d="m7.5 4.27 9 5.15" />
+  </symbol>
+  <symbol id="icon-seal-management" viewBox="0 0 24 24">
+    <title>印章管理 / Seal Management</title>
+    <path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13" />
+      <path d="M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z" />
+      <path class="icon-accent" d="M5 22h14" />
+  </symbol>
+  <symbol id="icon-certificate-management" viewBox="0 0 24 24">
+    <title>证照管理 / Certificate Management</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-duty-roster" viewBox="0 0 24 24">
+    <title>值班管理 / Duty Roster</title>
+    <path d="M16 14v2.2l1.6 1" />
+      <path d="M16 2v3" />
+      <path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338" />
+      <path d="M3 9h5.859" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="16" cy="16" r="6" />
+  </symbol>
+  <symbol id="icon-canteen" viewBox="0 0 24 24">
+    <title>食堂管理 / Canteen</title>
+    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+      <path class="icon-accent" d="M7 2v20" />
+      <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+  </symbol>
+  <symbol id="icon-shuttle-bus" viewBox="0 0 24 24">
+    <title>班车管理 / Shuttle Bus</title>
+    <path d="M4 6 2 7" />
+      <path class="icon-accent" d="M10 6h4" />
+      <path d="m22 7-2-1" />
+      <rect width="16" height="16" x="4" y="3" rx="2" />
+      <path d="M4 11h16" />
+      <path d="M8 15h.01" />
+      <path d="M16 15h.01" />
+      <path d="M6 19v2" />
+      <path d="M18 21v-2" />
+  </symbol>
+  <symbol id="icon-cleaning" viewBox="0 0 24 24">
+    <title>保洁管理 / Cleaning</title>
+    <path class="icon-accent" d="M3 3h.01" />
+      <path d="M7 5h.01" />
+      <path d="M11 7h.01" />
+      <path d="M3 7h.01" />
+      <path d="M7 9h.01" />
+      <path d="M3 11h.01" />
+      <rect width="4" height="4" x="15" y="5" />
+      <path d="m19 9 2 2v10c0 .6-.4 1-1 1h-6c-.6 0-1-.4-1-1V11l2-2" />
+      <path d="m13 14 8-2" />
+      <path d="m13 19 8-2" />
+  </symbol>
+  <symbol id="icon-repair-request" viewBox="0 0 24 24">
+    <title>报修管理 / Repair Request</title>
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+  </symbol>
+  <symbol id="icon-energy-management" viewBox="0 0 24 24">
+    <title>能耗管理 / Energy Management</title>
+    <path class="icon-accent" d="m12 14 4-4" />
+      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+  </symbol>
+  <symbol id="icon-security-patrol" viewBox="0 0 24 24">
+    <title>安保巡检 / Security Patrol</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-cctv-monitoring" viewBox="0 0 24 24">
+    <title>视频监控 / CCTV Monitoring</title>
+    <path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97" />
+      <path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z" />
+      <path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15" />
+      <path class="icon-accent" d="M2 21v-4" />
+      <path d="M7 9h.01" />
+  </symbol>
+  <symbol id="icon-campus-map" viewBox="0 0 24 24">
+    <title>园区地图 / Campus Map</title>
+    <path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+      <path d="M15 5.764v15" />
+      <path class="icon-accent" d="M9 3.236v15" />
+  </symbol>
+  <symbol id="icon-asset-inventory" viewBox="0 0 24 24">
+    <title>资产盘点 / Asset Inventory</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="M12 11h4" />
+      <path d="M12 16h4" />
+      <path d="M8 11h.01" />
+      <path d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-bulletin-board" viewBox="0 0 24 24">
+    <title>公告栏 / Bulletin Board</title>
+    <rect width="7" height="7" x="3" y="3" rx="1" />
+      <rect width="7" height="7" x="3" y="14" rx="1" />
+      <path class="icon-accent" d="M14 4h7" />
+      <path d="M14 9h7" />
+      <path d="M14 15h7" />
+      <path d="M14 20h7" />
+  </symbol>
+  <symbol id="icon-requirement-pool" viewBox="0 0 24 24">
+    <title>需求池 / Requirement Pool</title>
+    <polyline class="icon-accent" points="22 12 16 12 14 15 10 15 8 12 2 12" />
+      <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  </symbol>
+  <symbol id="icon-iteration-plan" viewBox="0 0 24 24">
+    <title>迭代计划 / Iteration Plan</title>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <path d="M17 13h-6" />
+      <path d="M13 17H7" />
+      <path d="M7 13h.01" />
+      <path d="M17 17h.01" />
+  </symbol>
+  <symbol id="icon-sprint" viewBox="0 0 24 24">
+    <title>敏捷冲刺 / Sprint</title>
+    <path class="icon-accent" d="m12 14 4-4" />
+      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+  </symbol>
+  <symbol id="icon-development-tasks" viewBox="0 0 24 24">
+    <title>研发任务 / Development Tasks</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <rect x="3" y="4" width="6" height="6" rx="1" />
+  </symbol>
+  <symbol id="icon-code-repository" viewBox="0 0 24 24">
+    <title>代码仓库 / Code Repository</title>
+    <path class="icon-accent" d="M15 6a9 9 0 0 0-9 9V3" />
+      <circle cx="18" cy="6" r="3" />
+      <circle cx="6" cy="18" r="3" />
+  </symbol>
+  <symbol id="icon-branch-management" viewBox="0 0 24 24">
+    <title>分支管理 / Branch Management</title>
+    <circle cx="12" cy="18" r="3" />
+      <circle cx="6" cy="6" r="3" />
+      <circle cx="18" cy="6" r="3" />
+      <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+      <path class="icon-accent" d="M12 12v3" />
+  </symbol>
+  <symbol id="icon-merge-request" viewBox="0 0 24 24">
+    <title>合并请求 / Merge Request</title>
+    <circle cx="18" cy="18" r="3" />
+      <circle cx="6" cy="6" r="3" />
+      <path d="M13 6h3a2 2 0 0 1 2 2v7" />
+      <line class="icon-accent" x1="6" x2="6" y1="9" y2="21" />
+  </symbol>
+  <symbol id="icon-code-review" viewBox="0 0 24 24">
+    <title>代码评审 / Code Review</title>
+    <path d="m13 13.5 2-2.5-2-2.5" />
+      <path class="icon-accent" d="m21 21-4.3-4.3" />
+      <path d="M9 8.5 7 11l2 2.5" />
+      <circle cx="11" cy="11" r="8" />
+  </symbol>
+  <symbol id="icon-test-cases" viewBox="0 0 24 24">
+    <title>测试用例 / Test Cases</title>
+    <path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+      <path d="M6.453 15h11.094" />
+      <path class="icon-accent" d="M8.5 2h7" />
+  </symbol>
+  <symbol id="icon-test-execution" viewBox="0 0 24 24">
+    <title>测试执行 / Test Execution</title>
+    <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+  </symbol>
+  <symbol id="icon-bug-tracking" viewBox="0 0 24 24">
+    <title>缺陷跟踪 / Bug Tracking</title>
+    <path d="M12 20v-9" />
+      <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" />
+      <path d="M14.12 3.88 16 2" />
+      <path d="M21 21a4 4 0 0 0-3.81-4" />
+      <path d="M21 5a4 4 0 0 1-3.55 3.97" />
+      <path d="M22 13h-4" />
+      <path d="M3 21a4 4 0 0 1 3.81-4" />
+      <path d="M3 5a4 4 0 0 0 3.55 3.97" />
+      <path class="icon-accent" d="M6 13H2" />
+      <path d="m8 2 1.88 1.88" />
+      <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />
+  </symbol>
+  <symbol id="icon-release-plan" viewBox="0 0 24 24">
+    <title>发布计划 / Release Plan</title>
+    <path class="icon-accent" d="M8 2v3" />
+      <path d="M16 2v3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18" />
+      <path d="m9 15 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-release" viewBox="0 0 24 24">
+    <title>版本发布 / Release</title>
+    <path class="icon-accent" d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" />
+      <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" />
+      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+  </symbol>
+  <symbol id="icon-continuous-integration" viewBox="0 0 24 24">
+    <title>持续集成 / Continuous Integration</title>
+    <rect width="8" height="8" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M7 11v4a2 2 0 0 0 2 2h4" />
+      <rect width="8" height="8" x="13" y="13" rx="2" />
+  </symbol>
+  <symbol id="icon-automated-deployment" viewBox="0 0 24 24">
+    <title>自动部署 / Automated Deployment</title>
+    <path class="icon-accent" d="M12 13v8" />
+      <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" />
+      <path d="m8 17 4-4 4 4" />
+  </symbol>
+  <symbol id="icon-environment-management" viewBox="0 0 24 24">
+    <title>环境管理 / Environment Management</title>
+    <path d="m10.852 14.772-.383.923" />
+      <path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923" />
+      <path d="m13.148 9.228.383-.923" />
+      <path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544" />
+      <path d="m14.772 10.852.923-.383" />
+      <path d="m14.772 13.148.923.383" />
+      <path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5" />
+      <path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5" />
+      <path d="M6 18h.01" />
+      <path class="icon-accent" d="M6 6h.01" />
+      <path d="m9.228 10.852-.923-.383" />
+      <path d="m9.228 13.148-.923.383" />
+  </symbol>
+  <symbol id="icon-service-catalog" viewBox="0 0 24 24">
+    <title>服务目录 / Service Catalog</title>
+    <path d="m16 6 4 14" />
+      <path d="M12 6v14" />
+      <path class="icon-accent" d="M8 8v12" />
+      <path d="M4 4v16" />
+  </symbol>
+  <symbol id="icon-api-documentation" viewBox="0 0 24 24">
+    <title>API文档 / API Documentation</title>
+    <path d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="m5 16-3 3 3 3" />
+      <path d="m9 22 3-3-3-3" />
+  </symbol>
+  <symbol id="icon-log-search" viewBox="0 0 24 24">
+    <title>日志查询 / Log Search</title>
+    <path d="M15 12h-5" />
+      <path class="icon-accent" d="M15 8h-5" />
+      <path d="M19 17V5a2 2 0 0 0-2-2H4" />
+      <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" />
+  </symbol>
+  <symbol id="icon-performance-monitoring" viewBox="0 0 24 24">
+    <title>性能监控 / Performance Monitoring</title>
+    <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" />
+  </symbol>
+  <symbol id="icon-incidents" viewBox="0 0 24 24">
+    <title>故障事件 / Incidents</title>
+    <path d="M7 18v-6a5 5 0 1 1 10 0v6" />
+      <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" />
+      <path d="M21 12h1" />
+      <path d="M18.5 4.5 18 5" />
+      <path class="icon-accent" d="M2 12h1" />
+      <path d="M12 2v1" />
+      <path d="m4.929 4.929.707.707" />
+      <path d="M12 12v6" />
+  </symbol>
+  <symbol id="icon-on-call-response" viewBox="0 0 24 24">
+    <title>值班响应 / On-call Response</title>
+    <path class="icon-accent" d="M13 2a9 9 0 0 1 9 9" />
+      <path d="M13 6a5 5 0 0 1 5 5" />
+      <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+  </symbol>
+  <symbol id="icon-rollback" viewBox="0 0 24 24">
+    <title>版本回滚 / Rollback</title>
+    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+      <path class="icon-accent" d="M3 3v5h5" />
+  </symbol>
+  <symbol id="icon-feature-flags" viewBox="0 0 24 24">
+    <title>功能开关 / Feature Flags</title>
+    <circle class="icon-accent" cx="15" cy="12" r="3" />
+      <rect width="20" height="14" x="2" y="5" rx="7" />
+  </symbol>
+  <symbol id="icon-policy-center" viewBox="0 0 24 24">
+    <title>制度中心 / Policy Center</title>
+    <path class="icon-accent" d="M18 6V4a2 2 0 1 0-4 0v2" />
+      <path d="M20 15v6a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H10" />
+      <rect x="12" y="6" width="8" height="5" rx="1" />
+  </symbol>
+  <symbol id="icon-compliance-check" viewBox="0 0 24 24">
+    <title>合规检查 / Compliance Check</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-risk-identification" viewBox="0 0 24 24">
+    <title>风险识别 / Risk Identification</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <circle cx="12" cy="12" r="3" />
+      <path class="icon-accent" d="m16 16-1.9-1.9" />
+  </symbol>
+  <symbol id="icon-risk-assessment" viewBox="0 0 24 24">
+    <title>风险评估 / Risk Assessment</title>
+    <path class="icon-accent" d="m12 14 4-4" />
+      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+  </symbol>
+  <symbol id="icon-risk-matrix" viewBox="0 0 24 24">
+    <title>风险矩阵 / Risk Matrix</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M3 15h18" />
+      <path d="M9 3v18" />
+      <path d="M15 3v18" />
+  </symbol>
+  <symbol id="icon-internal-control" viewBox="0 0 24 24">
+    <title>内部控制 / Internal Control</title>
+    <path d="m10.929 14.467-.383.924" />
+      <path class="icon-accent" d="M10.929 8.923 10.546 8" />
+      <path d="M13.225 8.923 13.608 8" />
+      <path d="m13.607 15.391-.382-.924" />
+      <path d="m14.849 10.547.923-.383" />
+      <path d="m14.849 12.843.923.383" />
+      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path d="m9.305 10.547-.923-.383" />
+      <path d="m9.305 12.843-.923.383" />
+      <circle cx="12.077" cy="11.695" r="3" />
+  </symbol>
+  <symbol id="icon-audit-plan" viewBox="0 0 24 24">
+    <title>审计计划 / Audit Plan</title>
+    <path d="M16 2v3" />
+      <path d="M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25" />
+      <path d="m22 21-1.875-1.875" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="18" cy="17" r="3" />
+  </symbol>
+  <symbol id="icon-audit-evidence" viewBox="0 0 24 24">
+    <title>审计证据 / Audit Evidence</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <circle cx="11.5" cy="14.5" r="2.5" />
+      <path class="icon-accent" d="M13.3 16.3 15 18" />
+  </symbol>
+  <symbol id="icon-audit-remediation" viewBox="0 0 24 24">
+    <title>审计整改 / Audit Remediation</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-contract-risk" viewBox="0 0 24 24">
+    <title>合同风险 / Contract Risk</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path class="icon-accent" d="M12 9v4" />
+      <path d="M12 17h.01" />
+  </symbol>
+  <symbol id="icon-supplier-risk" viewBox="0 0 24 24">
+    <title>供应商风险 / Supplier Risk</title>
+    <path d="M10 12h4" />
+      <path class="icon-accent" d="M10 8h4" />
+      <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+      <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+      <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+  </symbol>
+  <symbol id="icon-credit-review" viewBox="0 0 24 24">
+    <title>客户信用审核 / Credit Review</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path d="M6.376 18.91a6 6 0 0 1 11.249.003" />
+      <circle class="icon-accent" cx="12" cy="11" r="4" />
+  </symbol>
+  <symbol id="icon-fraud-detection" viewBox="0 0 24 24">
+    <title>反欺诈 / Fraud Detection</title>
+    <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" />
+      <path d="M14 13.12c0 2.38 0 6.38-1 8.88" />
+      <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" />
+      <path d="M2 12a10 10 0 0 1 18-6" />
+      <path class="icon-accent" d="M2 16h.01" />
+      <path d="M21.8 16c.2-2 .131-5.354 0-6" />
+      <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" />
+      <path d="M8.65 22c.21-.66.45-1.32.57-2" />
+      <path d="M9 6.8a6 6 0 0 1 9 5.2v2" />
+  </symbol>
+  <symbol id="icon-aml" viewBox="0 0 24 24">
+    <title>反洗钱 / AML</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-data-privacy" viewBox="0 0 24 24">
+    <title>数据隐私 / Data Privacy</title>
+    <path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" />
+      <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" />
+      <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" />
+      <path class="icon-accent" d="m2 2 20 20" />
+  </symbol>
+  <symbol id="icon-data-masking" viewBox="0 0 24 24">
+    <title>数据脱敏 / Data Masking</title>
+    <path class="icon-accent" d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <circle cx="12" cy="12" r="1" />
+      <path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0" />
+  </symbol>
+  <symbol id="icon-key-management" viewBox="0 0 24 24">
+    <title>密钥管理 / Key Management</title>
+    <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+      <circle class="icon-accent" cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+  </symbol>
+  <symbol id="icon-access-review" viewBox="0 0 24 24">
+    <title>访问复核 / Access Review</title>
+    <path d="M2 21a8 8 0 0 1 13.292-6" />
+      <circle cx="10" cy="8" r="5" />
+      <path class="icon-accent" d="m16 19 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-security-incidents" viewBox="0 0 24 24">
+    <title>安全事件 / Security Incidents</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="M12 8v4" />
+      <path d="M12 16h.01" />
+  </symbol>
+  <symbol id="icon-emergency-response" viewBox="0 0 24 24">
+    <title>应急响应 / Emergency Response</title>
+    <path d="M7 18v-6a5 5 0 1 1 10 0v6" />
+      <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" />
+      <path d="M21 12h1" />
+      <path d="M18.5 4.5 18 5" />
+      <path class="icon-accent" d="M2 12h1" />
+      <path d="M12 2v1" />
+      <path d="m4.929 4.929.707.707" />
+      <path d="M12 12v6" />
+  </symbol>
+  <symbol id="icon-production-order" viewBox="0 0 24 24">
+    <title>生产工单 / Production Order</title>
+    <rect class="icon-accent" width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  </symbol>
+  <symbol id="icon-production-line" viewBox="0 0 24 24">
+    <title>生产线 / Production Line</title>
+    <path d="M12 16h.01" />
+      <path d="M16 16h.01" />
+      <path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" />
+      <path class="icon-accent" d="M8 16h.01" />
+  </symbol>
+  <symbol id="icon-process-routing" viewBox="0 0 24 24">
+    <title>工艺路线 / Process Routing</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-process-parameters" viewBox="0 0 24 24">
+    <title>工艺参数 / Process Parameters</title>
+    <path class="icon-accent" d="M10 5H3" />
+      <path d="M12 19H3" />
+      <path d="M14 3v4" />
+      <path d="M16 17v4" />
+      <path d="M21 12h-9" />
+      <path d="M21 19h-5" />
+      <path d="M21 5h-7" />
+      <path d="M8 10v4" />
+      <path d="M8 12H3" />
+  </symbol>
+  <symbol id="icon-material-picking" viewBox="0 0 24 24">
+    <title>生产领料 / Material Picking</title>
+    <path class="icon-accent" d="M12 22v-9" />
+      <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" />
+      <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" />
+      <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" />
+  </symbol>
+  <symbol id="icon-material-return" viewBox="0 0 24 24">
+    <title>退料管理 / Material Return</title>
+    <path d="M12 22V12" />
+      <path class="icon-accent" d="M16 17h6" />
+      <path d="M21 13V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.675-.955" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-production-reporting" viewBox="0 0 24 24">
+    <title>报工管理 / Production Reporting</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-work-in-progress" viewBox="0 0 24 24">
+    <title>在制品 / Work in Progress</title>
+    <path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z" />
+      <path d="m7 16.5-4.74-2.85" />
+      <path d="m7 16.5 5-3" />
+      <path d="M7 16.5v5.17" />
+      <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z" />
+      <path d="m17 16.5-5-3" />
+      <path d="m17 16.5 4.74-2.85" />
+      <path d="M17 16.5v5.17" />
+      <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z" />
+      <path d="M12 8 7.26 5.15" />
+      <path d="m12 8 4.74-2.85" />
+      <path class="icon-accent" d="M12 13.5V8" />
+  </symbol>
+  <symbol id="icon-equipment-ledger" viewBox="0 0 24 24">
+    <title>设备台账 / Equipment Ledger</title>
+    <path class="icon-accent" d="M12 5v16" />
+      <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  </symbol>
+  <symbol id="icon-maintenance-plan" viewBox="0 0 24 24">
+    <title>保养计划 / Maintenance Plan</title>
+    <path d="m15.228 16.852-.923-.383" />
+      <path d="m15.228 19.148-.923.383" />
+      <path d="M16 2v3" />
+      <path d="m16.47 14.305.382.923" />
+      <path d="m16.852 20.772-.383.924" />
+      <path d="m19.148 15.228.383-.923" />
+      <path d="m19.53 21.696-.382-.924" />
+      <path d="m20.773 16.852.924-.383" />
+      <path d="m20.773 19.148.924.383" />
+      <path d="M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="18" cy="18" r="3" />
+  </symbol>
+  <symbol id="icon-inspection-management" viewBox="0 0 24 24">
+    <title>点检管理 / Inspection Management</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-fault-repair" viewBox="0 0 24 24">
+    <title>故障报修 / Fault Repair</title>
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+  </symbol>
+  <symbol id="icon-downtime-analysis" viewBox="0 0 24 24">
+    <title>停机分析 / Downtime Analysis</title>
+    <circle cx="12" cy="12" r="10" />
+      <line class="icon-accent" x1="10" x2="10" y1="15" y2="9" />
+      <line x1="14" x2="14" y1="15" y2="9" />
+  </symbol>
+  <symbol id="icon-oee-analysis" viewBox="0 0 24 24">
+    <title>OEE分析 / OEE Analysis</title>
+    <path class="icon-accent" d="m12 14 4-4" />
+      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+  </symbol>
+  <symbol id="icon-quality-inspection" viewBox="0 0 24 24">
+    <title>质量检验 / Quality Inspection</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-first-article-inspection" viewBox="0 0 24 24">
+    <title>首件检验 / First Article Inspection</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path class="icon-accent" d="M7 12h10" />
+  </symbol>
+  <symbol id="icon-in-process-inspection" viewBox="0 0 24 24">
+    <title>过程检验 / In-process Inspection</title>
+    <path class="icon-accent" d="M13 5h8" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="m3 17 2 2 4-4" />
+      <path d="m3 7 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-final-inspection" viewBox="0 0 24 24">
+    <title>成品检验 / Final Inspection</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16 17 2 2 4-4" />
+      <path d="M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-nonconforming-product" viewBox="0 0 24 24">
+    <title>不合格品 / Nonconforming Product</title>
+    <path class="icon-accent" d="M12 22V12" />
+      <path d="m16.5 14.5 5 5" />
+      <path d="m16.5 19.5 5-5" />
+      <path d="M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.13-.074" />
+      <path d="M3.29 7 12 12l8.71-5" />
+      <path d="m7.5 4.27 8.997 5.148" />
+  </symbol>
+  <symbol id="icon-quality-traceability" viewBox="0 0 24 24">
+    <title>质量追溯 / Quality Traceability</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-capa" viewBox="0 0 24 24">
+    <title>纠正预防 / CAPA</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="M9 12h6" />
+      <path d="M12 9v6" />
+  </symbol>
+  <symbol id="icon-quality-dashboard" viewBox="0 0 24 24">
+    <title>质量看板 / Quality Dashboard</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M9 21V9" />
+  </symbol>
+  <symbol id="icon-capacity-analysis" viewBox="0 0 24 24">
+    <title>产能分析 / Capacity Analysis</title>
+    <path class="icon-accent" d="M5 21v-6" />
+      <path d="M12 21V9" />
+      <path d="M19 21V3" />
+  </symbol>
+  <symbol id="icon-production-exception" viewBox="0 0 24 24">
+    <title>生产异常 / Production Exception</title>
+    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+      <path class="icon-accent" d="M12 9v4" />
+      <path d="M12 17h.01" />
+  </symbol>
+  <symbol id="icon-employee-directory" viewBox="0 0 24 24">
+    <title>员工花名册 / Employee Directory</title>
+    <path d="M16 2v2" />
+      <path d="M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2" />
+      <path class="icon-accent" d="M8 2v2" />
+      <circle cx="12" cy="10" r="3" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-headcount-planning" viewBox="0 0 24 24">
+    <title>人员编制 / Headcount Planning</title>
+    <path class="icon-accent" d="M18 21a8 8 0 0 0-16 0" />
+      <circle cx="10" cy="8" r="5" />
+      <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+  </symbol>
+  <symbol id="icon-headcount-budget" viewBox="0 0 24 24">
+    <title>编制预算 / Headcount Budget</title>
+    <rect width="16" height="20" x="4" y="2" rx="2" />
+      <line x1="8" x2="16" y1="6" y2="6" />
+      <line x1="16" x2="16" y1="14" y2="18" />
+      <path d="M16 10h.01" />
+      <path d="M12 10h.01" />
+      <path class="icon-accent" d="M8 10h.01" />
+      <path d="M12 14h.01" />
+      <path d="M8 14h.01" />
+      <path d="M12 18h.01" />
+      <path d="M8 18h.01" />
+  </symbol>
+  <symbol id="icon-employee-movement" viewBox="0 0 24 24">
+    <title>人员异动 / Employee Movement</title>
+    <path class="icon-accent" d="m14.305 19.53.923-.382" />
+      <path d="m15.228 16.852-.923-.383" />
+      <path d="m16.852 15.228-.383-.923" />
+      <path d="m16.852 20.772-.383.924" />
+      <path d="m19.148 15.228.383-.923" />
+      <path d="m19.53 21.696-.382-.924" />
+      <path d="M2 21a8 8 0 0 1 10.434-7.62" />
+      <path d="m20.772 16.852.924-.383" />
+      <path d="m20.772 19.148.924.383" />
+      <circle cx="10" cy="8" r="5" />
+      <circle cx="18" cy="18" r="3" />
+  </symbol>
+  <symbol id="icon-offboarding" viewBox="0 0 24 24">
+    <title>离职管理 / Offboarding</title>
+    <path d="M2 21a8 8 0 0 1 11.873-7" />
+      <circle cx="10" cy="8" r="5" />
+      <path class="icon-accent" d="m17 17 5 5" />
+      <path d="m22 17-5 5" />
+  </symbol>
+  <symbol id="icon-probation-management" viewBox="0 0 24 24">
+    <title>试用期管理 / Probation</title>
+    <path d="M5 22h14" />
+      <path class="icon-accent" d="M5 2h14" />
+      <path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" />
+      <path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" />
+  </symbol>
+  <symbol id="icon-job-level-system" viewBox="0 0 24 24">
+    <title>职级体系 / Job Level System</title>
+    <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+      <path class="icon-accent" d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+      <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+  </symbol>
+  <symbol id="icon-job-qualification" viewBox="0 0 24 24">
+    <title>任职资格 / Job Qualification</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-competency-model" viewBox="0 0 24 24">
+    <title>胜任力模型 / Competency Model</title>
+    <path class="icon-accent" d="M12 18V5" />
+      <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
+      <path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5" />
+      <path d="M17.997 5.125a4 4 0 0 1 2.526 5.77" />
+      <path d="M18 18a4 4 0 0 0 2-7.464" />
+      <path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517" />
+      <path d="M6 18a4 4 0 0 1-2-7.464" />
+      <path d="M6.003 5.125a4 4 0 0 0-2.526 5.77" />
+  </symbol>
+  <symbol id="icon-performance-goals" viewBox="0 0 24 24">
+    <title>绩效目标 / Performance Goals</title>
+    <circle class="icon-accent" cx="12" cy="12" r="10" />
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="12" cy="12" r="2" />
+  </symbol>
+  <symbol id="icon-performance-calibration" viewBox="0 0 24 24">
+    <title>绩效校准 / Performance Calibration</title>
+    <path class="icon-accent" d="M10 5H3" />
+      <path d="M12 19H3" />
+      <path d="M14 3v4" />
+      <path d="M16 17v4" />
+      <path d="M21 12h-9" />
+      <path d="M21 19h-5" />
+      <path d="M21 5h-7" />
+      <path d="M8 10v4" />
+      <path d="M8 12H3" />
+  </symbol>
+  <symbol id="icon-performance-review" viewBox="0 0 24 24">
+    <title>绩效面谈 / Performance Review</title>
+    <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+  </symbol>
+  <symbol id="icon-promotion-management" viewBox="0 0 24 24">
+    <title>晋升管理 / Promotion Management</title>
+    <path class="icon-accent" d="M16 7h6v6" />
+      <path d="m22 7-8.5 8.5-5-5L2 17" />
+  </symbol>
+  <symbol id="icon-salary-adjustment" viewBox="0 0 24 24">
+    <title>调薪管理 / Salary Adjustment</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+      <path class="icon-accent" d="M12 18V6" />
+  </symbol>
+  <symbol id="icon-bonus-management" viewBox="0 0 24 24">
+    <title>奖金管理 / Bonus Management</title>
+    <path class="icon-accent" d="M12 7v14" />
+      <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" />
+      <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" />
+      <rect x="3" y="7" width="18" height="4" rx="1" />
+  </symbol>
+  <symbol id="icon-benefits-management" viewBox="0 0 24 24">
+    <title>福利管理 / Benefits Management</title>
+    <path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" />
+  </symbol>
+  <symbol id="icon-leave-balance" viewBox="0 0 24 24">
+    <title>假期余额 / Leave Balance</title>
+    <path d="M16 14v2.2l1.6 1" />
+      <path d="M16 2v3" />
+      <path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338" />
+      <path d="M3 9h5.859" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="16" cy="16" r="6" />
+  </symbol>
+  <symbol id="icon-hiring-requisition" viewBox="0 0 24 24">
+    <title>招聘需求 / Hiring Requisition</title>
+    <path d="M2 21a8 8 0 0 1 13.292-6" />
+      <circle cx="10" cy="8" r="5" />
+      <path class="icon-accent" d="M19 16v6" />
+      <path d="M22 19h-6" />
+  </symbol>
+  <symbol id="icon-candidate-evaluation" viewBox="0 0 24 24">
+    <title>候选人评估 / Candidate Evaluation</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+      <path class="icon-accent" d="M9 9h.01" />
+      <path d="M15 9h.01" />
+  </symbol>
+  <symbol id="icon-interview-scheduling" viewBox="0 0 24 24">
+    <title>面试安排 / Interview Scheduling</title>
+    <path d="M16 2v3" />
+      <path d="M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25" />
+      <path d="m22 21-1.875-1.875" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <circle cx="18" cy="17" r="3" />
+  </symbol>
+  <symbol id="icon-offer-management" viewBox="0 0 24 24">
+    <title>Offer管理 / Offer Management</title>
+    <path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="m14 20 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-training-courses" viewBox="0 0 24 24">
+    <title>培训课程 / Training Courses</title>
+    <path class="icon-accent" d="M12 5v16" />
+      <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  </symbol>
+  <symbol id="icon-learning-path" viewBox="0 0 24 24">
+    <title>学习地图 / Learning Path</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-talent-review" viewBox="0 0 24 24">
+    <title>人才盘点 / Talent Review</title>
+    <path class="icon-accent" d="M5 21v-6" />
+      <path d="M12 21V9" />
+      <path d="M19 21V3" />
+  </symbol>
+  <symbol id="icon-general-ledger" viewBox="0 0 24 24">
+    <title>总账管理 / General Ledger</title>
+    <path class="icon-accent" d="M12 5v16" />
+      <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  </symbol>
+  <symbol id="icon-accounting-voucher" viewBox="0 0 24 24">
+    <title>会计凭证 / Accounting Voucher</title>
+    <path d="M13 16H8" />
+      <path class="icon-accent" d="M14 8H8" />
+      <path d="M16 12H8" />
+      <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+  <symbol id="icon-chart-of-accounts" viewBox="0 0 24 24">
+    <title>科目管理 / Chart of Accounts</title>
+    <path class="icon-accent" d="M8 5h13" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="M3 10a2 2 0 0 0 2 2h3" />
+      <path d="M3 5v12a2 2 0 0 0 2 2h3" />
+  </symbol>
+  <symbol id="icon-treasury-planning" viewBox="0 0 24 24">
+    <title>资金计划 / Treasury Planning</title>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <path d="M17 13h-6" />
+      <path d="M13 17H7" />
+      <path d="M7 13h.01" />
+      <path d="M17 17h.01" />
+  </symbol>
+  <symbol id="icon-cash-flow" viewBox="0 0 24 24">
+    <title>现金流 / Cash Flow</title>
+    <path class="icon-accent" d="M12 16v5" />
+      <path d="M16 14.639V21" />
+      <path d="M20 10.656V21" />
+      <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+      <path d="M4 18.463V21" />
+      <path d="M8 14.656V21" />
+  </symbol>
+  <symbol id="icon-bank-accounts" viewBox="0 0 24 24">
+    <title>银行账户 / Bank Accounts</title>
+    <path d="M10 18v-7" />
+      <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
+      <path d="M14 18v-7" />
+      <path d="M18 18v-7" />
+      <path class="icon-accent" d="M3 22h18" />
+      <path d="M6 18v-7" />
+  </symbol>
+  <symbol id="icon-bank-integration" viewBox="0 0 24 24">
+    <title>银企直联 / Bank Integration</title>
+    <path class="icon-accent" d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+  </symbol>
+  <symbol id="icon-payment-approval" viewBox="0 0 24 24">
+    <title>付款审批 / Payment Approval</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-receipt-clearing" viewBox="0 0 24 24">
+    <title>收款核销 / Receipt Clearing</title>
+    <path d="M21.801 10A10 10 0 1 1 17 3.335" />
+      <path class="icon-accent" d="m9 11 3 3L22 4" />
+  </symbol>
+  <symbol id="icon-reconciliation" viewBox="0 0 24 24">
+    <title>对账管理 / Reconciliation</title>
+    <circle cx="5" cy="6" r="3" />
+      <path d="M12 6h5a2 2 0 0 1 2 2v7" />
+      <path class="icon-accent" d="m15 9-3-3 3-3" />
+      <circle cx="19" cy="18" r="3" />
+      <path d="M12 18H7a2 2 0 0 1-2-2V9" />
+      <path d="m9 15 3 3-3 3" />
+  </symbol>
+  <symbol id="icon-expense-budget" viewBox="0 0 24 24">
+    <title>费用预算 / Expense Budget</title>
+    <path d="M3 11h3.75a2 2 0 0 1 1.6.8l.45.6a4 4 0 0 0 6.4 0l.45-.6a2 2 0 0 1 1.6-.8H21" />
+      <path class="icon-accent" d="M3 7h18" />
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+  </symbol>
+  <symbol id="icon-travel-reimbursement" viewBox="0 0 24 24">
+    <title>差旅报销 / Travel Reimbursement</title>
+    <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />
+  </symbol>
+  <symbol id="icon-loan-management" viewBox="0 0 24 24">
+    <title>借款管理 / Loan Management</title>
+    <path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17" />
+      <path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9" />
+      <path class="icon-accent" d="m2 16 6 6" />
+      <circle cx="16" cy="9" r="2.9" />
+      <circle cx="6" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-invoice-verification" viewBox="0 0 24 24">
+    <title>发票查验 / Invoice Verification</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <path class="icon-accent" d="M7 12h10" />
+  </symbol>
+  <symbol id="icon-input-invoice" viewBox="0 0 24 24">
+    <title>进项发票 / Input Invoice</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M12 18v-6" />
+      <path d="m9 15 3 3 3-3" />
+  </symbol>
+  <symbol id="icon-output-invoice" viewBox="0 0 24 24">
+    <title>销项发票 / Output Invoice</title>
+    <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="M12 12v6" />
+      <path d="m15 15-3-3-3 3" />
+  </symbol>
+  <symbol id="icon-tax-filing" viewBox="0 0 24 24">
+    <title>纳税申报 / Tax Filing</title>
+    <path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6" />
+      <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+      <path class="icon-accent" d="m14 20 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-tax-risk" viewBox="0 0 24 24">
+    <title>税务风险 / Tax Risk</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="M12 8v4" />
+      <path d="M12 16h.01" />
+  </symbol>
+  <symbol id="icon-fixed-assets" viewBox="0 0 24 24">
+    <title>固定资产 / Fixed Assets</title>
+    <path d="M10 12h4" />
+      <path class="icon-accent" d="M10 8h4" />
+      <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+      <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+      <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+  </symbol>
+  <symbol id="icon-asset-depreciation" viewBox="0 0 24 24">
+    <title>资产折旧 / Asset Depreciation</title>
+    <path class="icon-accent" d="M5 21V3" />
+      <path d="M12 21V9" />
+      <path d="M19 21v-6" />
+  </symbol>
+  <symbol id="icon-cost-accounting" viewBox="0 0 24 24">
+    <title>成本核算 / Cost Accounting</title>
+    <rect width="16" height="20" x="4" y="2" rx="2" />
+      <line x1="8" x2="16" y1="6" y2="6" />
+      <line x1="16" x2="16" y1="14" y2="18" />
+      <path d="M16 10h.01" />
+      <path d="M12 10h.01" />
+      <path class="icon-accent" d="M8 10h.01" />
+      <path d="M12 14h.01" />
+      <path d="M8 14h.01" />
+      <path d="M12 18h.01" />
+      <path d="M8 18h.01" />
+  </symbol>
+  <symbol id="icon-profit-analysis" viewBox="0 0 24 24">
+    <title>利润分析 / Profit Analysis</title>
+    <path class="icon-accent" d="M3 3v16a2 2 0 0 0 2 2h16" />
+      <path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" />
+  </symbol>
+  <symbol id="icon-business-analysis" viewBox="0 0 24 24">
+    <title>经营分析 / Business Analysis</title>
+    <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z" />
+      <path class="icon-accent" d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+  </symbol>
+  <symbol id="icon-financial-close" viewBox="0 0 24 24">
+    <title>财务关账 / Financial Close</title>
+    <circle class="icon-accent" cx="12" cy="16" r="1" />
+      <rect x="3" y="10" width="18" height="12" rx="2" />
+      <path d="M7 10V7a5 5 0 0 1 10 0v3" />
+  </symbol>
+  <symbol id="icon-marketing-campaign" viewBox="0 0 24 24">
+    <title>市场活动 / Marketing Campaign</title>
+    <path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+      <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+      <path class="icon-accent" d="M8 6v8" />
+  </symbol>
+  <symbol id="icon-campaign-plan" viewBox="0 0 24 24">
+    <title>活动计划 / Campaign Plan</title>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M16 2v3" />
+      <path d="M3 9h18" />
+      <path class="icon-accent" d="M8 2v3" />
+      <path d="M17 13h-6" />
+      <path d="M13 17H7" />
+      <path d="M7 13h.01" />
+      <path d="M17 17h.01" />
+  </symbol>
+  <symbol id="icon-event-registration" viewBox="0 0 24 24">
+    <title>活动报名 / Event Registration</title>
+    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path class="icon-accent" d="m9 14 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-channel-management" viewBox="0 0 24 24">
+    <title>渠道管理 / Channel Management</title>
+    <rect x="16" y="16" width="6" height="6" rx="1" />
+      <rect x="2" y="16" width="6" height="6" rx="1" />
+      <rect x="9" y="2" width="6" height="6" rx="1" />
+      <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+      <path class="icon-accent" d="M12 12V8" />
+  </symbol>
+  <symbol id="icon-channel-partners" viewBox="0 0 24 24">
+    <title>渠道伙伴 / Channel Partners</title>
+    <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+      <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+      <path d="m21 3 1 11h-2" />
+      <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+      <path class="icon-accent" d="M3 4h8" />
+  </symbol>
+  <symbol id="icon-campaign-assets" viewBox="0 0 24 24">
+    <title>推广素材 / Campaign Assets</title>
+    <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
+      <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
+      <circle class="icon-accent" cx="13" cy="7" r="1" fill="currentColor" />
+      <rect x="8" y="2" width="14" height="14" rx="2" />
+  </symbol>
+  <symbol id="icon-content-operations" viewBox="0 0 24 24">
+    <title>内容运营 / Content Operations</title>
+    <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+      <path class="icon-accent" d="M2 6h4" />
+      <path d="M2 10h4" />
+      <path d="M2 14h4" />
+      <path d="M2 18h4" />
+      <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+  </symbol>
+  <symbol id="icon-social-operations" viewBox="0 0 24 24">
+    <title>社媒运营 / Social Operations</title>
+    <circle cx="18" cy="5" r="3" />
+      <circle cx="6" cy="12" r="3" />
+      <circle cx="18" cy="19" r="3" />
+      <line class="icon-accent" x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+      <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+  </symbol>
+  <symbol id="icon-user-growth" viewBox="0 0 24 24">
+    <title>用户增长 / User Growth</title>
+    <path class="icon-accent" d="M16 7h6v6" />
+      <path d="m22 7-8.5 8.5-5-5L2 17" />
+  </symbol>
+  <symbol id="icon-acquisition-analysis" viewBox="0 0 24 24">
+    <title>拉新分析 / Acquisition Analysis</title>
+    <path d="M2 21a8 8 0 0 1 13.292-6" />
+      <circle cx="10" cy="8" r="5" />
+      <path class="icon-accent" d="M19 16v6" />
+      <path d="M22 19h-6" />
+  </symbol>
+  <symbol id="icon-retention-analysis" viewBox="0 0 24 24">
+    <title>留存分析 / Retention Analysis</title>
+    <path class="icon-accent" d="m2 9 3-3 3 3" />
+      <path d="M13 18H7a2 2 0 0 1-2-2V6" />
+      <path d="m22 15-3 3-3-3" />
+      <path d="M11 6h6a2 2 0 0 1 2 2v10" />
+  </symbol>
+  <symbol id="icon-conversion-analysis" viewBox="0 0 24 24">
+    <title>转化分析 / Conversion Analysis</title>
+    <path d="M14 4.1 12 6" />
+      <path d="m5.1 8-2.9-.8" />
+      <path class="icon-accent" d="m6 12-1.9 2" />
+      <path d="M7.2 2.2 8 5.1" />
+      <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+  </symbol>
+  <symbol id="icon-audience-segmentation" viewBox="0 0 24 24">
+    <title>客群分群 / Audience Segmentation</title>
+    <path class="icon-accent" d="M18 21a8 8 0 0 0-16 0" />
+      <circle cx="10" cy="8" r="5" />
+      <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+  </symbol>
+  <symbol id="icon-customer-journey" viewBox="0 0 24 24">
+    <title>用户旅程 / Customer Journey</title>
+    <circle class="icon-accent" cx="6" cy="19" r="3" />
+      <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+      <circle cx="18" cy="5" r="3" />
+  </symbol>
+  <symbol id="icon-marketing-automation" viewBox="0 0 24 24">
+    <title>营销自动化 / Marketing Automation</title>
+    <path class="icon-accent" d="M10 2h4" />
+      <path d="M12 14v-4" />
+      <path d="M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6" />
+      <path d="M9 17H4v5" />
+  </symbol>
+  <symbol id="icon-lead-scoring" viewBox="0 0 24 24">
+    <title>线索评分 / Lead Scoring</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path d="m15 9-6 6" />
+      <path class="icon-accent" d="M9 9h.01" />
+      <path d="M15 15h.01" />
+  </symbol>
+  <symbol id="icon-lead-assignment" viewBox="0 0 24 24">
+    <title>线索分配 / Lead Assignment</title>
+    <path d="m18 14 4 4-4 4" />
+      <path class="icon-accent" d="m18 2 4 4-4 4" />
+      <path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" />
+      <path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" />
+      <path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" />
+  </symbol>
+  <symbol id="icon-customer-outreach" viewBox="0 0 24 24">
+    <title>客户触达 / Customer Outreach</title>
+    <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+      <path class="icon-accent" d="m21.854 2.147-10.94 10.939" />
+  </symbol>
+  <symbol id="icon-customer-follow-up" viewBox="0 0 24 24">
+    <title>客户回访 / Customer Follow-up</title>
+    <path class="icon-accent" d="M13 2a9 9 0 0 1 9 9" />
+      <path d="M13 6a5 5 0 0 1 5 5" />
+      <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+  </symbol>
+  <symbol id="icon-customer-care" viewBox="0 0 24 24">
+    <title>客户关怀 / Customer Care</title>
+    <path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" />
+  </symbol>
+  <symbol id="icon-membership-management" viewBox="0 0 24 24">
+    <title>会员管理 / Membership</title>
+    <path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z" />
+      <path class="icon-accent" d="M5 21h14" />
+  </symbol>
+  <symbol id="icon-loyalty-points" viewBox="0 0 24 24">
+    <title>积分管理 / Loyalty Points</title>
+    <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
+      <path class="icon-accent" d="M15 6h1v4" />
+      <path d="m6.134 14.768.866-.5 2 3.464" />
+      <circle cx="16" cy="8" r="6" />
+  </symbol>
+  <symbol id="icon-coupon-management" viewBox="0 0 24 24">
+    <title>优惠券管理 / Coupon Management</title>
+    <path d="M2 9a3 3 0 1 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 1 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
+      <path class="icon-accent" d="M9 9h.01" />
+      <path d="m15 9-6 6" />
+      <path d="M15 15h.01" />
+  </symbol>
+  <symbol id="icon-marketing-dashboard" viewBox="0 0 24 24">
+    <title>营销看板 / Marketing Dashboard</title>
+    <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M3 9h18" />
+      <path d="M9 21V9" />
+  </symbol>
+  <symbol id="icon-data-catalog" viewBox="0 0 24 24">
+    <title>数据目录 / Data Catalog</title>
+    <path class="icon-accent" d="M8 5h13" />
+      <path d="M13 12h8" />
+      <path d="M13 19h8" />
+      <path d="M3 10a2 2 0 0 0 2 2h3" />
+      <path d="M3 5v12a2 2 0 0 0 2 2h3" />
+  </symbol>
+  <symbol id="icon-metadata-management" viewBox="0 0 24 24">
+    <title>元数据管理 / Metadata Management</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+      <path class="icon-accent" d="M3 12A9 3 0 0 0 21 12" />
+  </symbol>
+  <symbol id="icon-master-data" viewBox="0 0 24 24">
+    <title>主数据管理 / Master Data</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5V19A9 3 0 0 0 15 21.84" />
+      <path class="icon-accent" d="M21 5V8" />
+      <path d="M21 12L18 17H22L19 22" />
+      <path d="M3 12A9 3 0 0 0 14.59 14.87" />
+  </symbol>
+  <symbol id="icon-data-standards" viewBox="0 0 24 24">
+    <title>数据标准 / Data Standards</title>
+    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-data-quality" viewBox="0 0 24 24">
+    <title>数据质量 / Data Quality</title>
+    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path class="icon-accent" d="m9 12 2 2 4-4" />
+  </symbol>
+  <symbol id="icon-data-lineage" viewBox="0 0 24 24">
+    <title>数据血缘 / Data Lineage</title>
+    <circle cx="12" cy="18" r="3" />
+      <circle cx="6" cy="6" r="3" />
+      <circle cx="18" cy="6" r="3" />
+      <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+      <path class="icon-accent" d="M12 12v3" />
+  </symbol>
+  <symbol id="icon-data-map" viewBox="0 0 24 24">
+    <title>数据地图 / Data Map</title>
+    <path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+      <path d="M15 5.764v15" />
+      <path class="icon-accent" d="M9 3.236v15" />
+  </symbol>
+  <symbol id="icon-data-authorization" viewBox="0 0 24 24">
+    <title>数据授权 / Data Authorization</title>
+    <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+      <circle class="icon-accent" cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+  </symbol>
+  <symbol id="icon-data-sharing" viewBox="0 0 24 24">
+    <title>数据共享 / Data Sharing</title>
+    <circle cx="18" cy="5" r="3" />
+      <circle cx="6" cy="12" r="3" />
+      <circle cx="18" cy="19" r="3" />
+      <line class="icon-accent" x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+      <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+  </symbol>
+  <symbol id="icon-data-subscription" viewBox="0 0 24 24">
+    <title>数据订阅 / Data Subscription</title>
+    <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+      <path class="icon-accent" d="M15 8h6" />
+      <path d="M18 5v6" />
+      <path d="M20.002 14.464a9 9 0 0 0 .738.863A1 1 0 0 1 20 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 8.75-5.332" />
+  </symbol>
+  <symbol id="icon-metric-management" viewBox="0 0 24 24">
+    <title>指标管理 / Metric Management</title>
+    <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+      <path d="m14.5 12.5 2-2" />
+      <path d="m11.5 9.5 2-2" />
+      <path class="icon-accent" d="m8.5 6.5 2-2" />
+      <path d="m17.5 15.5 2-2" />
+  </symbol>
+  <symbol id="icon-metric-definition" viewBox="0 0 24 24">
+    <title>指标口径 / Metric Definition</title>
+    <path class="icon-accent" d="M12 5v16" />
+      <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  </symbol>
+  <symbol id="icon-tag-taxonomy" viewBox="0 0 24 24">
+    <title>标签体系 / Tag Taxonomy</title>
+    <path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z" />
+      <path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193" />
+      <circle class="icon-accent" cx="10.5" cy="6.5" r=".5" fill="currentColor" />
+  </symbol>
+  <symbol id="icon-feature-management" viewBox="0 0 24 24">
+    <title>特征管理 / Feature Management</title>
+    <path class="icon-accent" d="M10 5H3" />
+      <path d="M12 19H3" />
+      <path d="M14 3v4" />
+      <path d="M16 17v4" />
+      <path d="M21 12h-9" />
+      <path d="M21 19h-5" />
+      <path d="M21 5h-7" />
+      <path d="M8 10v4" />
+      <path d="M8 12H3" />
+  </symbol>
+  <symbol id="icon-sample-management" viewBox="0 0 24 24">
+    <title>样本管理 / Sample Management</title>
+    <path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+      <path d="M6.453 15h11.094" />
+      <path class="icon-accent" d="M8.5 2h7" />
+  </symbol>
+  <symbol id="icon-model-evaluation" viewBox="0 0 24 24">
+    <title>模型评估 / Model Evaluation</title>
+    <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <circle cx="12" cy="12" r="3" />
+      <path class="icon-accent" d="m16 16-1.9-1.9" />
+  </symbol>
+  <symbol id="icon-model-release" viewBox="0 0 24 24">
+    <title>模型发布 / Model Release</title>
+    <path class="icon-accent" d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" />
+      <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" />
+      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+  </symbol>
+  <symbol id="icon-model-monitoring" viewBox="0 0 24 24">
+    <title>模型监控 / Model Monitoring</title>
+    <path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" />
+  </symbol>
+  <symbol id="icon-prompt-management" viewBox="0 0 24 24">
+    <title>提示词管理 / Prompt Management</title>
+    <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+      <path class="icon-accent" d="m10 8-3 3 3 3" />
+      <path d="m14 14 3-3-3-3" />
+  </symbol>
+  <symbol id="icon-knowledge-retrieval" viewBox="0 0 24 24">
+    <title>知识检索 / Knowledge Retrieval</title>
+    <path class="icon-accent" d="m21 21-4.34-4.34" />
+      <circle cx="11" cy="11" r="8" />
+  </symbol>
+  <symbol id="icon-vector-database" viewBox="0 0 24 24">
+    <title>向量数据库 / Vector Database</title>
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+      <path class="icon-accent" d="M3 12A9 3 0 0 0 21 12" />
+  </symbol>
+  <symbol id="icon-intelligent-qa" viewBox="0 0 24 24">
+    <title>智能问答 / Intelligent Q&amp;A</title>
+    <path d="M12 6V2H8" />
+      <path d="M15 11v2" />
+      <path class="icon-accent" d="M2 12h2" />
+      <path d="M20 12h2" />
+      <path d="M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z" />
+      <path d="M9 11v2" />
+  </symbol>
+  <symbol id="icon-agent-orchestration" viewBox="0 0 24 24">
+    <title>Agent编排 / Agent Orchestration</title>
+    <rect width="8" height="8" x="3" y="3" rx="2" />
+      <path class="icon-accent" d="M7 11v4a2 2 0 0 0 2 2h4" />
+      <rect width="8" height="8" x="13" y="13" rx="2" />
+  </symbol>
+  <symbol id="icon-compute-resources" viewBox="0 0 24 24">
+    <title>算力资源 / Compute Resources</title>
+    <path d="m10.852 14.772-.383.923" />
+      <path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923" />
+      <path d="m13.148 9.228.383-.923" />
+      <path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544" />
+      <path d="m14.772 10.852.923-.383" />
+      <path d="m14.772 13.148.923.383" />
+      <path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5" />
+      <path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5" />
+      <path d="M6 18h.01" />
+      <path class="icon-accent" d="M6 6h.01" />
+      <path d="m9.228 10.852-.923-.383" />
+      <path d="m9.228 13.148-.923.383" />
+  </symbol>
+</svg>

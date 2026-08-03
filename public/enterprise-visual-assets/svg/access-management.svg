@@ -1,0 +1,8 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-access-management">
+  <title id="title-access-management">门禁管理 / Access Management</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M10 12h.01" />
+  <path d="M18 20V6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14" />
+  <path class="icon-accent" d="M2 20h20" />
+</svg>

@@ -1,0 +1,9 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-offboarding">
+  <title id="title-offboarding">离职管理 / Offboarding</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M2 21a8 8 0 0 1 11.873-7" />
+  <circle cx="10" cy="8" r="5" />
+  <path class="icon-accent" d="m17 17 5 5" />
+  <path d="m22 17-5 5" />
+</svg>

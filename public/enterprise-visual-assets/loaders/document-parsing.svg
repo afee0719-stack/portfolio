@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-document-parsing">
+  <title id="title-document-parsing">文档解析 / Document Parsing</title>
+  <path d="M20 12h19l9 9v31H20z"/><path d="M39 12v10h9"/><path d="M25 29h18M25 36h14M25 43h10" opacity=".35"/><path d="M18 27h32" stroke="#1E6BFF"><animate attributeName="d" values="M18 25h32;M18 45h32;M18 25h32" dur="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite"/></path>
+</svg>

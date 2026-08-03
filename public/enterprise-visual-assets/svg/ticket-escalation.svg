@@ -1,0 +1,8 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-ticket-escalation">
+  <title id="title-ticket-escalation">工单升级 / Ticket Escalation</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <circle cx="12" cy="12" r="10" />
+  <path d="m16 12-4-4-4 4" />
+  <path class="icon-accent" d="M12 16V8" />
+</svg>

@@ -1,0 +1,10 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-cloud-drive">
+  <title id="title-cloud-drive">云端硬盘 / Cloud Drive</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="m16 6-4-4-4 4" />
+  <path class="icon-accent" d="M12 2v8" />
+  <rect width="20" height="8" x="2" y="14" rx="2" />
+  <path d="M6 18h.01" />
+  <path d="M10 18h.01" />
+</svg>

@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-pulse">
+  <title id="title-pulse">脉冲圆点 / Pulse</title>
+  <circle cx="32" cy="32" r="7" fill="#1E6BFF" stroke="none"/><circle cx="32" cy="32" r="8" fill="none" stroke="#1E6BFF"><animate attributeName="r" values="8;23" dur="1.35s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="1.35s" repeatCount="indefinite"/></circle>
+</svg>

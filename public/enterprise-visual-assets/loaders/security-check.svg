@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-security-check">
+  <title id="title-security-check">安全校验 / Security Check</title>
+  <path d="M32 10 49 17v13c0 11-7 18-17 24-10-6-17-13-17-24V17z"/><path d="m24 32 6 6 11-13" stroke="#1E6BFF" stroke-dasharray="28" stroke-dashoffset="28"><animate attributeName="stroke-dashoffset" values="28;0;0" keyTimes="0;.55;1" dur="1.7s" repeatCount="indefinite"/></path><circle cx="32" cy="32" r="22" stroke="#1E6BFF" opacity="0"><animate attributeName="r" values="15;25" dur="1.7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".3;0" dur="1.7s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,9 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-api-documentation">
+  <title id="title-api-documentation">API文档 / API Documentation</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path class="icon-accent" d="m5 16-3 3 3 3" />
+  <path d="m9 22 3-3-3-3" />
+</svg>

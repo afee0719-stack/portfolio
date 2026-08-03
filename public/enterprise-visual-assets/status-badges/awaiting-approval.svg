@@ -1,0 +1,7 @@
+<!-- AFEE Enterprise Status Badge System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-labelledby="title-awaiting-approval">
+  <title id="title-awaiting-approval">待审批 / Awaiting Approval</title>
+  <rect x=".5" y=".5" width="159" height="43" rx="21.5" fill="#FFF7E8" stroke="#F3D7A3"/>
+  <circle cx="22" cy="22" r="5" fill="#E4A11B"/>
+  <text x="36" y="27" fill="#9A6412" font-family="'Noto Sans SC Thin','PingFang SC',sans-serif" font-size="14" font-weight="650">待审批</text>
+</svg>

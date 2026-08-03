@@ -1,4 +1,4 @@
-import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react'
+import { type ReactNode, useEffect, useRef, useState } from 'react'
 import {
   Activity,
   ArrowLeft,
@@ -10,23 +10,23 @@ import {
   Check,
   ChevronRight,
   Cpu,
-  Glasses,
   Image as ImageIcon,
   Layers3,
   LayoutGrid,
   Library,
-  Monitor,
+  Menu,
+  MessageCircle,
   Palette,
   PenTool,
+  Printer,
   Rocket,
   ShieldCheck,
-  Smartphone,
   Sparkles,
-  Tablet,
   Target,
   Users,
   WandSparkles,
   Workflow,
+  X,
   Zap,
   type LucideIcon,
 } from 'lucide-react'
@@ -36,12 +36,14 @@ import {
   useTransform,
   type MotionValue,
 } from 'framer-motion'
-import foxconnImage from './assets/foxconn-ecs-display.jpg'
 import adesignPlatformCase from './assets/optimized/adesign-platform-case.jpg'
 import bIconLibraryCase from './assets/optimized/b-icon-library-case.jpg'
 import digitalTwinParkCase from './assets/optimized/digital-twin-park-case.jpg'
 import enterpriseComponentSystemCase from './assets/optimized/enterprise-component-system-case.jpg'
-import portfolioImage from './assets/portfolio-collection-display.jpg'
+import aboutMoon from './assets/optimized/about-moon.png'
+import aboutObject from './assets/optimized/about-object.png'
+import aboutLego from './assets/optimized/about-lego.png'
+import aboutGroup from './assets/optimized/about-group.png'
 import showcase01 from './assets/second-screen/showcase-01.jpg'
 import showcase02 from './assets/second-screen/showcase-02.jpg'
 import showcase03 from './assets/second-screen/showcase-03.jpg'
@@ -50,9 +52,9 @@ import showcase05 from './assets/second-screen/showcase-05.jpg'
 import showcase06 from './assets/second-screen/showcase-06.jpg'
 import showcase07 from './assets/second-screen/showcase-07.jpg'
 import showcase08 from './assets/second-screen/showcase-08.jpg'
-import wukongArScreens from './assets/wukong-ar-screens.png'
+import wukongArScreens from './assets/optimized/wukong-ar-screens.jpg'
 import wukongCaseLong from './assets/optimized/wukong-case-long.jpg'
-import wukongCover from './assets/wukong-cover.png'
+import wukongCover from './assets/optimized/wukong-cover.avif'
 import wechatQr from './assets/wechat-qr.jpg'
 import xiaomiCockpitCase from './assets/optimized/xiaomi-cockpit-case.jpg'
 
@@ -60,48 +62,81 @@ const showcaseImages = [showcase01, showcase02, showcase03, showcase04, showcase
 
 const sereneAssets = {
   video: 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260613_180732_a54afbf6-b30d-470e-861f-669871f09f67.mp4',
-  rainbow: 'https://soft-zoom-63098134.figma.site/_assets/v11/8d520a7515d06cbfc403d0125e3d05b1a7ccd29c.png',
-  cloud: 'https://soft-zoom-63098134.figma.site/_assets/v11/0d6dfd3f90b930f21726f2ed56a3320d79b7a797.png',
 }
 
 const neuralEase = [0.16, 1, 0.3, 1] as const
+const enterpriseAssetLibraryUrl = `${import.meta.env.BASE_URL}enterprise-visual-assets/index.html`
 
 const decorImages = {
-  moon: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png',
-  object: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png',
-  lego: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png',
-  group: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png',
+  moon: aboutMoon,
+  object: aboutObject,
+  lego: aboutLego,
+  group: aboutGroup,
 }
 
-type ExpressionId = 'focus' | 'wink' | 'wow' | 'smirk' | 'chaos' | 'sleepy'
+const portfolioLinks = [
+  ['Work', 'Work', '#projects'],
+  ['Leadership', 'Lead', '#leadership'],
+  ['About', 'About', '#about'],
+  ['Resume', 'CV', '#resume'],
+  ['Contact', 'Contact', '#contact'],
+] as const
 
-const expressionLabels: Record<ExpressionId, string> = {
-  focus: 'FOCUS MODE',
-  wink: 'SIDE QUEST',
-  wow: 'IDEA SPARK',
-  smirk: 'GENIUS MODE',
-  chaos: 'CHAOS DEBUG',
-  sleepy: 'DEEP THINK',
-}
+function PortfolioNavigation({
+  className = '',
+  inlineOnMobile = false,
+  onContact,
+}: {
+  className?: string
+  inlineOnMobile?: boolean
+  onContact?: () => void
+}) {
+  const [open, setOpen] = useState(false)
 
-type ExpressionState = {
-  expression: ExpressionId
-  look: {
-    x: number
-    y: number
-    tilt: number
-  }
-}
+  useEffect(() => {
+    if (!open) return undefined
 
-const avatarExpressions: ExpressionId[] = ['focus', 'wink', 'wow', 'smirk', 'chaos', 'sleepy']
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOpen(false)
+    }
 
-function PortfolioNavigation({ className = '' }: { className?: string }) {
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
+  }, [open])
+
   return (
-    <nav className={`portfolio-nav ${className}`} aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#ability">Ability</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+    <nav className={`portfolio-nav ${open ? 'is-open' : ''} ${inlineOnMobile ? 'is-inline-mobile' : ''} ${className}`} aria-label="Primary navigation">
+      <a className="portfolio-nav-brand" href="#hero" onClick={() => setOpen(false)}>AFEE</a>
+      {!inlineOnMobile && (
+        <button
+          className="portfolio-menu-toggle"
+          type="button"
+          aria-label={open ? 'Close navigation' : 'Open navigation'}
+          aria-expanded={open}
+          onClick={() => setOpen((current) => !current)}
+        >
+          {open ? <X size={19} /> : <Menu size={19} />}
+        </button>
+      )}
+      <div className="portfolio-nav-links">
+        {portfolioLinks.map(([label, compactLabel, href]) => (
+          <a href={href} onClick={() => setOpen(false)} key={href}>
+            <span className="nav-label-full">{label}</span>
+            <span className="nav-label-compact">{compactLabel}</span>
+          </a>
+        ))}
+      </div>
+      {inlineOnMobile && (
+        <button
+          className="portfolio-contact-toggle"
+          type="button"
+          aria-label="联系我"
+          title="联系我"
+          onClick={onContact}
+        >
+          <MessageCircle size={18} strokeWidth={2.2} />
+        </button>
+      )}
     </nav>
   )
 }
@@ -129,167 +164,6 @@ function FadeIn({ children, delay = 0, duration = 0.7, x = 0, y = 30, className 
   )
 }
 
-function Magnet({
-  children,
-  padding = 150,
-  strength = 3,
-}: {
-  children: ReactNode
-  padding?: number
-  strength?: number
-}) {
-  const ref = useRef<HTMLDivElement>(null)
-  const [transform, setTransform] = useState('translate3d(0, 0, 0)')
-  const [active, setActive] = useState(false)
-  const frame = useRef(0)
-  const transformRef = useRef('translate3d(0, 0, 0)')
-
-  useEffect(() => {
-    const onMouseMove = (event: MouseEvent) => {
-      if (frame.current) return
-      const element = ref.current
-      if (!element) return
-
-      frame.current = requestAnimationFrame(() => {
-        const rect = element.getBoundingClientRect()
-        const centerX = rect.left + rect.width / 2
-        const centerY = rect.top + rect.height / 2
-        const distanceX = event.clientX - centerX
-        const distanceY = event.clientY - centerY
-        const withinX = event.clientX >= rect.left - padding && event.clientX <= rect.right + padding
-        const withinY = event.clientY >= rect.top - padding && event.clientY <= rect.bottom + padding
-
-        if (withinX && withinY) {
-          setActive(true)
-          const nextTransform = `translate3d(${(distanceX / strength).toFixed(2)}px, ${(distanceY / strength).toFixed(2)}px, 0)`
-          if (transformRef.current !== nextTransform) {
-            transformRef.current = nextTransform
-            setTransform(nextTransform)
-          }
-        } else if (active) {
-          transformRef.current = 'translate3d(0, 0, 0)'
-          setActive(false)
-          setTransform('translate3d(0, 0, 0)')
-        }
-
-        frame.current = 0
-      })
-    }
-
-    window.addEventListener('mousemove', onMouseMove)
-    return () => {
-      window.removeEventListener('mousemove', onMouseMove)
-      if (frame.current) cancelAnimationFrame(frame.current)
-    }
-  }, [active, padding, strength])
-
-  return (
-    <div
-      ref={ref}
-      style={{
-        transform,
-        transition: active ? 'transform 0.3s ease-out' : 'transform 0.6s ease-in-out',
-        willChange: 'transform',
-      }}
-    >
-      {children}
-    </div>
-  )
-}
-
-function useReactiveExpressionState() {
-  const [state, setState] = useState<ExpressionState>({
-    expression: 'focus',
-    look: { x: 0, y: 0, tilt: 0 },
-  })
-  const stateRef = useRef<ExpressionState>({
-    expression: 'focus',
-    look: { x: 0, y: 0, tilt: 0 },
-  })
-  const lastPoint = useRef({ x: 0, y: 0, time: 0 })
-  const frame = useRef(0)
-
-  useEffect(() => {
-    const onPointerMove = (event: PointerEvent) => {
-      if (frame.current) return
-
-      frame.current = requestAnimationFrame(() => {
-        const now = performance.now()
-        const previous = lastPoint.current
-        const elapsed = Math.max(now - previous.time, 16)
-        const speed = previous.time === 0 ? 0 : Math.hypot(event.clientX - previous.x, event.clientY - previous.y) / elapsed
-        const normalizedX = (event.clientX / window.innerWidth - 0.5) * 2
-        const normalizedY = (event.clientY / window.innerHeight - 0.5) * 2
-
-        const look = {
-          x: Math.max(-1, Math.min(1, normalizedX)) * 10,
-          y: Math.max(-1, Math.min(1, normalizedY)) * 8,
-          tilt: Math.max(-1, Math.min(1, normalizedX)) * 7,
-        }
-
-        let expression: ExpressionId = 'focus'
-
-        if (speed > 1.4) {
-          expression = 'chaos'
-        } else if (normalizedY < -0.42) {
-          expression = 'wow'
-        } else if (normalizedY > 0.48) {
-          expression = 'sleepy'
-        } else if (normalizedX < -0.42) {
-          expression = 'wink'
-        } else if (normalizedX > 0.42) {
-          expression = 'smirk'
-        }
-
-        const current = stateRef.current
-        const lookDelta = Math.abs(current.look.x - look.x) + Math.abs(current.look.y - look.y) + Math.abs(current.look.tilt - look.tilt)
-
-        if (current.expression !== expression || lookDelta > 3.2) {
-          const nextState = { expression, look }
-          stateRef.current = nextState
-          setState(nextState)
-        }
-
-        lastPoint.current = { x: event.clientX, y: event.clientY, time: now }
-        frame.current = 0
-      })
-    }
-
-    window.addEventListener('pointermove', onPointerMove, { passive: true })
-    return () => {
-      window.removeEventListener('pointermove', onPointerMove)
-      if (frame.current) cancelAnimationFrame(frame.current)
-    }
-  }, [])
-
-  return state
-}
-
-function ReactiveExpression({ expression, look }: ExpressionState) {
-  const style = {
-    '--look-x': `${look.x}px`,
-    '--look-y': `${look.y}px`,
-    '--face-tilt': `${look.tilt}deg`,
-  } as CSSProperties
-
-  return (
-    <div className="reactive-expression" data-expression={expression} style={style} aria-hidden="true">
-      <span className="expression-scan" />
-      <div className="expression-eyes">
-        <i />
-        <i />
-      </div>
-      <div className="expression-mouth" />
-      <div className="expression-sparks">
-        <span />
-        <span />
-        <span />
-      </div>
-      <b>{expressionLabels[expression]}</b>
-    </div>
-  )
-}
-
 function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href?: string; label?: string }) {
   return (
     <a className="live-button" href={href}>
@@ -298,104 +172,11 @@ function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href
   )
 }
 
-function HeroDesignMeta() {
-  const devices = [Monitor, Tablet, Smartphone, Glasses]
-
+function HomeHero() {
   return (
-    <div className="hero-design-meta">
-      <div className="hero-design-title">
-        <strong>UI/UX DESIGN</strong>
-        <span>作品集 <b>2026</b></span>
-      </div>
-      <div className="hero-device-icons" aria-label="多终端设计能力">
-        {devices.map((Icon, index) => (
-          <Icon size={34} strokeWidth={1.7} key={index} />
-        ))}
-      </div>
-    </div>
-  )
-}
-
-function HeroSection() {
-  const expressionState = useReactiveExpressionState()
-
-  return (
-    <section className="hero-section-jack" aria-label="Creator portfolio hero">
-      <FadeIn y={-20} className="hero-nav-wrap">
-        <PortfolioNavigation className="hero-nav" />
-      </FadeIn>
-
-      <FadeIn delay={0.15} y={40} className="hero-heading-wrap">
-        <h1 className="hero-heading hero-title">Hi, i'm afee</h1>
-      </FadeIn>
-
-      <div className="hero-cn-title-wrap">
-        <FadeIn delay={0.28} y={28} className="hero-cn-title-motion">
-          <div className="hero-cn-title">
-            <div className="hero-cn-orbit" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </div>
-            <div className="hero-cn-kicker">
-              <span />
-              <p>连接用户 · 场景与未来</p>
-              <span />
-            </div>
-            <h2 aria-label="多端多场景体验设计">
-              <span className="hero-cn-line hero-cn-line-top" data-text="多端多场景">多端多场景</span>
-              <span className="hero-cn-line hero-cn-line-bottom">
-                <b data-text="体验">体验</b>
-                <em data-text="设计">设计</em>
-              </span>
-            </h2>
-            <div className="hero-cn-tech-meta">
-              <span>一致 <i /> 高效 <i /> 智能 <i /> 融合</span>
-              <small>MULTI-PLATFORM / MULTI-SCENARIO EXPERIENCE DESIGN</small>
-            </div>
-            <div className="hero-cn-corners" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-              <i />
-            </div>
-          </div>
-        </FadeIn>
-      </div>
-
-      <div className="hero-portrait-wrap">
-        <FadeIn delay={0.6} y={30}>
-          <Magnet>
-            <div className="hero-portrait" data-expression={expressionState.expression} style={{
-              '--look-x': `${expressionState.look.x}px`,
-              '--look-y': `${expressionState.look.y}px`,
-              '--face-tilt': `${expressionState.look.tilt}deg`,
-            } as CSSProperties}>
-              <ReactiveExpression {...expressionState} />
-              <div className="avatar-stack" role="img" aria-label="Afee avatar expression variants">
-                {avatarExpressions.map((avatarExpression) => (
-                  <span className="avatar-sprite" data-avatar={avatarExpression} key={avatarExpression} />
-                ))}
-              </div>
-            </div>
-          </Magnet>
-        </FadeIn>
-      </div>
-
-      <div className="hero-bottom">
-        <FadeIn delay={0.35} y={20}>
-          <HeroDesignMeta />
-        </FadeIn>
-      </div>
-    </section>
-  )
-}
-
-function SereneSlide({ active }: { active: boolean }) {
-  return (
-    <section className="serene-slide" aria-label="Portfolio vision landing page slide">
-      <video className="serene-video" src={active ? sereneAssets.video : undefined} autoPlay={active} muted loop playsInline preload="none" />
-      <div className="serene-overlay" />
+    <section className="home-carousel home-single-hero" id="hero" aria-label="Afee portfolio introduction">
+      <video className="serene-video" src={sereneAssets.video} autoPlay muted loop playsInline preload="metadata" />
+      <div className="serene-overlay" aria-hidden="true" />
 
       <motion.header
         className="serene-nav"
@@ -403,18 +184,7 @@ function SereneSlide({ active }: { active: boolean }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: neuralEase }}
       >
-        <a className="serene-logo" href="#hero">AFEE Portfolio</a>
-        <nav>
-          <a href="#about">About</a>
-          <a href="#ability">Ability</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <button className="serene-menu" type="button" aria-label="Open menu">
-          <span />
-          <span />
-          <span />
-        </button>
+        <PortfolioNavigation className="serene-portfolio-nav" />
       </motion.header>
 
       <motion.div
@@ -423,8 +193,20 @@ function SereneSlide({ active }: { active: boolean }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.28, duration: 0.95, ease: neuralEase }}
       >
-        <h2>Multi-terminal experiences. Intelligent visual systems.</h2>
-        <p>UI/UX, AI design, brand systems, and enterprise product cases shaped for manufacturing, digital twin, XR interaction, and B-end platforms.</p>
+        <p className="serene-eyebrow">AFEE / MULTI-PLATFORM EXPERIENCE DESIGN</p>
+        <h1>
+          <span>多端多场景</span>
+          <span>体验设计</span>
+        </h1>
+        <div className="serene-content-meta">
+          <p className="serene-value">把复杂企业系统，设计成可理解、可执行、可规模化的产品体验。</p>
+          <div className="serene-tags" aria-label="Core capabilities">
+            <span>B端复杂系统</span>
+            <span>Design System</span>
+            <span>AI 体验</span>
+            <span>跨端协同</span>
+          </div>
+        </div>
       </motion.div>
 
       <motion.aside
@@ -433,90 +215,20 @@ function SereneSlide({ active }: { active: boolean }) {
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ delay: 0.58, duration: 1, ease: neuralEase }}
       >
-        <img className="serene-rainbow" src={sereneAssets.rainbow} alt="" />
-        <img className="serene-cloud serene-cloud-left" src={sereneAssets.cloud} alt="" />
-        <img className="serene-cloud serene-cloud-right" src={sereneAssets.cloud} alt="" />
-        <blockquote>
-          “A portfolio focused on connecting users, scenarios, and future-facing systems through precise visual language and scalable design assets.”
-        </blockquote>
-        <p>Afee -- UI / UX Designer</p>
+        <div className="serene-proof-list" aria-label="Career summary">
+          <p><strong>2016 — NOW</strong><span>综合职业经历</span></p>
+          <p><strong>2021 — NOW</strong><span>企业产品设计与管理</span></p>
+        </div>
+        <div className="serene-actions">
+          <a href="#projects">查看核心案例 <ArrowRight size={16} /></a>
+          <a href="#resume">查看网页版简历</a>
+        </div>
       </motion.aside>
-
-      <div className="serene-sound" aria-hidden="true">
-        <span><i /></span>
-        <p>Experience<br />with sound</p>
-      </div>
     </section>
   )
 }
 
-function HeroCarousel() {
-  const [activeSlide, setActiveSlide] = useState(0)
-  const [paused, setPaused] = useState(false)
-  const [progressKey, setProgressKey] = useState(0)
-  const pauseTimerRef = useRef<number | null>(null)
-  const slides = ['Creator Portfolio', 'Portfolio Vision'] as const
-
-  useEffect(() => {
-    if (paused) return undefined
-
-    const timer = window.setInterval(() => {
-      setActiveSlide((current) => (current + 1) % slides.length)
-      setProgressKey((current) => current + 1)
-    }, 10000)
-
-    return () => window.clearInterval(timer)
-  }, [paused, slides.length])
-
-  useEffect(() => {
-    return () => {
-      if (pauseTimerRef.current) window.clearTimeout(pauseTimerRef.current)
-    }
-  }, [])
-
-  const showSlide = (index: number) => {
-    setActiveSlide(index)
-    setProgressKey((current) => current + 1)
-    setPaused(true)
-    if (pauseTimerRef.current) window.clearTimeout(pauseTimerRef.current)
-    pauseTimerRef.current = window.setTimeout(() => setPaused(false), 1000)
-  }
-
-  return (
-    <section
-      className="home-carousel"
-      id="hero"
-      aria-label="Homepage carousel"
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
-    >
-      <div className={`carousel-slide ${activeSlide === 0 ? 'is-active' : ''}`} aria-hidden={activeSlide !== 0}>
-        <HeroSection />
-      </div>
-      <div className={`carousel-slide ${activeSlide === 1 ? 'is-active' : ''}`} aria-hidden={activeSlide !== 1}>
-        <SereneSlide active={activeSlide === 1} />
-      </div>
-      <div className="carousel-controls" aria-label="Carousel controls">
-        {slides.map((label, index) => (
-          <button
-            className={activeSlide === index ? 'active' : ''}
-            type="button"
-            onClick={() => showSlide(index)}
-            aria-label={`Show ${label}`}
-            aria-current={activeSlide === index ? 'true' : undefined}
-            key={label}
-          >
-            {activeSlide === index && <i className="carousel-progress" key={progressKey} />}
-            <span>{String(index + 1).padStart(2, '0')}</span>
-            <b>{label}</b>
-          </button>
-        ))}
-      </div>
-    </section>
-  )
-}
-
-function MarqueeRow({ images, direction }: { images: string[]; direction: 'left' | 'right' }) {
+function MarqueeRow({ images, direction, loadImages }: { images: string[]; direction: 'left' | 'right'; loadImages: boolean }) {
   const repeated = [...images, ...images, ...images]
 
   return (
@@ -525,12 +237,9 @@ function MarqueeRow({ images, direction }: { images: string[]; direction: 'left'
         {repeated.map((src, index) => (
           <img
             className="marquee-tile"
-            src={src}
+            src={loadImages ? src : undefined}
             alt=""
             loading="lazy"
-            onError={(event) => {
-              event.currentTarget.src = index % 2 === 0 ? foxconnImage : portfolioImage
-            }}
             key={`${src}-${index}`}
           />
         ))}
@@ -542,14 +251,82 @@ function MarqueeRow({ images, direction }: { images: string[]; direction: 'left'
 function MarqueeSection() {
   const topRow = showcaseImages.slice(0, 4)
   const bottomRow = showcaseImages.slice(4, 8)
+  const sectionRef = useRef<HTMLDivElement>(null)
+  const [loadImages, setLoadImages] = useState(false)
+
+  useEffect(() => {
+    const section = sectionRef.current
+    if (!section || !('IntersectionObserver' in window)) {
+      setLoadImages(true)
+      return undefined
+    }
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return
+      setLoadImages(true)
+      observer.disconnect()
+    }, { rootMargin: '300px 0px' })
+    observer.observe(section)
+    return () => observer.disconnect()
+  }, [])
 
   return (
-    <section className="marquee-section">
-      <MarqueeRow images={topRow} direction="right" />
-      <MarqueeRow images={bottomRow} direction="left" />
+    <div className="marquee-section" ref={sectionRef}>
+      <MarqueeRow images={topRow} direction="right" loadImages={loadImages} />
+      <MarqueeRow images={bottomRow} direction="left" loadImages={loadImages} />
+    </div>
+  )
+}
+
+function ProofStrip() {
+  const proofItems = [
+    ['01', '复杂系统体验', '把分散任务与多角色协作整理为可执行工作流'],
+    ['02', '设计系统治理', '从设计原则、组件到页面模板建立复用基线'],
+    ['03', '工业数字化', '覆盖 AR 巡检、数字孪生与企业运营场景'],
+    ['04', 'AI 辅助工作流', '关注生成、审核、资产管理与人工控制节点'],
+  ] as const
+
+  return (
+    <section className="proof-section" aria-labelledby="proof-title">
+      <div className="proof-heading">
+        <span>PROOF / 01</span>
+        <h2 id="proof-title">从视觉表达走向企业产品与设计治理</h2>
+        <p>用工作流、系统规则和跨职能协作解决复杂业务问题，而不只完成界面包装。</p>
+      </div>
+      <div className="proof-grid">
+        {proofItems.map(([number, title, description]) => (
+          <article key={number}>
+            <span>{number}</span>
+            <h3>{title}</h3>
+            <p>{description}</p>
+          </article>
+        ))}
+      </div>
+      <MarqueeSection />
     </section>
   )
 }
+
+const careerTimeline = [
+  {
+    period: '2016.3 – 2016.5',
+    org: '信阳润氏电商有限公司',
+    role: '美工',
+    tasks: ['产品精修与版式设计', '产品形象包装与卖点提炼', '店铺主图与详情页设计优化', '宣传海报、画册等物料支持'],
+  },
+  {
+    period: '2016.9 – 2020.9',
+    org: '中华人民共和国73123部队',
+    role: '机关文书 / 副班长',
+    tasks: ['文书命令传达与行动方案辅助', '行政、党建事务沟通与会议记录', '档案、兵器室与部门资产管理'],
+  },
+  {
+    period: '2021.6 – 至今',
+    org: '富士康集团A事业群 IT',
+    role: 'UI设计主管',
+    tasks: ['负责制造业 IT 产品体验与项目推进', '承担方案评审与设计规范建设', '协同跨职能团队覆盖研究、交互与视觉流程', '沉淀组件、模板与设计审查机制'],
+  },
+] as const
 
 function AboutSection() {
   const profileItems = [
@@ -558,27 +335,6 @@ function AboutSection() {
     ['联系方式', '17759153261'],
     ['邮箱', 'afee0719@gmail.com'],
   ]
-  const timelineItems = [
-    {
-      period: '2016.3 – 2016.5',
-      org: '信阳润氏电商有限公司',
-      role: '美工',
-      tasks: ['产品精修与版式设计', '产品形象包装与卖点提炼', '店铺主图与详情页设计优化', '宣传海报、画册等物料支持'],
-    },
-    {
-      period: '2016.9 – 2020.9',
-      org: '中华人民共和国73123部队',
-      role: '机关文书 / 副班长',
-      tasks: ['文书命令传达与行动方案辅助', '行政、党建事务沟通与会议记录', '档案、兵器室与部门资产管理'],
-    },
-    {
-      period: '2021.6 – 至今',
-      org: '富士康集团A事业群 IT',
-      role: 'UI设计主管',
-      tasks: ['团队管理、项目落地、MES系统、智能仓储、数字孪生', '负责方案评审与设计规范建设', '带领12人UI团队，覆盖研究、交互、视觉全流程', '建立组件库与审查制度，提升设计效率30%'],
-    },
-  ]
-
   return (
     <section className="about-section-jack" id="about">
       <FadeIn delay={0.1} x={-80} y={0} duration={0.9} className="about-decor decor-moon">
@@ -597,15 +353,15 @@ function AboutSection() {
       <div className="about-content about-profile-layout">
         <div className="about-title-block">
           <FadeIn y={40}>
-            <h2 className="hero-heading section-heading">About me</h2>
+            <h1 className="hero-heading section-heading">About me</h1>
           </FadeIn>
-          <span>UI / UX Designer</span>
+          <span>Enterprise Product Experience Design</span>
         </div>
 
         <div className="about-grid">
           <FadeIn y={34} className="about-profile-card">
             <h3>张海涛</h3>
-            <strong>UI / UX Designer</strong>
+            <strong>企业级产品体验设计 / 设计管理</strong>
             <div className="about-profile-line" />
             {profileItems.map(([label, value]) => (
               <section className="about-profile-item" key={label}>
@@ -633,7 +389,7 @@ function AboutSection() {
                 <i />
               </div>
             </FadeIn>
-            {timelineItems.map((item, index) => (
+            {careerTimeline.map((item, index) => (
               <FadeIn delay={index * 0.08} y={32} className="about-timeline-row" key={item.period}>
                 <div className="about-timeline-main">
                   <span className="about-dot" />
@@ -654,13 +410,44 @@ function AboutSection() {
   )
 }
 
+function LeadershipSummary() {
+  const items = [
+    ['设计评审', '统一目标、场景与交付标准。'],
+    ['资产治理', '沉淀组件、模板与检查清单。'],
+    ['跨职能推进', '对齐产品、研发、业务与测试。'],
+  ] as const
+
+  return (
+    <section className="leadership-summary" aria-labelledby="leadership-summary-title">
+      <div className="leadership-summary-intro">
+        <span>LEADERSHIP / 03</span>
+        <h2 id="leadership-summary-title">
+          <span>让设计</span>
+          <span>真正落地</span>
+        </h2>
+        <p>以评审机制、设计资产与跨职能协作，持续提升交付质量。</p>
+        <a href="#leadership">查看实践 <ArrowRight size={17} /></a>
+      </div>
+      <div className="leadership-summary-grid">
+        {items.map(([title, description], index) => (
+          <article key={title}>
+            <span>{String(index + 1).padStart(2, '0')}</span>
+            <h3>{title}</h3>
+            <p>{description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 const abilityBars = [
-  ['跨部协作', 'Cross-functional Collaboration', 86],
-  ['产品体验', 'Product Experience', 84],
-  ['AIGC 能力', 'AIGC Capability', 78],
-  ['系统搭建', 'System Building', 86],
-  ['交互设计', 'Interaction Design', 85],
-  ['项目管理', 'Project Management', 66],
+  ['跨部协作', 'Cross-functional Collaboration'],
+  ['产品体验', 'Product Experience'],
+  ['AIGC 能力', 'AIGC Capability'],
+  ['系统搭建', 'System Building'],
+  ['交互设计', 'Interaction Design'],
+  ['项目管理', 'Project Management'],
 ] as const
 
 const approachItems = [
@@ -686,7 +473,7 @@ function ServicesSection() {
         ))}
       </div>
       <div className="ability-shell">
-        <h2>Ability</h2>
+        <h1>Ability</h1>
         <p className="ability-kicker">个人能力 <span>/ Core Competencies</span></p>
 
         <article className="ability-section">
@@ -716,7 +503,7 @@ function ServicesSection() {
               </section>
               <section className="ability-card">
                 <h4>核心标签 <span>/ Core Tags</span></h4>
-                <p className="ability-tags">5年制造业IT设计团队管理&nbsp; | &nbsp;4年带队机关经验&nbsp; | &nbsp;精通MES/ERP/智能仓储/数字孪生全链路设计&nbsp; | &nbsp;工厂数字化转型项目落地经验&nbsp; | &nbsp;令行禁止，使命必达</p>
+                <p className="ability-tags">制造业 IT 产品体验&nbsp; | &nbsp;设计评审与资产治理&nbsp; | &nbsp;MES / 智能仓储 / 数字孪生场景&nbsp; | &nbsp;跨职能项目推进</p>
               </section>
             </div>
           </div>
@@ -730,11 +517,11 @@ function ServicesSection() {
             <section className="ability-card ability-card-wide">
               <h4>技能维度 <span>/ Skill Dimensions</span></h4>
               <div className="ability-bars">
-                {abilityBars.map(([label, subLabel, value]) => (
+                {abilityBars.map(([label, subLabel]) => (
                   <div className="ability-bar" key={label}>
                     <strong>{label}</strong>
                     <em>{subLabel}</em>
-                    <span><i style={{ width: `${value}%` }} /></span>
+                    <span><i /></span>
                   </div>
                 ))}
               </div>
@@ -806,39 +593,59 @@ const projects = [
     number: '01',
     category: '悟空智能点检',
     name: 'AR Industrial Inspection System',
+    summary: '把任务接收、路径导航、设备识别与异常协作整理为连续的现场巡检工作流。',
+    role: '体验设计 / 交互 / UI',
+    status: '脱敏展示',
+    tags: ['Workflow Redesign', 'Spatial Interaction', 'Multi-device Experience'],
     actions: [{ href: '#wukong-device', label: 'View Case' }],
-    images: [wukongArScreens, wukongCover, wukongArScreens],
+    images: [wukongArScreens, wukongCover],
   },
   {
     number: '02',
     category: '自建设计平台及B端图标库',
     name: 'ADesign Platform & B-End Icon Library',
+    summary: '统一规范、组件、模板与 AI 生成入口，降低设计资产查找、复用与协作成本。',
+    role: '平台规划 / Design System / UI',
+    status: '脱敏展示',
+    tags: ['Design System', 'AI-assisted Workflow', 'Asset Governance'],
     actions: [
       { href: '#adesign-platform', label: 'ADesign' },
       { href: '#b-icon-library', label: 'Icon Library' },
     ],
-    images: [adesignPlatformCase, bIconLibraryCase, adesignPlatformCase],
+    images: [adesignPlatformCase, bIconLibraryCase],
   },
   {
     number: '03',
     category: '数字孪生·智能厂区',
     name: 'Smart Industrial Campus Digital Twin',
+    summary: '将园区、设备、告警与能耗信息组织为面向运营任务的可视化决策界面。',
+    role: '信息架构 / 数据可视化 / UI',
+    status: '脱敏展示',
+    tags: ['Industrial Dashboard', 'Information Architecture', 'Digital Twin'],
     actions: [{ href: '#digital-twin-park', label: 'View Case' }],
-    images: [digitalTwinParkCase, digitalTwinParkCase, digitalTwinParkCase],
+    images: [digitalTwinParkCase],
   },
   {
     number: '04',
     category: '小米智能驾舱-试设计',
     name: 'Xiaomi Smart Cockpit Concept Design',
+    summary: '围绕停车休息场景组织座椅、氛围、影音与安全条件的联动体验。',
+    role: '概念体验 / UI',
+    status: '概念设计',
+    tags: ['Scenario Design', 'Cockpit UI', 'Multi-device Experience'],
     actions: [{ href: '#xiaomi-cockpit', label: 'View Case' }],
-    images: [xiaomiCockpitCase, xiaomiCockpitCase, xiaomiCockpitCase],
+    images: [xiaomiCockpitCase],
   },
   {
     number: '05',
     category: '企业级B端组件化',
     name: 'Enterprise Component System',
+    summary: '以 Token、基础组件、业务组件和页面模板支撑跨系统一致性交付。',
+    role: 'Design System / UI Governance',
+    status: '脱敏展示',
+    tags: ['Design System', 'Component Governance', 'Industrial UI'],
     actions: [{ href: '#enterprise-component-system', label: 'View Case' }],
-    images: [enterpriseComponentSystemCase, enterpriseComponentSystemCase, enterpriseComponentSystemCase],
+    images: [enterpriseComponentSystemCase],
   },
 ]
 
@@ -865,22 +672,34 @@ function ProjectCard({
       >
         <div className="project-top">
           <strong>{project.number}</strong>
-          <span>{project.category}</span>
-          <h3>{project.name}</h3>
+          <div className="project-title-group">
+            <span>{project.category}</span>
+            <h3>{project.name}</h3>
+          </div>
+          <div className="project-context">
+            <b>{project.status}</b>
+            <p>{project.summary}</p>
+            <small>我的角色：{project.role}</small>
+            <ul>
+              {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
+            </ul>
+          </div>
           <div className="project-actions">
             {project.actions.map((action) => (
               <LiveProjectButton href={action.href} label={action.label} key={action.href} />
             ))}
           </div>
         </div>
-        <div className="project-images">
-          <div className="project-left">
-            <img src={project.images[0]} alt={`${project.name} detail one`} loading="lazy" />
-            <img src={project.images[1]} alt={`${project.name} detail two`} loading="lazy" />
-          </div>
-          <div className="project-right">
-            <img src={project.images[2]} alt={`${project.name} hero`} loading="lazy" />
-          </div>
+        <div className={`project-images project-images-${project.images.length}`}>
+          {project.images.map((src, imageIndex) => (
+            <figure className={imageIndex === 0 ? 'project-image-primary' : 'project-image-secondary'} key={src}>
+              <img
+                src={src}
+                alt={`${project.name} ${imageIndex === 0 ? 'project overview' : 'supporting interface'}`}
+                loading="lazy"
+              />
+            </figure>
+          ))}
         </div>
       </motion.article>
     </div>
@@ -897,18 +716,82 @@ function ProjectsSection() {
   return (
     <section className="projects-section" id="projects" ref={ref}>
       <h2 className="hero-heading section-heading">Project</h2>
+      <div className="projects-intro">
+        <span>SELECTED WORK / 03</span>
+        <p>三项代表案例分别覆盖现场工作流、设计资产平台与工业运营决策。</p>
+      </div>
       <div className="project-stack">
-        {projects.map((project, index) => (
+        {projects.slice(0, 3).map((project, index) => (
           <ProjectCard
             project={project}
             index={index}
-            total={projects.length}
+            total={3}
             progress={scrollYProgress}
             key={project.number}
           />
         ))}
       </div>
+      <div className="secondary-work-links" aria-label="Additional work">
+        <span>专项补充</span>
+        <a href="#xiaomi-cockpit">小米智能驾舱概念设计 <ArrowRight size={15} /></a>
+        <a href="#enterprise-component-system">企业级组件体系 <ArrowRight size={15} /></a>
+      </div>
     </section>
+  )
+}
+
+function ContactQrModal({ open, onClose }: { open: boolean; onClose: () => void }) {
+  const modalRef = useRef<HTMLDivElement>(null)
+  const closeRef = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!open) return undefined
+
+    const trigger = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    closeRef.current?.focus()
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        onClose()
+        return
+      }
+
+      if (event.key !== 'Tab' || !modalRef.current) return
+      const focusable = Array.from(
+        modalRef.current.querySelectorAll<HTMLElement>('button, a[href]'),
+      ).filter((element) => !element.hasAttribute('disabled'))
+      if (focusable.length === 0) return
+
+      const first = focusable[0]
+      const last = focusable[focusable.length - 1]
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault()
+        last.focus()
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault()
+        first.focus()
+      }
+    }
+
+    window.addEventListener('keydown', onKeyDown)
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      trigger?.focus()
+    }
+  }, [onClose, open])
+
+  if (!open) return null
+
+  return (
+    <div ref={modalRef} className="qr-modal" role="dialog" aria-modal="true" aria-label="微信二维码">
+      <button className="qr-modal-backdrop" type="button" aria-label="关闭二维码弹窗" onClick={onClose} />
+      <div className="qr-card">
+        <button ref={closeRef} className="qr-close" type="button" onClick={onClose} aria-label="关闭">×</button>
+        <img src={wechatQr} alt="微信二维码" />
+        <div className="qr-actions">
+          <a href={wechatQr} download="afee-wechat-qr.jpg">保存二维码</a>
+        </div>
+      </div>
+    </div>
   )
 }
 
@@ -922,32 +805,100 @@ function ContactSection() {
         <a href="tel:17759153261">17759153261</a>
         <a href="mailto:afee0719@gmail.com">afee0719@gmail.com</a>
       </div>
-      <button className="qr-contact-button" type="button" onClick={() => setShowQr(true)}>
-        联系我
+      <div className="contact-actions">
+        <button className="qr-contact-button" type="button" onClick={() => setShowQr(true)}>
+          联系我
+        </button>
+        <a className="contact-resume-link" href="#resume">查看网页版简历</a>
+      </div>
+      <ContactQrModal open={showQr} onClose={() => setShowQr(false)} />
+    </section>
+  )
+}
+
+function CaseMetaGrid({
+  items,
+  light = false,
+}: {
+  items: readonly (readonly [string, string])[]
+  light?: boolean
+}) {
+  return (
+    <div className={`case-meta-grid${light ? ' is-light' : ''}`} aria-label="项目基本信息">
+      {items.map(([label, value]) => (
+        <section key={label}>
+          <span>{label}</span>
+          <strong>{value}</strong>
+        </section>
+      ))}
+    </div>
+  )
+}
+
+function ZoomableImage({
+  src,
+  alt,
+  loading = 'lazy',
+}: {
+  src: string
+  alt: string
+  loading?: 'eager' | 'lazy'
+}) {
+  const [open, setOpen] = useState(false)
+  const triggerRef = useRef<HTMLButtonElement>(null)
+  const closeRef = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!open) return undefined
+
+    const trigger = triggerRef.current
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    closeRef.current?.focus()
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOpen(false)
+      if (event.key === 'Tab') {
+        event.preventDefault()
+        closeRef.current?.focus()
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      document.body.style.overflow = previousOverflow
+      trigger?.focus()
+    }
+  }, [open])
+
+  return (
+    <>
+      <button ref={triggerRef} className="zoomable-image" type="button" onClick={() => setOpen(true)} aria-label={`放大查看：${alt}`}>
+        <img src={src} alt={alt} loading={loading} />
+        <span>点击放大</span>
       </button>
-      {showQr && (
-        <div className="qr-modal" role="dialog" aria-modal="true" aria-label="微信二维码">
-          <button className="qr-modal-backdrop" type="button" aria-label="关闭二维码弹窗" onClick={() => setShowQr(false)} />
-          <div className="qr-card">
-            <button className="qr-close" type="button" onClick={() => setShowQr(false)} aria-label="关闭">×</button>
-            <img src={wechatQr} alt="微信二维码" />
-            <div className="qr-actions">
-              <a href={wechatQr} download="afee-wechat-qr.jpg">保存二维码</a>
-            </div>
-          </div>
+      {open && (
+        <div className="image-lightbox" role="dialog" aria-modal="true" aria-label={`图片预览：${alt}`} onClick={(event) => {
+          if (event.target === event.currentTarget) setOpen(false)
+        }}>
+          <button ref={closeRef} type="button" onClick={() => setOpen(false)} aria-label="关闭图片预览"><X size={21} /></button>
+          <img src={src} alt={alt} />
         </div>
       )}
-    </section>
+    </>
   )
 }
 
 function WukongProjectPage() {
   const specs = [
-    ['产品定位', 'AR 智能巡检设备'],
-    ['核心场景', '工业设备点检 / 数据透视 / 异常协作'],
-    ['设计关键词', '火眼识别 / 导航巡检 / 远程专家'],
-    ['交付内容', '系统体验设计 / UI 视觉 / 案例包装'],
-  ]
+    ['项目状态', '脱敏展示'],
+    ['我的角色', '体验设计 / 交互 / UI'],
+    ['项目周期', '阶段性项目'],
+    ['团队协作', '产品 / 研发 / 业务'],
+    ['负责范围', '工作流 / 原型 / 视觉'],
+    ['定性结果', '串联任务、识别与异常协作'],
+  ] as const
   const features = ['火眼识别', '数据透视', '智能巡检', '远程协作']
   const caseSections = [
     ['01', '任务接收与导航', '将巡检任务、路径指引、设备状态整合到 AR 视野中，降低现场操作判断成本。'],
@@ -967,24 +918,17 @@ function WukongProjectPage() {
             <p>AR 工业巡检系统</p>
             <h1>悟空智能点检</h1>
             <span>Wukong Intelligent Inspection</span>
-            <p className="wukong-hero-desc">融合 AR 点检、设备识别、数据透视、分步巡检、异常协作与报告闭环，以“悟空·火眼金睛”为核心理念，让巡检更高效、更智能、更可靠。</p>
+            <p className="wukong-hero-desc">面向工业现场点检，把任务接收、路径导航、设备识别、数据查看和异常协作组织为连续工作流，减少信息在多入口之间切换。</p>
             <div className="wukong-hero-actions">
               <a href="#wukong-case-body">View Case</a>
-              <a href="#projects">Back Home</a>
+              <a href="#projects">Back Projects</a>
             </div>
           </div>
           <div className="wukong-hero-visual">
-            <img src={wukongArScreens} alt="悟空智能点检 AR 巡检界面" />
+            <ZoomableImage src={wukongArScreens} alt="悟空智能点检 AR 巡检任务与导航界面" loading="eager" />
           </div>
         </section>
-        <div className="wukong-spec-strip">
-          {specs.map(([label, value]) => (
-            <section key={label}>
-              <span>{label}</span>
-              <strong>{value}</strong>
-            </section>
-          ))}
-        </div>
+        <CaseMetaGrid items={specs} />
       </header>
 
       <section className="wukong-white-case" id="wukong-case-body">
@@ -992,7 +936,7 @@ function WukongProjectPage() {
           <div>
             <span>01</span>
             <h2>悟空智能点检</h2>
-            <p>以高解像 AR 光波导折射算法为基础，自动贴合复杂核电/化工设备参数，辅助现场人员完成识别、巡检、协作与报告闭环。</p>
+            <p>围绕现场任务链路梳理信息优先级，在 AR 视野中集中呈现任务、路径、对象状态与协作入口。</p>
             <div className="wukong-feature-pills">
               {features.map((feature) => (
                 <b key={feature}>{feature}</b>
@@ -1012,7 +956,7 @@ function WukongProjectPage() {
         </div>
 
         <div className="wukong-long-shot">
-          <img src={wukongCaseLong} alt="悟空智能点检完整项目长图" loading="lazy" />
+          <ZoomableImage src={wukongCaseLong} alt="悟空智能点检流程、界面与状态设计案例" />
         </div>
       </section>
     </main>
@@ -1095,7 +1039,7 @@ const adesignShowcaseItems: readonly ADesignInteractiveItem[] = [
     label: 'LIBRARY',
     description: '按业务域浏览组件、规范与更新记录，快速定位可复用资产。',
     icon: Library,
-    points: ['32 个组件族', '126 个状态', '实时版本同步'],
+    points: ['组件族分层', '状态覆盖', '版本记录'],
   },
   {
     title: 'AI 自助绘图',
@@ -1183,10 +1127,10 @@ const adesignValueItems: readonly ADesignInteractiveItem[] = [
 ]
 
 const adesignImpactItems = [
-  ['40%', '重复设计周期缩短', '通过组件复用与模板化生产减少重复工作。'],
-  ['10.6 万', '单项目节省成本', '统一交付标准，降低沟通、返工与研发适配成本。'],
-  ['84.8 万/年', '设计资产价值', '让组件、模板与规范持续产生可复用的业务价值。'],
-  ['80-100 万', '年度协作价值', '通过跨团队共建与规模化应用释放组织效能。'],
+  ['规范', '统一设计资产', '用共同规则连接设计、研发与业务表达。'],
+  ['复用', '减少重复生产', '通过组件和模板承接高频产品模式。'],
+  ['协作', '明确评审与版本', '让关键决策、变更和交付边界保持透明。'],
+  ['治理', '形成维护机制', '为资产更新、质量检查与使用反馈建立闭环。'],
 ] as const
 
 const adesignFutureItems = [
@@ -1235,6 +1179,14 @@ function ADesignPlatformPage() {
   const showcase = adesignShowcaseItems[activeShowcase]
   const strategy = adesignStrategyItems[activeStrategy]
   const value = adesignValueItems[activeValue]
+  const caseMeta = [
+    ['项目状态', '脱敏展示'],
+    ['我的角色', '平台规划 / Design System / UI'],
+    ['项目周期', '持续建设'],
+    ['团队协作', '产品 / 研发 / 设计'],
+    ['负责范围', '规范 / 组件 / 模板 / AI 工作流'],
+    ['定性结果', '建立可查找、可复用、可维护的设计资产入口'],
+  ] as const
 
   return (
     <main className="adesign-page">
@@ -1300,6 +1252,7 @@ function ADesignPlatformPage() {
             )
           })}
         </div>
+        <CaseMetaGrid items={caseMeta} light />
       </header>
 
       <nav className="adesign-anchor-nav" aria-label="ADesign 案例章节导航">
@@ -1468,21 +1421,21 @@ function ADesignPlatformPage() {
             <div className="adesign-workbench-bar">
               <span /><span /><span />
               <strong>{showcase.label}</strong>
-              <button type="button" aria-label="工作台更多选项">•••</button>
+              <span aria-hidden="true">•••</span>
             </div>
             <div className="adesign-workbench-body">
               <aside>
                 <span className="is-logo">A</span>
                 {[LayoutGrid, Layers3, PenTool, Cpu].map((Icon, index) => (
-                  <button className={index === activeShowcase ? 'is-active' : ''} type="button" aria-label={`工具 ${index + 1}`} key={index}>
+                  <span className={index === activeShowcase ? 'is-active' : ''} aria-hidden="true" key={index}>
                     <Icon size={17} />
-                  </button>
+                  </span>
                 ))}
               </aside>
               <div className="adesign-workbench-canvas">
                 <header>
                   <div><span>{showcase.label}</span><h3>{showcase.title}</h3></div>
-                  <button type="button"><Sparkles size={15} />新建资产</button>
+                  <span><Sparkles size={15} />资产工作台</span>
                 </header>
                 <div className="adesign-canvas-grid">
                   {showcase.points.map((point, index) => (
@@ -1683,7 +1636,7 @@ function DesignAssetCasePage({
         </section>
       </header>
       <section className="design-case-long">
-        <img src={image} alt={`${title}完整案例长图`} />
+        <ZoomableImage src={image} alt={`${title}设计规范、组件与应用案例`} />
       </section>
     </main>
   )
@@ -1691,15 +1644,47 @@ function DesignAssetCasePage({
 
 function DigitalTwinProjectPage() {
   const [scrollWindow, setScrollWindow] = useState<Window | null>(null)
+  const caseMeta = [
+    ['项目状态', '脱敏展示'],
+    ['我的角色', '信息架构 / 数据可视化 / UI'],
+    ['项目周期', '阶段性项目'],
+    ['团队协作', '产品 / 研发 / 园区业务'],
+    ['负责范围', '运营总览 / 设备监控 / 告警 / 能耗'],
+    ['定性结果', '统一园区对象、状态与任务入口'],
+  ] as const
 
   return (
     <main className="digital-twin-embed-page">
-      <iframe
-        className="digital-twin-embed"
-        src="/digital-twin/index.html"
-        title="厂区数字孪生运营平台完整案例"
-        onLoad={(event) => setScrollWindow(event.currentTarget.contentWindow)}
-      />
+      <header className="digital-twin-case-hero">
+        <nav>
+          <a href="#projects">← Back Projects</a>
+          <span>FOXC0NN DIGITAL TWIN CASE</span>
+        </nav>
+        <div className="digital-twin-case-grid">
+          <div>
+            <p>SMART INDUSTRIAL CAMPUS</p>
+            <h1>厂区数字孪生运营平台</h1>
+            <strong>连接园区、设备与数据，支撑运营判断和异常处置。</strong>
+            <p>面对园区信息分散、监控对象复杂和角色关注点不同的问题，重新组织总览、设备、告警与能耗信息，让管理者先看全局、再定位对象、最后进入任务。</p>
+          </div>
+          <img src={digitalTwinParkCase} alt="厂区数字孪生运营平台概览" loading="eager" />
+        </div>
+        <CaseMetaGrid items={caseMeta} />
+      </header>
+      <section className="digital-twin-case-frame" aria-labelledby="digital-twin-full-case">
+        <div>
+          <span>INTERACTIVE CASE</span>
+          <h2 id="digital-twin-full-case">完整交互案例</h2>
+          <p>以下内容为脱敏后的交互式案例，可切换章节与界面状态。</p>
+        </div>
+        <iframe
+          className="digital-twin-embed"
+          src="/digital-twin/index.html"
+          title="厂区数字孪生运营平台完整案例"
+          loading="lazy"
+          onLoad={(event) => setScrollWindow(event.currentTarget.contentWindow)}
+        />
+      </section>
       <BackToTopButton scrollTarget={scrollWindow} />
     </main>
   )
@@ -1781,11 +1766,11 @@ function XiaomiCockpitProjectPage() {
       <section className="xiaomi-case-body">
         <div className="xiaomi-quick-actions">
           {['方案背景', '竞品分析', '体验流程', '核心体验', '注意事项'].map((item) => (
-            <button type="button" key={item}>{item}</button>
+            <span key={item}>{item}</span>
           ))}
         </div>
         <div className="xiaomi-long-shot">
-          <img src={xiaomiCockpitCase} alt="小米智能驾舱休息模式完整项目长图" />
+          <ZoomableImage src={xiaomiCockpitCase} alt="小米智能驾舱休息模式场景、流程与界面案例" />
         </div>
       </section>
     </main>
@@ -1839,21 +1824,249 @@ function EnterpriseComponentProjectPage() {
       </header>
 
       <section className="enterprise-case-body">
+        <section className="enterprise-asset-library" aria-labelledby="enterprise-asset-library-title">
+          <div className="enterprise-asset-heading">
+            <div>
+              <span>05 / INTERACTIVE ASSET LIBRARY</span>
+              <h2 id="enterprise-asset-library-title">企业视觉资产系统</h2>
+              <p>将图标、加载反馈、空状态、业务状态与插画素材统一纳入可搜索、可筛选、可下载的设计资产库。</p>
+            </div>
+            <dl className="enterprise-asset-stats">
+              <div><dt>500</dt><dd>Icons</dd></div>
+              <div><dt>20</dt><dd>Loaders</dd></div>
+              <div><dt>32</dt><dd>Empty States</dd></div>
+              <div><dt>152</dt><dd>Extended Assets</dd></div>
+            </dl>
+          </div>
+
+          <div className="enterprise-asset-frame">
+            <div className="enterprise-asset-toolbar">
+              <div>
+                <strong>LIVE ASSET SYSTEM</strong>
+                <span>V4.1.0 · SEARCH / FILTER / THEME / DOWNLOAD</span>
+              </div>
+              <a href={enterpriseAssetLibraryUrl} target="_blank" rel="noreferrer">
+                独立打开 <ArrowRight size={16} />
+              </a>
+            </div>
+            <iframe
+              src={enterpriseAssetLibraryUrl}
+              title="AFEE 企业视觉资产系统"
+              loading="lazy"
+            />
+          </div>
+        </section>
+
+        <div className="enterprise-case-archive">
+          <span>COMPONENT SYSTEM CASE ARCHIVE</span>
+          <h2>组件体系设计总览</h2>
+        </div>
         <div className="enterprise-quick-actions">
           {['设计基础', '基础组件', '业务组件', '页面模板', '工业主题'].map((item) => (
-            <button type="button" key={item}>{item}</button>
+            <span key={item}>{item}</span>
           ))}
         </div>
         <div className="enterprise-long-shot">
-          <img src={enterpriseComponentSystemCase} alt="企业级B端组件化完整项目长图" />
+          <ZoomableImage src={enterpriseComponentSystemCase} alt="企业级B端组件系统、业务组件与页面模板案例" />
         </div>
       </section>
     </main>
   )
 }
 
+function RecruitingPageHeader({ label }: { label: string }) {
+  return (
+    <header className="recruiting-page-header">
+      <a href="#hero" aria-label="返回首页">AFEE</a>
+      <span>{label}</span>
+      <PortfolioNavigation />
+    </header>
+  )
+}
+
+function AboutPage() {
+  return (
+    <main className="recruiting-page about-page">
+      <RecruitingPageHeader label="ABOUT / PROFILE" />
+      <AboutSection />
+      <section className="about-next-step">
+        <span>NEXT</span>
+        <h2>从个人经历继续查看能力结构与设计方法</h2>
+        <a href="#ability">进入 Ability Archive <ArrowRight size={17} /></a>
+      </section>
+    </main>
+  )
+}
+
+const leadershipCases = [
+  {
+    number: '01',
+    title: '企业设计资产治理',
+    context: '多业务系统长期并行，界面规则、组件状态和交付方式逐渐分散。',
+    task: '建立团队可理解、研发可执行、业务可扩展的共同设计基线。',
+    action: '组织规则梳理与设计评审，把高频模式沉淀为 Token、组件、模板和检查清单，并明确资产维护边界。',
+    result: '形成可查找、可复用、可持续维护的设计资产入口，降低跨项目重复解释。',
+    reflection: '设计系统的价值不在组件数量，而在规则能否进入日常协作和质量判断。',
+  },
+  {
+    number: '02',
+    title: '复杂工业产品推进',
+    context: '现场任务涉及业务、产品、研发与设备数据，多角色对信息优先级理解不同。',
+    task: '让需求、关键流程和交付标准在跨职能团队中保持一致。',
+    action: '以场景和任务为单位组织工作坊、原型评审与风险清单，用可视化流程连接业务规则和界面方案。',
+    result: '让关键决策、异常路径和版本变化更透明，支持方案持续迭代。',
+    reflection: '复杂项目首先需要建立共同问题框架，再讨论具体界面表达。',
+  },
+] as const
+
+function LeadershipPage() {
+  const mechanisms = [
+    ['评审机制', '目标、场景、约束、风险与验收标准'],
+    ['质量机制', '关键流程走查、状态覆盖与交付检查'],
+    ['资产机制', '组件、模板、规则与版本记录'],
+    ['协同机制', '决策记录、责任边界与变更同步'],
+    ['成长机制', '案例复盘、方法共享与实践反馈'],
+  ] as const
+
+  return (
+    <main className="recruiting-page leadership-page">
+      <RecruitingPageHeader label="LEADERSHIP / SYSTEMS" />
+      <section className="recruiting-hero">
+        <p>DESIGN LEADERSHIP</p>
+        <h1>让设计成为团队可持续执行的产品能力</h1>
+        <span>以项目推进、质量机制与资产治理说明我如何组织复杂工作，而不是罗列抽象管理词。</span>
+      </section>
+      <section className="leadership-case-list" aria-label="领导力案例">
+        {leadershipCases.map((item) => (
+          <article className="leadership-case" key={item.number}>
+            <header><span>{item.number}</span><h2>{item.title}</h2><b>脱敏案例 / 定性结果</b></header>
+            <div>
+              <section><span>SITUATION</span><p>{item.context}</p></section>
+              <section><span>TASK</span><p>{item.task}</p></section>
+              <section><span>ACTION</span><p>{item.action}</p></section>
+              <section><span>RESULT</span><p>{item.result}</p></section>
+              <section><span>REFLECTION</span><p>{item.reflection}</p></section>
+            </div>
+          </article>
+        ))}
+      </section>
+      <section className="leadership-mechanisms">
+        <div><span>OPERATING SYSTEM</span><h2>设计管理的五个日常抓手</h2></div>
+        <div>
+          {mechanisms.map(([title, description], index) => (
+            <article key={title}><span>{String(index + 1).padStart(2, '0')}</span><h3>{title}</h3><p>{description}</p></article>
+          ))}
+        </div>
+      </section>
+    </main>
+  )
+}
+
+function ResumePage() {
+  return (
+    <main className="recruiting-page resume-page">
+      <RecruitingPageHeader label="RESUME / WEB VERSION" />
+      <section className="resume-hero">
+        <div>
+          <p>张海涛 / AFEE</p>
+          <h1>企业级产品体验设计<br />与设计管理</h1>
+        </div>
+        <div className="resume-contact">
+          <a href="tel:17759153261">17759153261</a>
+          <a href="mailto:afee0719@gmail.com">afee0719@gmail.com</a>
+          <span>深圳</span>
+        </div>
+      </section>
+      <section className="resume-summary">
+        <span>PROFILE</span>
+        <p>专注制造业与企业级平台体验设计，覆盖复杂工作流、Design System、工业可视化、AI 辅助设计与跨端交互。能够从问题定义、信息架构和原型推进到视觉交付、设计评审与资产治理。</p>
+      </section>
+      <section className="resume-experience">
+        <header><span>01</span><h2>工作经历</h2></header>
+        {careerTimeline.map((item) => (
+          <article key={item.period}>
+            <div><strong>{item.period}</strong><h3>{item.org}</h3><span>{item.role}</span></div>
+            <ul>{item.tasks.map((task) => <li key={task}>{task}</li>)}</ul>
+          </article>
+        ))}
+      </section>
+      <section className="resume-cases">
+        <header><span>02</span><h2>代表案例</h2></header>
+        <div>
+          {projects.slice(0, 3).map((project) => (
+            <a href={project.actions[0].href} key={project.number}>
+              <span>{project.number} / {project.status}</span>
+              <h3>{project.category}</h3>
+              <p>{project.summary}</p>
+              <small>{project.role}</small>
+            </a>
+          ))}
+        </div>
+      </section>
+      <section className="resume-education">
+        <span>03</span><h2>教育背景</h2><p>郑州大学 / 视觉传达专业</p>
+      </section>
+      <section className="resume-footer-cta">
+        <a href="#recruiter">打开招聘者速览</a>
+        <a href="#contact">联系我</a>
+      </section>
+    </main>
+  )
+}
+
+function RecruiterPage() {
+  return (
+    <main className="recruiting-page recruiter-page">
+      <div className="recruiter-toolbar">
+        <a href="#resume">← 完整简历</a>
+        <button type="button" onClick={() => window.print()}><Printer size={16} />打印 / 保存 PDF</button>
+      </div>
+      <section className="recruiter-head">
+        <div><span>AFEE / 张海涛</span><h1>企业级产品体验设计<br />设计管理</h1></div>
+        <p>制造业 IT 产品体验、复杂工作流、设计系统治理、工业可视化与 AI 辅助设计。</p>
+      </section>
+      <section className="recruiter-proof">
+        <article><span>EXPERIENCE</span><strong>2016 — NOW</strong><p>综合职业经历</p></article>
+        <article><span>FOCUS</span><strong>2021 — NOW</strong><p>企业产品设计与管理</p></article>
+        <article><span>LOCATION</span><strong>SHENZHEN</strong><p>可联系沟通</p></article>
+      </section>
+      <section className="recruiter-cases">
+        <header><span>SELECTED CASES</span><h2>三项代表工作</h2></header>
+        {projects.slice(0, 3).map((project) => (
+          <article key={project.number}>
+            <span>{project.number}</span>
+            <div><h3>{project.category}</h3><p>{project.summary}</p></div>
+            <div><b>{project.status}</b><small>{project.role}</small></div>
+          </article>
+        ))}
+      </section>
+      <section className="recruiter-leadership">
+        <span>LEADERSHIP</span>
+        <h2>评审机制 · 资产治理 · 跨职能推进</h2>
+        <p>用目标、流程、规则和维护机制组织设计工作，让团队对关键决策和交付质量形成共同理解。</p>
+      </section>
+      <footer className="recruiter-footer">
+        <a href="tel:17759153261">17759153261</a>
+        <a href="mailto:afee0719@gmail.com">afee0719@gmail.com</a>
+      </footer>
+    </main>
+  )
+}
+
+function NotFoundPage() {
+  return (
+    <main className="not-found-page">
+      <span>404 / PAGE NOT FOUND</span>
+      <h1>这条路径没有对应内容</h1>
+      <p>页面可能已移动，或链接尚未发布。</p>
+      <div><a href="#hero">返回首页</a><a href="#projects">查看项目</a></div>
+    </main>
+  )
+}
+
 function FloatingNavigation() {
   const [docked, setDocked] = useState(false)
+  const [showQr, setShowQr] = useState(false)
 
   useEffect(() => {
     let frame = 0
@@ -1882,9 +2095,16 @@ function FloatingNavigation() {
   }, [])
 
   return (
-    <div className={`floating-nav-shell ${docked ? 'is-docked' : ''}`} aria-hidden={!docked}>
-      <PortfolioNavigation className="floating-nav" />
-    </div>
+    <>
+      <div className={`floating-nav-shell ${docked ? 'is-docked' : ''}`} aria-hidden={!docked}>
+        <PortfolioNavigation
+          className="floating-nav floating-nav-inline"
+          inlineOnMobile
+          onContact={() => setShowQr(true)}
+        />
+      </div>
+      <ContactQrModal open={showQr} onClose={() => setShowQr(false)} />
+    </>
   )
 }
 
@@ -1953,7 +2173,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (!['#hero', '#about', '#projects', '#contact'].includes(hash)) return
+    if (!['#hero', '#projects', '#contact'].includes(hash)) return
 
     const frame = window.requestAnimationFrame(() => {
       document.querySelector(hash)?.scrollIntoView({ block: 'start' })
@@ -1962,12 +2182,103 @@ export default function App() {
     return () => window.cancelAnimationFrame(frame)
   }, [hash])
 
+  useEffect(() => {
+    const pageRoutes = [
+      '#about',
+      '#ability',
+      '#leadership',
+      '#resume',
+      '#recruiter',
+      '#wukong-device',
+      '#adesign-platform',
+      '#b-icon-library',
+      '#digital-twin-park',
+      '#xiaomi-cockpit',
+      '#enterprise-component-system',
+    ]
+    if (!pageRoutes.includes(hash)) return
+
+    const frame = window.requestAnimationFrame(() => window.scrollTo({ top: 0 }))
+    return () => window.cancelAnimationFrame(frame)
+  }, [hash])
+
+  useEffect(() => {
+    const routeTitles: Record<string, string> = {
+      '#about': 'About | AFEE Portfolio',
+      '#ability': 'Ability | AFEE Portfolio',
+      '#leadership': 'Leadership | AFEE Portfolio',
+      '#resume': 'Resume | AFEE Portfolio',
+      '#recruiter': 'Recruiter View | AFEE Portfolio',
+      '#wukong-device': '悟空智能点检 | AFEE Portfolio',
+      '#adesign-platform': 'ADesign Platform | AFEE Portfolio',
+      '#b-icon-library': 'B端图标库 | AFEE Portfolio',
+      '#digital-twin-park': '厂区数字孪生运营平台 | AFEE Portfolio',
+      '#xiaomi-cockpit': '小米智能驾舱概念设计 | AFEE Portfolio',
+      '#enterprise-component-system': '企业级B端组件化 | AFEE Portfolio',
+    }
+
+    const routeDescriptions: Record<string, string> = {
+      '#about': 'AFEE 的职业经历、企业产品设计背景与公开联系方式。',
+      '#ability': 'AFEE 在复杂系统、协作、设计治理与产品体验方面的能力结构。',
+      '#leadership': '通过项目推进与设计资产治理案例，说明 AFEE 的设计领导力与协作机制。',
+      '#resume': 'AFEE 的网页版简历，包含工作经历、代表项目、教育背景与联系方式。',
+      '#recruiter': '面向招聘方的 AFEE 作品集速览，集中展示代表项目、职责与设计领导力。',
+      '#wukong-device': '悟空 AR 智能点检案例：任务接收、路径导航、设备识别与异常协作工作流。',
+      '#adesign-platform': 'ADesign 企业 AIGC 设计平台案例：规范、组件、模板与设计资产协作。',
+      '#b-icon-library': '面向企业级业务域的 B 端图标库与使用规范案例。',
+      '#digital-twin-park': '厂区数字孪生运营平台案例：园区总览、设备监控、告警与能耗信息架构。',
+      '#xiaomi-cockpit': '小米智能驾舱休息模式概念设计，覆盖场景联动与安全条件。',
+      '#enterprise-component-system': '企业级 B 端组件体系案例：Token、基础组件、业务组件与页面模板。',
+    }
+
+    const knownHash = ['', '#hero', '#projects', '#contact', ...Object.keys(routeTitles)].includes(hash) || hash.startsWith('#adesign-')
+    const isUnknownRoute = !['/', '/index.html'].includes(window.location.pathname) || !knownHash
+    const title = isUnknownRoute
+      ? '404 | AFEE Portfolio'
+      : hash.startsWith('#adesign-')
+      ? routeTitles['#adesign-platform']
+      : routeTitles[hash] ?? 'AFEE | Enterprise Experience Design Portfolio'
+    const description = isUnknownRoute
+      ? '该页面不存在。返回 AFEE 作品集首页或查看精选案例。'
+      : hash.startsWith('#adesign-')
+      ? routeDescriptions['#adesign-platform']
+      : routeDescriptions[hash] ?? 'AFEE 的企业级产品体验设计作品集，聚焦复杂系统、工业数字化、Design System 与 AI 辅助工作流。'
+    const descriptionMeta = document.querySelector<HTMLMetaElement>('meta[name="description"]')
+    const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]')
+    const ogDescription = document.querySelector<HTMLMetaElement>('meta[property="og:description"]')
+
+    document.title = title
+    if (descriptionMeta) descriptionMeta.content = description
+    if (ogTitle) ogTitle.content = title
+    if (ogDescription) ogDescription.content = description
+  }, [hash])
+
+  if (!['/', '/index.html'].includes(window.location.pathname)) {
+    return <NotFoundPage />
+  }
+
   if (hash === '#wukong-device') {
     return <ProjectDetailShell><WukongProjectPage /></ProjectDetailShell>
   }
 
   if (hash === '#ability') {
-    return <AbilityPage />
+    return <ProjectDetailShell><AbilityPage /></ProjectDetailShell>
+  }
+
+  if (hash === '#about') {
+    return <ProjectDetailShell><AboutPage /></ProjectDetailShell>
+  }
+
+  if (hash === '#leadership') {
+    return <ProjectDetailShell><LeadershipPage /></ProjectDetailShell>
+  }
+
+  if (hash === '#resume') {
+    return <ProjectDetailShell><ResumePage /></ProjectDetailShell>
+  }
+
+  if (hash === '#recruiter') {
+    return <RecruiterPage />
   }
 
   if (hash.startsWith('#adesign-')) {
@@ -1989,7 +2300,7 @@ export default function App() {
   }
 
   if (hash === '#digital-twin-park') {
-    return <DigitalTwinProjectPage />
+    return <ProjectDetailShell><DigitalTwinProjectPage /></ProjectDetailShell>
   }
 
   if (hash === '#xiaomi-cockpit') {
@@ -2000,14 +2311,19 @@ export default function App() {
     return <ProjectDetailShell><EnterpriseComponentProjectPage /></ProjectDetailShell>
   }
 
+  const homeRoutes = ['', '#hero', '#projects', '#contact']
+  if (!homeRoutes.includes(hash)) {
+    return <NotFoundPage />
+  }
+
   return (
     <main className="app-shell">
       <FloatingNavigation />
       <BackToTopButton />
-      <HeroCarousel />
-      <MarqueeSection />
-      <AboutSection />
+      <HomeHero />
+      <ProofStrip />
       <ProjectsSection />
+      <LeadershipSummary />
       <ContactSection />
     </main>
   )

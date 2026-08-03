@@ -1,0 +1,8 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-kanban-view">
+  <title id="title-kanban-view">看板视图 / Kanban View</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path class="icon-accent" d="M5 3v14" />
+  <path d="M12 3v8" />
+  <path d="M19 3v18" />
+</svg>

@@ -1,0 +1,7 @@
+<!-- AFEE Enterprise Status Badge System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-labelledby="title-online">
+  <title id="title-online">在线 / Online</title>
+  <rect x=".5" y=".5" width="159" height="43" rx="21.5" fill="#ECF9F3" stroke="#BDE7D3"/>
+  <circle cx="22" cy="22" r="5" fill="#24A674"/>
+  <text x="36" y="27" fill="#177B55" font-family="'Noto Sans SC Thin','PingFang SC',sans-serif" font-size="14" font-weight="650">在线</text>
+</svg>

@@ -1,0 +1,9 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-overtime">
+  <title id="title-overtime">加班管理 / Overtime</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M12 6v6l3.644 1.822" />
+  <path class="icon-accent" d="M16 19h6" />
+  <path d="M19 16v6" />
+  <path d="M21.92 13.267a10 10 0 1 0-8.653 8.653" />
+</svg>

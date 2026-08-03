@@ -1,0 +1,5344 @@
+{
+  "title": "AFEE Enterprise Visual Asset System",
+  "version": "4.1.0",
+  "source_slots": 528,
+  "unique_icons": 500,
+  "loader_count": 20,
+  "empty_state_count": 32,
+  "status_badge_count": 24,
+  "illustration_count": 48,
+  "illustration_motion_count": 28,
+  "specification": {
+    "canvas": "24 × 24 viewBox / 64 × 64 export",
+    "optical_area": "20 × 20",
+    "stroke": "1.8, round cap, round join",
+    "primary": "#172033",
+    "accent": "#1E6BFF",
+    "accent_ratio": "15%–20% maximum",
+    "background": "transparent"
+  },
+  "collections": [
+    {
+      "id": "core-glass",
+      "name": "基础业务（原玻璃质感）",
+      "items": [
+        "resource-layout",
+        "inventory",
+        "production-planning",
+        "quality",
+        "device-management",
+        "data-reports",
+        "warehouse-management",
+        "maintenance-order",
+        "access-control",
+        "notifications",
+        "global-search",
+        "workflow"
+      ]
+    },
+    {
+      "id": "extended-glass",
+      "name": "扩展业务（原玻璃质感）",
+      "items": [
+        "ranking",
+        "categories",
+        "trending-topics",
+        "audio-books",
+        "sci-fi",
+        "energy-music",
+        "broadcast",
+        "today-news",
+        "music-radio",
+        "comedy",
+        "camera",
+        "word-capture",
+        "dialogue",
+        "interpretation",
+        "dictionary-pen",
+        "grammar-analysis",
+        "check-in-circle",
+        "essay-review",
+        "human-translation",
+        "more",
+        "shared-rent",
+        "master-room",
+        "whole-rent",
+        "metro-homes",
+        "apartment",
+        "inn",
+        "short-rent",
+        "youjia",
+        "approval",
+        "dashboard",
+        "finance",
+        "projects",
+        "warning",
+        "cloud-services",
+        "security",
+        "ai-assistant",
+        "digital-twin",
+        "automation",
+        "smart-analytics",
+        "iot-platform",
+        "data-governance",
+        "command-center",
+        "model-training",
+        "attendance",
+        "work-hours",
+        "timesheet",
+        "project-plan",
+        "task-tracking"
+      ]
+    },
+    {
+      "id": "project-hr",
+      "name": "项目与人力资源",
+      "items": [
+        "milestone-plan",
+        "milestone",
+        "organization",
+        "outbox",
+        "overtime",
+        "payslip",
+        "accounts-payable",
+        "payment-request",
+        "performance",
+        "permissions",
+        "positions",
+        "confirmation",
+        "process-management",
+        "production-planning",
+        "production-schedule",
+        "progress",
+        "project-acceptance",
+        "project-archive",
+        "project-budget",
+        "project-collaboration",
+        "project-delivery",
+        "project-initiation",
+        "project-management",
+        "project-plan",
+        "project-resources",
+        "quality",
+        "accounts-receivable",
+        "recruitment",
+        "requirements",
+        "resource-calendar",
+        "risk-management",
+        "payroll",
+        "schedule",
+        "settlement",
+        "shift-management",
+        "social-security",
+        "talent-pool",
+        "tasks",
+        "task-tracking",
+        "tax",
+        "team-discussion",
+        "timesheet",
+        "todo",
+        "training",
+        "position-transfer",
+        "work-hours",
+        "work-orders",
+        "workload-analysis"
+      ]
+    },
+    {
+      "id": "enterprise-ops",
+      "name": "企业运营",
+      "items": [
+        "announcements",
+        "approval-request",
+        "approval-processing",
+        "asset-claim",
+        "assets",
+        "asset-return",
+        "attendance-report",
+        "attendance-rules",
+        "attendance",
+        "bills",
+        "budget-analysis",
+        "budget-execution",
+        "budget",
+        "business-travel",
+        "calendar",
+        "change-management",
+        "collections",
+        "contract-approval",
+        "contracts",
+        "cost-management",
+        "data-reports",
+        "defects",
+        "document-center",
+        "document-sharing",
+        "warning-management",
+        "onboarding",
+        "employee-profiles",
+        "device-management",
+        "expense-request",
+        "reimbursement",
+        "outwork",
+        "file-transfer",
+        "financial-reports",
+        "gantt",
+        "work-hour-statistics",
+        "housing-fund",
+        "inbox",
+        "instant-messaging",
+        "inventory",
+        "invoices",
+        "board-management",
+        "knowledge-base",
+        "leave",
+        "mail",
+        "materials",
+        "meetings",
+        "meeting-rooms",
+        "reminders"
+      ]
+    },
+    {
+      "id": "system-tools",
+      "name": "系统工具",
+      "items": [
+        "organization",
+        "predictive-insights",
+        "project-management",
+        "recycle-bin",
+        "refresh",
+        "report-center",
+        "role-permissions",
+        "global-search",
+        "security-audit",
+        "system-settings",
+        "smart-analytics",
+        "smart-command",
+        "data-sync",
+        "tags",
+        "task-center",
+        "endpoint-management",
+        "upload",
+        "users",
+        "work-orders",
+        "workflow-orchestration"
+      ]
+    },
+    {
+      "id": "digital-platform",
+      "name": "数字化平台",
+      "items": [
+        "ai-assistant",
+        "alert-center",
+        "algorithm-models",
+        "data-analytics",
+        "api-integration",
+        "app-center",
+        "approval-workflow",
+        "automation",
+        "backup-restore",
+        "schedule-planning",
+        "online-chat",
+        "cloud-services",
+        "compliance",
+        "contracts",
+        "customers",
+        "instrument-panel",
+        "data-governance",
+        "data-visualization",
+        "data-assets",
+        "device-management",
+        "digital-factory",
+        "digital-twin",
+        "download",
+        "edge-computing",
+        "favorites",
+        "files",
+        "filter",
+        "financial-settlement",
+        "repository",
+        "form-configuration",
+        "home",
+        "import-export",
+        "aiops",
+        "inventory",
+        "iot-platform",
+        "kanban-view",
+        "knowledge-graph",
+        "knowledge-base",
+        "locations",
+        "logistics",
+        "low-code-platform",
+        "mail",
+        "mobile",
+        "model-training",
+        "module-menu",
+        "monitoring",
+        "notifications",
+        "orders"
+      ]
+    },
+    {
+      "id": "daily-office",
+      "name": "日常办公",
+      "items": [
+        "new-document",
+        "edit-document",
+        "online-document",
+        "spreadsheet",
+        "presentation",
+        "pdf-document",
+        "save",
+        "save-as",
+        "print",
+        "copy",
+        "paste",
+        "cut",
+        "undo",
+        "redo",
+        "attachment",
+        "add-attachment",
+        "send-file",
+        "document-scan",
+        "text-recognition",
+        "voice-input",
+        "screen-recording",
+        "calculator",
+        "bookmarks",
+        "recent-files",
+        "template-center",
+        "version-history",
+        "e-signature",
+        "batch-actions",
+        "cloud-drive",
+        "shared-folder",
+        "desktop-shortcut",
+        "sticky-note"
+      ]
+    },
+    {
+      "id": "meeting-collaboration",
+      "name": "会议与协同",
+      "items": [
+        "meeting-invitation",
+        "video-meeting",
+        "audio-meeting",
+        "screen-sharing",
+        "remote-assistance",
+        "raise-hand",
+        "participants",
+        "meeting-notes",
+        "meeting-agenda",
+        "meeting-vote",
+        "online-whiteboard",
+        "comments",
+        "mentions",
+        "group-chat",
+        "direct-message",
+        "shared-calendar",
+        "schedule-conflict",
+        "focus-mode",
+        "collaboration-space",
+        "collaborative-tasks"
+      ]
+    },
+    {
+      "id": "crm-sales",
+      "name": "CRM与销售",
+      "items": [
+        "lead-management",
+        "opportunities",
+        "customer-pool",
+        "customer-tiers",
+        "customer-tags",
+        "contact-management",
+        "sales-follow-up",
+        "sales-funnel",
+        "sales-target",
+        "sales-forecast",
+        "quotation",
+        "price-book",
+        "contract-signing",
+        "order-review",
+        "collection-plan",
+        "sales-commission",
+        "sales-territory",
+        "visit-plan",
+        "sales-daily",
+        "competitors",
+        "renewals",
+        "customer-credit",
+        "customer-profile",
+        "sales-ranking"
+      ]
+    },
+    {
+      "id": "procurement-supply",
+      "name": "采购与供应链",
+      "items": [
+        "purchase-request",
+        "sourcing",
+        "supplier-management",
+        "supplier-evaluation",
+        "rfq-management",
+        "quote-management",
+        "quote-comparison",
+        "purchase-orders",
+        "purchase-contracts",
+        "arrival-notice",
+        "receiving",
+        "incoming-inspection",
+        "putaway",
+        "picking",
+        "stock-transfer",
+        "stocktaking",
+        "stock-warning",
+        "batch-traceability",
+        "logistics-tracking",
+        "purchase-returns",
+        "purchase-cost",
+        "warehouse-operations",
+        "material-coding",
+        "bill-of-materials"
+      ]
+    },
+    {
+      "id": "customer-service",
+      "name": "客服与服务",
+      "items": [
+        "ticket-intake",
+        "service-queue",
+        "sla-management",
+        "smart-assignment",
+        "ticket-escalation",
+        "service-follow-up",
+        "knowledge-suggestions",
+        "bot-support",
+        "human-support",
+        "call-center",
+        "online-support",
+        "voice-of-customer",
+        "satisfaction",
+        "complaints",
+        "refunds",
+        "returns-exchanges",
+        "repair-service",
+        "remote-support",
+        "service-report",
+        "blacklist"
+      ]
+    },
+    {
+      "id": "admin-campus",
+      "name": "行政与园区",
+      "items": [
+        "visitor-management",
+        "vehicle-management",
+        "parking-management",
+        "access-management",
+        "desk-booking",
+        "room-schedule",
+        "office-supplies",
+        "seal-management",
+        "certificate-management",
+        "duty-roster",
+        "canteen",
+        "shuttle-bus",
+        "cleaning",
+        "repair-request",
+        "energy-management",
+        "security-patrol",
+        "cctv-monitoring",
+        "campus-map",
+        "asset-inventory",
+        "bulletin-board"
+      ]
+    },
+    {
+      "id": "rd-devops",
+      "name": "研发与DevOps",
+      "items": [
+        "requirement-pool",
+        "iteration-plan",
+        "sprint",
+        "development-tasks",
+        "code-repository",
+        "branch-management",
+        "merge-request",
+        "code-review",
+        "test-cases",
+        "test-execution",
+        "bug-tracking",
+        "release-plan",
+        "release",
+        "continuous-integration",
+        "automated-deployment",
+        "environment-management",
+        "service-catalog",
+        "api-documentation",
+        "log-search",
+        "performance-monitoring",
+        "incidents",
+        "on-call-response",
+        "rollback",
+        "feature-flags"
+      ]
+    },
+    {
+      "id": "risk-compliance",
+      "name": "安全、合规与风控",
+      "items": [
+        "policy-center",
+        "compliance-check",
+        "risk-identification",
+        "risk-assessment",
+        "risk-matrix",
+        "internal-control",
+        "audit-plan",
+        "audit-evidence",
+        "audit-remediation",
+        "contract-risk",
+        "supplier-risk",
+        "credit-review",
+        "fraud-detection",
+        "aml",
+        "data-privacy",
+        "data-masking",
+        "key-management",
+        "access-review",
+        "security-incidents",
+        "emergency-response"
+      ]
+    },
+    {
+      "id": "manufacturing-quality",
+      "name": "生产制造与质量",
+      "items": [
+        "production-order",
+        "production-line",
+        "process-routing",
+        "process-parameters",
+        "material-picking",
+        "material-return",
+        "production-reporting",
+        "work-in-progress",
+        "equipment-ledger",
+        "maintenance-plan",
+        "inspection-management",
+        "fault-repair",
+        "downtime-analysis",
+        "oee-analysis",
+        "quality-inspection",
+        "first-article-inspection",
+        "in-process-inspection",
+        "final-inspection",
+        "nonconforming-product",
+        "quality-traceability",
+        "capa",
+        "quality-dashboard",
+        "capacity-analysis",
+        "production-exception"
+      ]
+    },
+    {
+      "id": "talent-development",
+      "name": "人才与组织发展",
+      "items": [
+        "employee-directory",
+        "headcount-planning",
+        "headcount-budget",
+        "employee-movement",
+        "offboarding",
+        "probation-management",
+        "job-level-system",
+        "job-qualification",
+        "competency-model",
+        "performance-goals",
+        "performance-calibration",
+        "performance-review",
+        "promotion-management",
+        "salary-adjustment",
+        "bonus-management",
+        "benefits-management",
+        "leave-balance",
+        "hiring-requisition",
+        "candidate-evaluation",
+        "interview-scheduling",
+        "offer-management",
+        "training-courses",
+        "learning-path",
+        "talent-review"
+      ]
+    },
+    {
+      "id": "finance-treasury",
+      "name": "财务、资金与税务",
+      "items": [
+        "general-ledger",
+        "accounting-voucher",
+        "chart-of-accounts",
+        "treasury-planning",
+        "cash-flow",
+        "bank-accounts",
+        "bank-integration",
+        "payment-approval",
+        "receipt-clearing",
+        "reconciliation",
+        "expense-budget",
+        "travel-reimbursement",
+        "loan-management",
+        "invoice-verification",
+        "input-invoice",
+        "output-invoice",
+        "tax-filing",
+        "tax-risk",
+        "fixed-assets",
+        "asset-depreciation",
+        "cost-accounting",
+        "profit-analysis",
+        "business-analysis",
+        "financial-close"
+      ]
+    },
+    {
+      "id": "marketing-growth",
+      "name": "营销增长与客户运营",
+      "items": [
+        "marketing-campaign",
+        "campaign-plan",
+        "event-registration",
+        "channel-management",
+        "channel-partners",
+        "campaign-assets",
+        "content-operations",
+        "social-operations",
+        "user-growth",
+        "acquisition-analysis",
+        "retention-analysis",
+        "conversion-analysis",
+        "audience-segmentation",
+        "customer-journey",
+        "marketing-automation",
+        "lead-scoring",
+        "lead-assignment",
+        "customer-outreach",
+        "customer-follow-up",
+        "customer-care",
+        "membership-management",
+        "loyalty-points",
+        "coupon-management",
+        "marketing-dashboard"
+      ]
+    },
+    {
+      "id": "data-ai-governance",
+      "name": "数据智能与平台治理",
+      "items": [
+        "data-catalog",
+        "metadata-management",
+        "master-data",
+        "data-standards",
+        "data-quality",
+        "data-lineage",
+        "data-map",
+        "data-authorization",
+        "data-sharing",
+        "data-subscription",
+        "metric-management",
+        "metric-definition",
+        "tag-taxonomy",
+        "feature-management",
+        "sample-management",
+        "model-evaluation",
+        "model-release",
+        "model-monitoring",
+        "prompt-management",
+        "knowledge-retrieval",
+        "vector-database",
+        "intelligent-qa",
+        "agent-orchestration",
+        "compute-resources"
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "name": "资源排布",
+      "en": "Resource Layout",
+      "slug": "resource-layout",
+      "icon": "grid-3x3",
+      "file": "svg/resource-layout.svg"
+    },
+    {
+      "name": "库存管理",
+      "en": "Inventory",
+      "slug": "inventory",
+      "icon": "warehouse",
+      "file": "svg/inventory.svg"
+    },
+    {
+      "name": "生产计划",
+      "en": "Production Planning",
+      "slug": "production-planning",
+      "icon": "factory",
+      "file": "svg/production-planning.svg"
+    },
+    {
+      "name": "质量管理",
+      "en": "Quality",
+      "slug": "quality",
+      "icon": "badge-check",
+      "file": "svg/quality.svg"
+    },
+    {
+      "name": "设备管理",
+      "en": "Device Management",
+      "slug": "device-management",
+      "icon": "cpu",
+      "file": "svg/device-management.svg"
+    },
+    {
+      "name": "数据报表",
+      "en": "Data Reports",
+      "slug": "data-reports",
+      "icon": "chart-no-axes-combined",
+      "file": "svg/data-reports.svg"
+    },
+    {
+      "name": "仓储管理",
+      "en": "Warehouse",
+      "slug": "warehouse-management",
+      "icon": "warehouse",
+      "file": "svg/warehouse-management.svg"
+    },
+    {
+      "name": "维保工单",
+      "en": "Maintenance",
+      "slug": "maintenance-order",
+      "icon": "wrench",
+      "file": "svg/maintenance-order.svg"
+    },
+    {
+      "name": "权限控制",
+      "en": "Access Control",
+      "slug": "access-control",
+      "icon": "shield-keyhole",
+      "file": "svg/access-control.svg"
+    },
+    {
+      "name": "消息通知",
+      "en": "Notifications",
+      "slug": "notifications",
+      "icon": "bell",
+      "file": "svg/notifications.svg"
+    },
+    {
+      "name": "全局搜索",
+      "en": "Global Search",
+      "slug": "global-search",
+      "icon": "search",
+      "file": "svg/global-search.svg"
+    },
+    {
+      "name": "流程",
+      "en": "Workflow",
+      "slug": "workflow",
+      "icon": "workflow",
+      "file": "svg/workflow.svg"
+    },
+    {
+      "name": "排行榜",
+      "en": "Ranking",
+      "slug": "ranking",
+      "icon": "chart-no-axes-column-increasing",
+      "file": "svg/ranking.svg"
+    },
+    {
+      "name": "分类",
+      "en": "Categories",
+      "slug": "categories",
+      "icon": "layout-grid",
+      "file": "svg/categories.svg"
+    },
+    {
+      "name": "热门话题",
+      "en": "Trending Topics",
+      "slug": "trending-topics",
+      "icon": "hash",
+      "file": "svg/trending-topics.svg"
+    },
+    {
+      "name": "喜马拉雅",
+      "en": "Audio Books",
+      "slug": "audio-books",
+      "icon": "book-audio",
+      "file": "svg/audio-books.svg"
+    },
+    {
+      "name": "科幻基地",
+      "en": "Sci-Fi",
+      "slug": "sci-fi",
+      "icon": "orbit",
+      "file": "svg/sci-fi.svg"
+    },
+    {
+      "name": "提神音乐",
+      "en": "Energy Music",
+      "slug": "energy-music",
+      "icon": "audio-lines",
+      "file": "svg/energy-music.svg"
+    },
+    {
+      "name": "广播",
+      "en": "Broadcast",
+      "slug": "broadcast",
+      "icon": "radio",
+      "file": "svg/broadcast.svg"
+    },
+    {
+      "name": "今日热点",
+      "en": "Today’s News",
+      "slug": "today-news",
+      "icon": "flame",
+      "file": "svg/today-news.svg"
+    },
+    {
+      "name": "热歌电台",
+      "en": "Music Radio",
+      "slug": "music-radio",
+      "icon": "music-2",
+      "file": "svg/music-radio.svg"
+    },
+    {
+      "name": "相声小品",
+      "en": "Comedy",
+      "slug": "comedy",
+      "icon": "theater",
+      "file": "svg/comedy.svg"
+    },
+    {
+      "name": "拍照",
+      "en": "Camera",
+      "slug": "camera",
+      "icon": "camera",
+      "file": "svg/camera.svg"
+    },
+    {
+      "name": "取词",
+      "en": "Word Capture",
+      "slug": "word-capture",
+      "icon": "scan-text",
+      "file": "svg/word-capture.svg"
+    },
+    {
+      "name": "对话",
+      "en": "Dialogue",
+      "slug": "dialogue",
+      "icon": "messages-square",
+      "file": "svg/dialogue.svg"
+    },
+    {
+      "name": "同传",
+      "en": "Interpretation",
+      "slug": "interpretation",
+      "icon": "languages",
+      "file": "svg/interpretation.svg"
+    },
+    {
+      "name": "词典笔",
+      "en": "Dictionary Pen",
+      "slug": "dictionary-pen",
+      "icon": "highlighter",
+      "file": "svg/dictionary-pen.svg"
+    },
+    {
+      "name": "句法分析",
+      "en": "Grammar Analysis",
+      "slug": "grammar-analysis",
+      "icon": "text-search",
+      "file": "svg/grammar-analysis.svg"
+    },
+    {
+      "name": "打卡圈",
+      "en": "Check-in",
+      "slug": "check-in-circle",
+      "icon": "calendar-check-2",
+      "file": "svg/check-in-circle.svg"
+    },
+    {
+      "name": "作文批改",
+      "en": "Essay Review",
+      "slug": "essay-review",
+      "icon": "notebook-pen",
+      "file": "svg/essay-review.svg"
+    },
+    {
+      "name": "人工翻译",
+      "en": "Human Translation",
+      "slug": "human-translation",
+      "icon": "languages",
+      "file": "svg/human-translation.svg"
+    },
+    {
+      "name": "更多",
+      "en": "More",
+      "slug": "more",
+      "icon": "ellipsis",
+      "file": "svg/more.svg"
+    },
+    {
+      "name": "合租",
+      "en": "Shared Rent",
+      "slug": "shared-rent",
+      "icon": "door-open",
+      "file": "svg/shared-rent.svg"
+    },
+    {
+      "name": "主卧独卫",
+      "en": "Master Room",
+      "slug": "master-room",
+      "icon": "bed-double",
+      "file": "svg/master-room.svg"
+    },
+    {
+      "name": "整租",
+      "en": "Whole Rent",
+      "slug": "whole-rent",
+      "icon": "house",
+      "file": "svg/whole-rent.svg"
+    },
+    {
+      "name": "地铁好房",
+      "en": "Metro Homes",
+      "slug": "metro-homes",
+      "icon": "train-front",
+      "file": "svg/metro-homes.svg"
+    },
+    {
+      "name": "自如寓",
+      "en": "Apartment",
+      "slug": "apartment",
+      "icon": "building-2",
+      "file": "svg/apartment.svg"
+    },
+    {
+      "name": "自如驿",
+      "en": "Inn",
+      "slug": "inn",
+      "icon": "hotel",
+      "file": "svg/inn.svg"
+    },
+    {
+      "name": "短租",
+      "en": "Short-term Rent",
+      "slug": "short-rent",
+      "icon": "calendar-days",
+      "file": "svg/short-rent.svg"
+    },
+    {
+      "name": "友家6.0",
+      "en": "Youjia 6.0",
+      "slug": "youjia",
+      "icon": "sofa",
+      "file": "svg/youjia.svg"
+    },
+    {
+      "name": "审批",
+      "en": "Approval",
+      "slug": "approval",
+      "icon": "badge-check",
+      "file": "svg/approval.svg"
+    },
+    {
+      "name": "看板",
+      "en": "Dashboard",
+      "slug": "dashboard",
+      "icon": "panels-top-left",
+      "file": "svg/dashboard.svg"
+    },
+    {
+      "name": "财务",
+      "en": "Finance",
+      "slug": "finance",
+      "icon": "circle-dollar-sign",
+      "file": "svg/finance.svg"
+    },
+    {
+      "name": "项目",
+      "en": "Projects",
+      "slug": "projects",
+      "icon": "flag",
+      "file": "svg/projects.svg"
+    },
+    {
+      "name": "预警",
+      "en": "Warning",
+      "slug": "warning",
+      "icon": "siren",
+      "file": "svg/warning.svg"
+    },
+    {
+      "name": "云服务",
+      "en": "Cloud Services",
+      "slug": "cloud-services",
+      "icon": "cloud-cog",
+      "file": "svg/cloud-services.svg"
+    },
+    {
+      "name": "安全",
+      "en": "Security",
+      "slug": "security",
+      "icon": "shield-check",
+      "file": "svg/security.svg"
+    },
+    {
+      "name": "AI助手",
+      "en": "AI Assistant",
+      "slug": "ai-assistant",
+      "icon": "bot",
+      "file": "svg/ai-assistant.svg"
+    },
+    {
+      "name": "数字孪生",
+      "en": "Digital Twin",
+      "slug": "digital-twin",
+      "icon": "boxes",
+      "file": "svg/digital-twin.svg"
+    },
+    {
+      "name": "自动化",
+      "en": "Automation",
+      "slug": "automation",
+      "icon": "timer-reset",
+      "file": "svg/automation.svg"
+    },
+    {
+      "name": "智能分析",
+      "en": "Smart Analytics",
+      "slug": "smart-analytics",
+      "icon": "chart-spline",
+      "file": "svg/smart-analytics.svg"
+    },
+    {
+      "name": "物联网平台",
+      "en": "IoT Platform",
+      "slug": "iot-platform",
+      "icon": "network",
+      "file": "svg/iot-platform.svg"
+    },
+    {
+      "name": "数据治理",
+      "en": "Data Governance",
+      "slug": "data-governance",
+      "icon": "database-zap",
+      "file": "svg/data-governance.svg"
+    },
+    {
+      "name": "指挥中心",
+      "en": "Command Center",
+      "slug": "command-center",
+      "icon": "monitor-cog",
+      "file": "svg/command-center.svg"
+    },
+    {
+      "name": "模型训练",
+      "en": "Model Training",
+      "slug": "model-training",
+      "icon": "brain-circuit",
+      "file": "svg/model-training.svg"
+    },
+    {
+      "name": "考勤打卡",
+      "en": "Attendance",
+      "slug": "attendance",
+      "icon": "clock-check",
+      "file": "svg/attendance.svg"
+    },
+    {
+      "name": "工时管理",
+      "en": "Work Hours",
+      "slug": "work-hours",
+      "icon": "timer",
+      "file": "svg/work-hours.svg"
+    },
+    {
+      "name": "工时填报",
+      "en": "Timesheet",
+      "slug": "timesheet",
+      "icon": "list-checks",
+      "file": "svg/timesheet.svg"
+    },
+    {
+      "name": "项目计划",
+      "en": "Project Plan",
+      "slug": "project-plan",
+      "icon": "calendar-range",
+      "file": "svg/project-plan.svg"
+    },
+    {
+      "name": "任务跟踪",
+      "en": "Task Tracking",
+      "slug": "task-tracking",
+      "icon": "route",
+      "file": "svg/task-tracking.svg"
+    },
+    {
+      "name": "里程碑计划",
+      "en": "Milestone Plan",
+      "slug": "milestone-plan",
+      "icon": "map-pinned",
+      "file": "svg/milestone-plan.svg"
+    },
+    {
+      "name": "里程碑",
+      "en": "Milestone",
+      "slug": "milestone",
+      "icon": "flag",
+      "file": "svg/milestone.svg"
+    },
+    {
+      "name": "组织架构",
+      "en": "Organization",
+      "slug": "organization",
+      "icon": "network",
+      "file": "svg/organization.svg"
+    },
+    {
+      "name": "发件箱",
+      "en": "Outbox",
+      "slug": "outbox",
+      "icon": "send",
+      "file": "svg/outbox.svg"
+    },
+    {
+      "name": "加班管理",
+      "en": "Overtime",
+      "slug": "overtime",
+      "icon": "clock-plus",
+      "file": "svg/overtime.svg"
+    },
+    {
+      "name": "薪资单",
+      "en": "Payslip",
+      "slug": "payslip",
+      "icon": "receipt-text",
+      "file": "svg/payslip.svg"
+    },
+    {
+      "name": "应付管理",
+      "en": "Accounts Payable",
+      "slug": "accounts-payable",
+      "icon": "file-down",
+      "file": "svg/accounts-payable.svg"
+    },
+    {
+      "name": "付款申请",
+      "en": "Payment Request",
+      "slug": "payment-request",
+      "icon": "credit-card",
+      "file": "svg/payment-request.svg"
+    },
+    {
+      "name": "绩效考核",
+      "en": "Performance",
+      "slug": "performance",
+      "icon": "target",
+      "file": "svg/performance.svg"
+    },
+    {
+      "name": "权限管理",
+      "en": "Permissions",
+      "slug": "permissions",
+      "icon": "lock-keyhole",
+      "file": "svg/permissions.svg"
+    },
+    {
+      "name": "职位管理",
+      "en": "Positions",
+      "slug": "positions",
+      "icon": "briefcase-business",
+      "file": "svg/positions.svg"
+    },
+    {
+      "name": "转正管理",
+      "en": "Confirmation",
+      "slug": "confirmation",
+      "icon": "badge-check",
+      "file": "svg/confirmation.svg"
+    },
+    {
+      "name": "流程管理",
+      "en": "Process Management",
+      "slug": "process-management",
+      "icon": "workflow",
+      "file": "svg/process-management.svg"
+    },
+    {
+      "name": "生产排程",
+      "en": "Production Schedule",
+      "slug": "production-schedule",
+      "icon": "calendar-cog",
+      "file": "svg/production-schedule.svg"
+    },
+    {
+      "name": "进度管理",
+      "en": "Progress",
+      "slug": "progress",
+      "icon": "chart-no-axes-gantt",
+      "file": "svg/progress.svg"
+    },
+    {
+      "name": "项目验收",
+      "en": "Project Acceptance",
+      "slug": "project-acceptance",
+      "icon": "clipboard-check",
+      "file": "svg/project-acceptance.svg"
+    },
+    {
+      "name": "项目归档",
+      "en": "Project Archive",
+      "slug": "project-archive",
+      "icon": "archive",
+      "file": "svg/project-archive.svg"
+    },
+    {
+      "name": "项目预算",
+      "en": "Project Budget",
+      "slug": "project-budget",
+      "icon": "wallet-cards",
+      "file": "svg/project-budget.svg"
+    },
+    {
+      "name": "项目协同",
+      "en": "Project Collaboration",
+      "slug": "project-collaboration",
+      "icon": "git-merge",
+      "file": "svg/project-collaboration.svg"
+    },
+    {
+      "name": "项目交付",
+      "en": "Project Delivery",
+      "slug": "project-delivery",
+      "icon": "package-check",
+      "file": "svg/project-delivery.svg"
+    },
+    {
+      "name": "项目立项",
+      "en": "Project Initiation",
+      "slug": "project-initiation",
+      "icon": "folder-plus",
+      "file": "svg/project-initiation.svg"
+    },
+    {
+      "name": "项目管理",
+      "en": "Project Management",
+      "slug": "project-management",
+      "icon": "folder-kanban",
+      "file": "svg/project-management.svg"
+    },
+    {
+      "name": "项目资源",
+      "en": "Project Resources",
+      "slug": "project-resources",
+      "icon": "folder-tree",
+      "file": "svg/project-resources.svg"
+    },
+    {
+      "name": "应收管理",
+      "en": "Accounts Receivable",
+      "slug": "accounts-receivable",
+      "icon": "hand-coins",
+      "file": "svg/accounts-receivable.svg"
+    },
+    {
+      "name": "招聘管理",
+      "en": "Recruitment",
+      "slug": "recruitment",
+      "icon": "user-search",
+      "file": "svg/recruitment.svg"
+    },
+    {
+      "name": "需求管理",
+      "en": "Requirements",
+      "slug": "requirements",
+      "icon": "lightbulb",
+      "file": "svg/requirements.svg"
+    },
+    {
+      "name": "资源日历",
+      "en": "Resource Calendar",
+      "slug": "resource-calendar",
+      "icon": "calendars",
+      "file": "svg/resource-calendar.svg"
+    },
+    {
+      "name": "风险管理",
+      "en": "Risk Management",
+      "slug": "risk-management",
+      "icon": "triangle-alert",
+      "file": "svg/risk-management.svg"
+    },
+    {
+      "name": "薪资管理",
+      "en": "Payroll",
+      "slug": "payroll",
+      "icon": "wallet-cards",
+      "file": "svg/payroll.svg"
+    },
+    {
+      "name": "日程管理",
+      "en": "Schedule",
+      "slug": "schedule",
+      "icon": "calendar-check",
+      "file": "svg/schedule.svg"
+    },
+    {
+      "name": "结算管理",
+      "en": "Settlement",
+      "slug": "settlement",
+      "icon": "receipt",
+      "file": "svg/settlement.svg"
+    },
+    {
+      "name": "排班管理",
+      "en": "Shift Management",
+      "slug": "shift-management",
+      "icon": "calendar-clock",
+      "file": "svg/shift-management.svg"
+    },
+    {
+      "name": "社保管理",
+      "en": "Social Security",
+      "slug": "social-security",
+      "icon": "shield-user",
+      "file": "svg/social-security.svg"
+    },
+    {
+      "name": "人才库",
+      "en": "Talent Pool",
+      "slug": "talent-pool",
+      "icon": "user-round-search",
+      "file": "svg/talent-pool.svg"
+    },
+    {
+      "name": "任务管理",
+      "en": "Tasks",
+      "slug": "tasks",
+      "icon": "clipboard-list",
+      "file": "svg/tasks.svg"
+    },
+    {
+      "name": "税务管理",
+      "en": "Tax",
+      "slug": "tax",
+      "icon": "badge-dollar-sign",
+      "file": "svg/tax.svg"
+    },
+    {
+      "name": "团队讨论",
+      "en": "Team Discussion",
+      "slug": "team-discussion",
+      "icon": "users-round",
+      "file": "svg/team-discussion.svg"
+    },
+    {
+      "name": "待办事项",
+      "en": "To-do",
+      "slug": "todo",
+      "icon": "list-todo",
+      "file": "svg/todo.svg"
+    },
+    {
+      "name": "培训管理",
+      "en": "Training",
+      "slug": "training",
+      "icon": "book-open-check",
+      "file": "svg/training.svg"
+    },
+    {
+      "name": "调岗管理",
+      "en": "Position Transfer",
+      "slug": "position-transfer",
+      "icon": "arrow-left-right",
+      "file": "svg/position-transfer.svg"
+    },
+    {
+      "name": "工单管理",
+      "en": "Work Orders",
+      "slug": "work-orders",
+      "icon": "clipboard",
+      "file": "svg/work-orders.svg"
+    },
+    {
+      "name": "负荷分析",
+      "en": "Workload Analysis",
+      "slug": "workload-analysis",
+      "icon": "gauge",
+      "file": "svg/workload-analysis.svg"
+    },
+    {
+      "name": "通知公告",
+      "en": "Announcements",
+      "slug": "announcements",
+      "icon": "megaphone",
+      "file": "svg/announcements.svg"
+    },
+    {
+      "name": "审批申请",
+      "en": "Approval Request",
+      "slug": "approval-request",
+      "icon": "file-check-2",
+      "file": "svg/approval-request.svg"
+    },
+    {
+      "name": "审批处理",
+      "en": "Approval Processing",
+      "slug": "approval-processing",
+      "icon": "clipboard-check",
+      "file": "svg/approval-processing.svg"
+    },
+    {
+      "name": "资产领用",
+      "en": "Asset Claim",
+      "slug": "asset-claim",
+      "icon": "user-round-check",
+      "file": "svg/asset-claim.svg"
+    },
+    {
+      "name": "资产管理",
+      "en": "Assets",
+      "slug": "assets",
+      "icon": "package",
+      "file": "svg/assets.svg"
+    },
+    {
+      "name": "资产归还",
+      "en": "Asset Return",
+      "slug": "asset-return",
+      "icon": "undo-2",
+      "file": "svg/asset-return.svg"
+    },
+    {
+      "name": "考勤报表",
+      "en": "Attendance Report",
+      "slug": "attendance-report",
+      "icon": "file-clock",
+      "file": "svg/attendance-report.svg"
+    },
+    {
+      "name": "考勤规则",
+      "en": "Attendance Rules",
+      "slug": "attendance-rules",
+      "icon": "calendar-check",
+      "file": "svg/attendance-rules.svg"
+    },
+    {
+      "name": "票据管理",
+      "en": "Bills",
+      "slug": "bills",
+      "icon": "receipt-text",
+      "file": "svg/bills.svg"
+    },
+    {
+      "name": "预算分析",
+      "en": "Budget Analysis",
+      "slug": "budget-analysis",
+      "icon": "chart-pie",
+      "file": "svg/budget-analysis.svg"
+    },
+    {
+      "name": "预算执行",
+      "en": "Budget Execution",
+      "slug": "budget-execution",
+      "icon": "list-checks",
+      "file": "svg/budget-execution.svg"
+    },
+    {
+      "name": "预算管理",
+      "en": "Budget",
+      "slug": "budget",
+      "icon": "circle-dollar-sign",
+      "file": "svg/budget.svg"
+    },
+    {
+      "name": "出差管理",
+      "en": "Business Travel",
+      "slug": "business-travel",
+      "icon": "plane",
+      "file": "svg/business-travel.svg"
+    },
+    {
+      "name": "日历",
+      "en": "Calendar",
+      "slug": "calendar",
+      "icon": "calendar-days",
+      "file": "svg/calendar.svg"
+    },
+    {
+      "name": "变更管理",
+      "en": "Change Management",
+      "slug": "change-management",
+      "icon": "square-pen",
+      "file": "svg/change-management.svg"
+    },
+    {
+      "name": "收款管理",
+      "en": "Collections",
+      "slug": "collections",
+      "icon": "hand-coins",
+      "file": "svg/collections.svg"
+    },
+    {
+      "name": "合同审批",
+      "en": "Contract Approval",
+      "slug": "contract-approval",
+      "icon": "stamp",
+      "file": "svg/contract-approval.svg"
+    },
+    {
+      "name": "合同管理",
+      "en": "Contracts",
+      "slug": "contracts",
+      "icon": "file-signature",
+      "file": "svg/contracts.svg"
+    },
+    {
+      "name": "成本管理",
+      "en": "Cost Management",
+      "slug": "cost-management",
+      "icon": "database",
+      "file": "svg/cost-management.svg"
+    },
+    {
+      "name": "缺陷管理",
+      "en": "Defects",
+      "slug": "defects",
+      "icon": "bug",
+      "file": "svg/defects.svg"
+    },
+    {
+      "name": "文档中心",
+      "en": "Document Center",
+      "slug": "document-center",
+      "icon": "book-open",
+      "file": "svg/document-center.svg"
+    },
+    {
+      "name": "文档共享",
+      "en": "Document Sharing",
+      "slug": "document-sharing",
+      "icon": "share-2",
+      "file": "svg/document-sharing.svg"
+    },
+    {
+      "name": "预警管理",
+      "en": "Warning Management",
+      "slug": "warning-management",
+      "icon": "siren",
+      "file": "svg/warning-management.svg"
+    },
+    {
+      "name": "员工入职",
+      "en": "Onboarding",
+      "slug": "onboarding",
+      "icon": "user-round-plus",
+      "file": "svg/onboarding.svg"
+    },
+    {
+      "name": "员工档案",
+      "en": "Employee Profiles",
+      "slug": "employee-profiles",
+      "icon": "contact-round",
+      "file": "svg/employee-profiles.svg"
+    },
+    {
+      "name": "费用申请",
+      "en": "Expense Request",
+      "slug": "expense-request",
+      "icon": "wallet",
+      "file": "svg/expense-request.svg"
+    },
+    {
+      "name": "费用报销",
+      "en": "Reimbursement",
+      "slug": "reimbursement",
+      "icon": "receipt",
+      "file": "svg/reimbursement.svg"
+    },
+    {
+      "name": "外出管理",
+      "en": "Outwork",
+      "slug": "outwork",
+      "icon": "map-pin",
+      "file": "svg/outwork.svg"
+    },
+    {
+      "name": "文件传输",
+      "en": "File Transfer",
+      "slug": "file-transfer",
+      "icon": "folder-output",
+      "file": "svg/file-transfer.svg"
+    },
+    {
+      "name": "财务报表",
+      "en": "Financial Reports",
+      "slug": "financial-reports",
+      "icon": "chart-no-axes-combined",
+      "file": "svg/financial-reports.svg"
+    },
+    {
+      "name": "甘特图",
+      "en": "Gantt",
+      "slug": "gantt",
+      "icon": "chart-no-axes-gantt",
+      "file": "svg/gantt.svg"
+    },
+    {
+      "name": "工时统计",
+      "en": "Work-hour Statistics",
+      "slug": "work-hour-statistics",
+      "icon": "chart-spline",
+      "file": "svg/work-hour-statistics.svg"
+    },
+    {
+      "name": "公积金管理",
+      "en": "Housing Fund",
+      "slug": "housing-fund",
+      "icon": "house-plus",
+      "file": "svg/housing-fund.svg"
+    },
+    {
+      "name": "收件箱",
+      "en": "Inbox",
+      "slug": "inbox",
+      "icon": "inbox",
+      "file": "svg/inbox.svg"
+    },
+    {
+      "name": "即时通讯",
+      "en": "Instant Messaging",
+      "slug": "instant-messaging",
+      "icon": "message-square-more",
+      "file": "svg/instant-messaging.svg"
+    },
+    {
+      "name": "发票管理",
+      "en": "Invoices",
+      "slug": "invoices",
+      "icon": "receipt",
+      "file": "svg/invoices.svg"
+    },
+    {
+      "name": "看板管理",
+      "en": "Board Management",
+      "slug": "board-management",
+      "icon": "panels-top-left",
+      "file": "svg/board-management.svg"
+    },
+    {
+      "name": "知识库",
+      "en": "Knowledge Base",
+      "slug": "knowledge-base",
+      "icon": "library-big",
+      "file": "svg/knowledge-base.svg"
+    },
+    {
+      "name": "请假管理",
+      "en": "Leave",
+      "slug": "leave",
+      "icon": "calendar-off",
+      "file": "svg/leave.svg"
+    },
+    {
+      "name": "邮件",
+      "en": "Mail",
+      "slug": "mail",
+      "icon": "mail",
+      "file": "svg/mail.svg"
+    },
+    {
+      "name": "物料管理",
+      "en": "Materials",
+      "slug": "materials",
+      "icon": "package-open",
+      "file": "svg/materials.svg"
+    },
+    {
+      "name": "会议管理",
+      "en": "Meetings",
+      "slug": "meetings",
+      "icon": "users",
+      "file": "svg/meetings.svg"
+    },
+    {
+      "name": "会议室预订",
+      "en": "Meeting Rooms",
+      "slug": "meeting-rooms",
+      "icon": "door-open",
+      "file": "svg/meeting-rooms.svg"
+    },
+    {
+      "name": "消息提醒",
+      "en": "Reminders",
+      "slug": "reminders",
+      "icon": "bell-ring",
+      "file": "svg/reminders.svg"
+    },
+    {
+      "name": "预测洞察",
+      "en": "Predictive Insights",
+      "slug": "predictive-insights",
+      "icon": "scan-search",
+      "file": "svg/predictive-insights.svg"
+    },
+    {
+      "name": "回收站",
+      "en": "Recycle Bin",
+      "slug": "recycle-bin",
+      "icon": "trash-2",
+      "file": "svg/recycle-bin.svg"
+    },
+    {
+      "name": "刷新",
+      "en": "Refresh",
+      "slug": "refresh",
+      "icon": "refresh-cw",
+      "file": "svg/refresh.svg"
+    },
+    {
+      "name": "报表中心",
+      "en": "Report Center",
+      "slug": "report-center",
+      "icon": "files",
+      "file": "svg/report-center.svg"
+    },
+    {
+      "name": "角色权限",
+      "en": "Role Permissions",
+      "slug": "role-permissions",
+      "icon": "shield-user",
+      "file": "svg/role-permissions.svg"
+    },
+    {
+      "name": "安全审计",
+      "en": "Security Audit",
+      "slug": "security-audit",
+      "icon": "shield-cog",
+      "file": "svg/security-audit.svg"
+    },
+    {
+      "name": "系统设置",
+      "en": "System Settings",
+      "slug": "system-settings",
+      "icon": "settings-2",
+      "file": "svg/system-settings.svg"
+    },
+    {
+      "name": "智能指挥",
+      "en": "Smart Command",
+      "slug": "smart-command",
+      "icon": "monitor-cog",
+      "file": "svg/smart-command.svg"
+    },
+    {
+      "name": "数据同步",
+      "en": "Data Sync",
+      "slug": "data-sync",
+      "icon": "refresh-ccw",
+      "file": "svg/data-sync.svg"
+    },
+    {
+      "name": "标签管理",
+      "en": "Tags",
+      "slug": "tags",
+      "icon": "tags",
+      "file": "svg/tags.svg"
+    },
+    {
+      "name": "任务中心",
+      "en": "Task Center",
+      "slug": "task-center",
+      "icon": "list-checks",
+      "file": "svg/task-center.svg"
+    },
+    {
+      "name": "终端管理",
+      "en": "Endpoint Management",
+      "slug": "endpoint-management",
+      "icon": "monitor-smartphone",
+      "file": "svg/endpoint-management.svg"
+    },
+    {
+      "name": "上传",
+      "en": "Upload",
+      "slug": "upload",
+      "icon": "cloud-upload",
+      "file": "svg/upload.svg"
+    },
+    {
+      "name": "用户管理",
+      "en": "Users",
+      "slug": "users",
+      "icon": "users",
+      "file": "svg/users.svg"
+    },
+    {
+      "name": "流程编排",
+      "en": "Workflow Orchestration",
+      "slug": "workflow-orchestration",
+      "icon": "git-fork",
+      "file": "svg/workflow-orchestration.svg"
+    },
+    {
+      "name": "告警中心",
+      "en": "Alert Center",
+      "slug": "alert-center",
+      "icon": "triangle-alert",
+      "file": "svg/alert-center.svg"
+    },
+    {
+      "name": "算法模型",
+      "en": "Algorithm Models",
+      "slug": "algorithm-models",
+      "icon": "brain-circuit",
+      "file": "svg/algorithm-models.svg"
+    },
+    {
+      "name": "数据分析",
+      "en": "Data Analytics",
+      "slug": "data-analytics",
+      "icon": "chart-no-axes-combined",
+      "file": "svg/data-analytics.svg"
+    },
+    {
+      "name": "API集成",
+      "en": "API Integration",
+      "slug": "api-integration",
+      "icon": "blocks",
+      "file": "svg/api-integration.svg"
+    },
+    {
+      "name": "应用中心",
+      "en": "App Center",
+      "slug": "app-center",
+      "icon": "layout-grid",
+      "file": "svg/app-center.svg"
+    },
+    {
+      "name": "审批流程",
+      "en": "Approval Workflow",
+      "slug": "approval-workflow",
+      "icon": "workflow",
+      "file": "svg/approval-workflow.svg"
+    },
+    {
+      "name": "备份恢复",
+      "en": "Backup & Restore",
+      "slug": "backup-restore",
+      "icon": "database-backup",
+      "file": "svg/backup-restore.svg"
+    },
+    {
+      "name": "日程计划",
+      "en": "Schedule Planning",
+      "slug": "schedule-planning",
+      "icon": "calendar-range",
+      "file": "svg/schedule-planning.svg"
+    },
+    {
+      "name": "在线沟通",
+      "en": "Online Chat",
+      "slug": "online-chat",
+      "icon": "messages-square",
+      "file": "svg/online-chat.svg"
+    },
+    {
+      "name": "合规管理",
+      "en": "Compliance",
+      "slug": "compliance",
+      "icon": "shield-check",
+      "file": "svg/compliance.svg"
+    },
+    {
+      "name": "客户管理",
+      "en": "Customers",
+      "slug": "customers",
+      "icon": "contact",
+      "file": "svg/customers.svg"
+    },
+    {
+      "name": "仪表盘",
+      "en": "Dashboard",
+      "slug": "instrument-panel",
+      "icon": "gauge",
+      "file": "svg/instrument-panel.svg"
+    },
+    {
+      "name": "数据可视化",
+      "en": "Data Visualization",
+      "slug": "data-visualization",
+      "icon": "chart-no-axes-combined",
+      "file": "svg/data-visualization.svg"
+    },
+    {
+      "name": "数据资产",
+      "en": "Data Assets",
+      "slug": "data-assets",
+      "icon": "database",
+      "file": "svg/data-assets.svg"
+    },
+    {
+      "name": "数字工厂",
+      "en": "Digital Factory",
+      "slug": "digital-factory",
+      "icon": "factory",
+      "file": "svg/digital-factory.svg"
+    },
+    {
+      "name": "下载",
+      "en": "Download",
+      "slug": "download",
+      "icon": "cloud-download",
+      "file": "svg/download.svg"
+    },
+    {
+      "name": "边缘计算",
+      "en": "Edge Computing",
+      "slug": "edge-computing",
+      "icon": "server-cog",
+      "file": "svg/edge-computing.svg"
+    },
+    {
+      "name": "收藏",
+      "en": "Favorites",
+      "slug": "favorites",
+      "icon": "star",
+      "file": "svg/favorites.svg"
+    },
+    {
+      "name": "文件管理",
+      "en": "Files",
+      "slug": "files",
+      "icon": "files",
+      "file": "svg/files.svg"
+    },
+    {
+      "name": "筛选",
+      "en": "Filter",
+      "slug": "filter",
+      "icon": "funnel",
+      "file": "svg/filter.svg"
+    },
+    {
+      "name": "财务结算",
+      "en": "Financial Settlement",
+      "slug": "financial-settlement",
+      "icon": "circle-dollar-sign",
+      "file": "svg/financial-settlement.svg"
+    },
+    {
+      "name": "资料库",
+      "en": "Repository",
+      "slug": "repository",
+      "icon": "folders",
+      "file": "svg/repository.svg"
+    },
+    {
+      "name": "表单配置",
+      "en": "Form Configuration",
+      "slug": "form-configuration",
+      "icon": "clipboard-list",
+      "file": "svg/form-configuration.svg"
+    },
+    {
+      "name": "首页",
+      "en": "Home",
+      "slug": "home",
+      "icon": "house",
+      "file": "svg/home.svg"
+    },
+    {
+      "name": "导入导出",
+      "en": "Import / Export",
+      "slug": "import-export",
+      "icon": "arrow-left-right",
+      "file": "svg/import-export.svg"
+    },
+    {
+      "name": "智能运维",
+      "en": "AIOps",
+      "slug": "aiops",
+      "icon": "wrench",
+      "file": "svg/aiops.svg"
+    },
+    {
+      "name": "看板视图",
+      "en": "Kanban View",
+      "slug": "kanban-view",
+      "icon": "kanban",
+      "file": "svg/kanban-view.svg"
+    },
+    {
+      "name": "知识图谱",
+      "en": "Knowledge Graph",
+      "slug": "knowledge-graph",
+      "icon": "network",
+      "file": "svg/knowledge-graph.svg"
+    },
+    {
+      "name": "位置区域",
+      "en": "Locations",
+      "slug": "locations",
+      "icon": "map-pin",
+      "file": "svg/locations.svg"
+    },
+    {
+      "name": "物流配送",
+      "en": "Logistics",
+      "slug": "logistics",
+      "icon": "truck",
+      "file": "svg/logistics.svg"
+    },
+    {
+      "name": "低代码平台",
+      "en": "Low-code Platform",
+      "slug": "low-code-platform",
+      "icon": "panels-top-left",
+      "file": "svg/low-code-platform.svg"
+    },
+    {
+      "name": "移动端",
+      "en": "Mobile",
+      "slug": "mobile",
+      "icon": "smartphone",
+      "file": "svg/mobile.svg"
+    },
+    {
+      "name": "模块菜单",
+      "en": "Module Menu",
+      "slug": "module-menu",
+      "icon": "list",
+      "file": "svg/module-menu.svg"
+    },
+    {
+      "name": "运行监控",
+      "en": "Monitoring",
+      "slug": "monitoring",
+      "icon": "monitor-dot",
+      "file": "svg/monitoring.svg"
+    },
+    {
+      "name": "订单管理",
+      "en": "Orders",
+      "slug": "orders",
+      "icon": "package-check",
+      "file": "svg/orders.svg"
+    },
+    {
+      "name": "新建文档",
+      "en": "New Document",
+      "slug": "new-document",
+      "icon": "file-plus-2",
+      "file": "svg/new-document.svg"
+    },
+    {
+      "name": "编辑文档",
+      "en": "Edit Document",
+      "slug": "edit-document",
+      "icon": "file-pen-line",
+      "file": "svg/edit-document.svg"
+    },
+    {
+      "name": "在线文档",
+      "en": "Online Document",
+      "slug": "online-document",
+      "icon": "file-text",
+      "file": "svg/online-document.svg"
+    },
+    {
+      "name": "电子表格",
+      "en": "Spreadsheet",
+      "slug": "spreadsheet",
+      "icon": "sheet",
+      "file": "svg/spreadsheet.svg"
+    },
+    {
+      "name": "演示文稿",
+      "en": "Presentation",
+      "slug": "presentation",
+      "icon": "presentation",
+      "file": "svg/presentation.svg"
+    },
+    {
+      "name": "PDF文档",
+      "en": "PDF Document",
+      "slug": "pdf-document",
+      "icon": "file-type-2",
+      "file": "svg/pdf-document.svg"
+    },
+    {
+      "name": "保存",
+      "en": "Save",
+      "slug": "save",
+      "icon": "save",
+      "file": "svg/save.svg"
+    },
+    {
+      "name": "另存为",
+      "en": "Save As",
+      "slug": "save-as",
+      "icon": "save-all",
+      "file": "svg/save-as.svg"
+    },
+    {
+      "name": "打印",
+      "en": "Print",
+      "slug": "print",
+      "icon": "printer",
+      "file": "svg/print.svg"
+    },
+    {
+      "name": "复制",
+      "en": "Copy",
+      "slug": "copy",
+      "icon": "copy",
+      "file": "svg/copy.svg"
+    },
+    {
+      "name": "粘贴",
+      "en": "Paste",
+      "slug": "paste",
+      "icon": "clipboard-paste",
+      "file": "svg/paste.svg"
+    },
+    {
+      "name": "剪切",
+      "en": "Cut",
+      "slug": "cut",
+      "icon": "scissors",
+      "file": "svg/cut.svg"
+    },
+    {
+      "name": "撤销",
+      "en": "Undo",
+      "slug": "undo",
+      "icon": "rotate-ccw",
+      "file": "svg/undo.svg"
+    },
+    {
+      "name": "重做",
+      "en": "Redo",
+      "slug": "redo",
+      "icon": "rotate-cw",
+      "file": "svg/redo.svg"
+    },
+    {
+      "name": "附件",
+      "en": "Attachment",
+      "slug": "attachment",
+      "icon": "paperclip",
+      "file": "svg/attachment.svg"
+    },
+    {
+      "name": "添加附件",
+      "en": "Add Attachment",
+      "slug": "add-attachment",
+      "icon": "paperclip",
+      "file": "svg/add-attachment.svg"
+    },
+    {
+      "name": "文件发送",
+      "en": "Send File",
+      "slug": "send-file",
+      "icon": "send-horizontal",
+      "file": "svg/send-file.svg"
+    },
+    {
+      "name": "文档扫描",
+      "en": "Document Scan",
+      "slug": "document-scan",
+      "icon": "scan-line",
+      "file": "svg/document-scan.svg"
+    },
+    {
+      "name": "文字识别",
+      "en": "Text Recognition",
+      "slug": "text-recognition",
+      "icon": "scan-text",
+      "file": "svg/text-recognition.svg"
+    },
+    {
+      "name": "语音输入",
+      "en": "Voice Input",
+      "slug": "voice-input",
+      "icon": "mic",
+      "file": "svg/voice-input.svg"
+    },
+    {
+      "name": "屏幕录制",
+      "en": "Screen Recording",
+      "slug": "screen-recording",
+      "icon": "circle-dot-dashed",
+      "file": "svg/screen-recording.svg"
+    },
+    {
+      "name": "计算器",
+      "en": "Calculator",
+      "slug": "calculator",
+      "icon": "calculator",
+      "file": "svg/calculator.svg"
+    },
+    {
+      "name": "书签",
+      "en": "Bookmarks",
+      "slug": "bookmarks",
+      "icon": "bookmark",
+      "file": "svg/bookmarks.svg"
+    },
+    {
+      "name": "最近文件",
+      "en": "Recent Files",
+      "slug": "recent-files",
+      "icon": "history",
+      "file": "svg/recent-files.svg"
+    },
+    {
+      "name": "模板中心",
+      "en": "Template Center",
+      "slug": "template-center",
+      "icon": "layout-template",
+      "file": "svg/template-center.svg"
+    },
+    {
+      "name": "版本历史",
+      "en": "Version History",
+      "slug": "version-history",
+      "icon": "history",
+      "file": "svg/version-history.svg"
+    },
+    {
+      "name": "电子签名",
+      "en": "E-signature",
+      "slug": "e-signature",
+      "icon": "signature",
+      "file": "svg/e-signature.svg"
+    },
+    {
+      "name": "批量处理",
+      "en": "Batch Actions",
+      "slug": "batch-actions",
+      "icon": "rows-3",
+      "file": "svg/batch-actions.svg"
+    },
+    {
+      "name": "云端硬盘",
+      "en": "Cloud Drive",
+      "slug": "cloud-drive",
+      "icon": "hard-drive-upload",
+      "file": "svg/cloud-drive.svg"
+    },
+    {
+      "name": "共享文件夹",
+      "en": "Shared Folder",
+      "slug": "shared-folder",
+      "icon": "folder-symlink",
+      "file": "svg/shared-folder.svg"
+    },
+    {
+      "name": "桌面快捷方式",
+      "en": "Desktop Shortcut",
+      "slug": "desktop-shortcut",
+      "icon": "app-window",
+      "file": "svg/desktop-shortcut.svg"
+    },
+    {
+      "name": "便签",
+      "en": "Sticky Note",
+      "slug": "sticky-note",
+      "icon": "sticky-note",
+      "file": "svg/sticky-note.svg"
+    },
+    {
+      "name": "会议邀请",
+      "en": "Meeting Invitation",
+      "slug": "meeting-invitation",
+      "icon": "calendar-plus",
+      "file": "svg/meeting-invitation.svg"
+    },
+    {
+      "name": "视频会议",
+      "en": "Video Meeting",
+      "slug": "video-meeting",
+      "icon": "video",
+      "file": "svg/video-meeting.svg"
+    },
+    {
+      "name": "语音会议",
+      "en": "Audio Meeting",
+      "slug": "audio-meeting",
+      "icon": "phone-call",
+      "file": "svg/audio-meeting.svg"
+    },
+    {
+      "name": "屏幕共享",
+      "en": "Screen Sharing",
+      "slug": "screen-sharing",
+      "icon": "screen-share",
+      "file": "svg/screen-sharing.svg"
+    },
+    {
+      "name": "远程协助",
+      "en": "Remote Assistance",
+      "slug": "remote-assistance",
+      "icon": "monitor-up",
+      "file": "svg/remote-assistance.svg"
+    },
+    {
+      "name": "举手发言",
+      "en": "Raise Hand",
+      "slug": "raise-hand",
+      "icon": "hand",
+      "file": "svg/raise-hand.svg"
+    },
+    {
+      "name": "参会人员",
+      "en": "Participants",
+      "slug": "participants",
+      "icon": "user-round-cog",
+      "file": "svg/participants.svg"
+    },
+    {
+      "name": "会议纪要",
+      "en": "Meeting Notes",
+      "slug": "meeting-notes",
+      "icon": "notebook-tabs",
+      "file": "svg/meeting-notes.svg"
+    },
+    {
+      "name": "会议议程",
+      "en": "Meeting Agenda",
+      "slug": "meeting-agenda",
+      "icon": "list-ordered",
+      "file": "svg/meeting-agenda.svg"
+    },
+    {
+      "name": "会议投票",
+      "en": "Meeting Vote",
+      "slug": "meeting-vote",
+      "icon": "vote",
+      "file": "svg/meeting-vote.svg"
+    },
+    {
+      "name": "在线白板",
+      "en": "Online Whiteboard",
+      "slug": "online-whiteboard",
+      "icon": "presentation",
+      "file": "svg/online-whiteboard.svg"
+    },
+    {
+      "name": "评论消息",
+      "en": "Comments",
+      "slug": "comments",
+      "icon": "message-circle",
+      "file": "svg/comments.svg"
+    },
+    {
+      "name": "提及我的",
+      "en": "Mentions",
+      "slug": "mentions",
+      "icon": "at-sign",
+      "file": "svg/mentions.svg"
+    },
+    {
+      "name": "群组会话",
+      "en": "Group Chat",
+      "slug": "group-chat",
+      "icon": "messages-square",
+      "file": "svg/group-chat.svg"
+    },
+    {
+      "name": "私聊消息",
+      "en": "Direct Message",
+      "slug": "direct-message",
+      "icon": "message-circle-more",
+      "file": "svg/direct-message.svg"
+    },
+    {
+      "name": "共享日历",
+      "en": "Shared Calendar",
+      "slug": "shared-calendar",
+      "icon": "calendar-sync",
+      "file": "svg/shared-calendar.svg"
+    },
+    {
+      "name": "日程冲突",
+      "en": "Schedule Conflict",
+      "slug": "schedule-conflict",
+      "icon": "calendar-x-2",
+      "file": "svg/schedule-conflict.svg"
+    },
+    {
+      "name": "专注模式",
+      "en": "Focus Mode",
+      "slug": "focus-mode",
+      "icon": "focus",
+      "file": "svg/focus-mode.svg"
+    },
+    {
+      "name": "协作空间",
+      "en": "Collaboration Space",
+      "slug": "collaboration-space",
+      "icon": "panels-top-left",
+      "file": "svg/collaboration-space.svg"
+    },
+    {
+      "name": "协作任务",
+      "en": "Collaborative Tasks",
+      "slug": "collaborative-tasks",
+      "icon": "list-todo",
+      "file": "svg/collaborative-tasks.svg"
+    },
+    {
+      "name": "线索管理",
+      "en": "Lead Management",
+      "slug": "lead-management",
+      "icon": "contact",
+      "file": "svg/lead-management.svg"
+    },
+    {
+      "name": "商机管理",
+      "en": "Opportunities",
+      "slug": "opportunities",
+      "icon": "badge-dollar-sign",
+      "file": "svg/opportunities.svg"
+    },
+    {
+      "name": "客户池",
+      "en": "Customer Pool",
+      "slug": "customer-pool",
+      "icon": "users-round",
+      "file": "svg/customer-pool.svg"
+    },
+    {
+      "name": "客户分级",
+      "en": "Customer Tiers",
+      "slug": "customer-tiers",
+      "icon": "list-filter",
+      "file": "svg/customer-tiers.svg"
+    },
+    {
+      "name": "客户标签",
+      "en": "Customer Tags",
+      "slug": "customer-tags",
+      "icon": "tags",
+      "file": "svg/customer-tags.svg"
+    },
+    {
+      "name": "联系人管理",
+      "en": "Contacts",
+      "slug": "contact-management",
+      "icon": "contact-round",
+      "file": "svg/contact-management.svg"
+    },
+    {
+      "name": "销售跟进",
+      "en": "Sales Follow-up",
+      "slug": "sales-follow-up",
+      "icon": "route",
+      "file": "svg/sales-follow-up.svg"
+    },
+    {
+      "name": "销售漏斗",
+      "en": "Sales Funnel",
+      "slug": "sales-funnel",
+      "icon": "funnel",
+      "file": "svg/sales-funnel.svg"
+    },
+    {
+      "name": "销售目标",
+      "en": "Sales Target",
+      "slug": "sales-target",
+      "icon": "target",
+      "file": "svg/sales-target.svg"
+    },
+    {
+      "name": "销售预测",
+      "en": "Sales Forecast",
+      "slug": "sales-forecast",
+      "icon": "chart-spline",
+      "file": "svg/sales-forecast.svg"
+    },
+    {
+      "name": "报价单",
+      "en": "Quotation",
+      "slug": "quotation",
+      "icon": "file-spreadsheet",
+      "file": "svg/quotation.svg"
+    },
+    {
+      "name": "价格表",
+      "en": "Price Book",
+      "slug": "price-book",
+      "icon": "table-properties",
+      "file": "svg/price-book.svg"
+    },
+    {
+      "name": "合同签署",
+      "en": "Contract Signing",
+      "slug": "contract-signing",
+      "icon": "file-pen-line",
+      "file": "svg/contract-signing.svg"
+    },
+    {
+      "name": "订单审核",
+      "en": "Order Review",
+      "slug": "order-review",
+      "icon": "package-check",
+      "file": "svg/order-review.svg"
+    },
+    {
+      "name": "回款计划",
+      "en": "Collection Plan",
+      "slug": "collection-plan",
+      "icon": "calendar-range",
+      "file": "svg/collection-plan.svg"
+    },
+    {
+      "name": "销售佣金",
+      "en": "Sales Commission",
+      "slug": "sales-commission",
+      "icon": "badge-percent",
+      "file": "svg/sales-commission.svg"
+    },
+    {
+      "name": "销售区域",
+      "en": "Sales Territory",
+      "slug": "sales-territory",
+      "icon": "map",
+      "file": "svg/sales-territory.svg"
+    },
+    {
+      "name": "拜访计划",
+      "en": "Visit Plan",
+      "slug": "visit-plan",
+      "icon": "map-pinned",
+      "file": "svg/visit-plan.svg"
+    },
+    {
+      "name": "销售日报",
+      "en": "Sales Daily",
+      "slug": "sales-daily",
+      "icon": "notebook-text",
+      "file": "svg/sales-daily.svg"
+    },
+    {
+      "name": "竞品管理",
+      "en": "Competitors",
+      "slug": "competitors",
+      "icon": "swords",
+      "file": "svg/competitors.svg"
+    },
+    {
+      "name": "续约管理",
+      "en": "Renewals",
+      "slug": "renewals",
+      "icon": "refresh-cw",
+      "file": "svg/renewals.svg"
+    },
+    {
+      "name": "客户信用",
+      "en": "Customer Credit",
+      "slug": "customer-credit",
+      "icon": "badge-check",
+      "file": "svg/customer-credit.svg"
+    },
+    {
+      "name": "客户画像",
+      "en": "Customer Profile",
+      "slug": "customer-profile",
+      "icon": "scan-face",
+      "file": "svg/customer-profile.svg"
+    },
+    {
+      "name": "销售排行",
+      "en": "Sales Ranking",
+      "slug": "sales-ranking",
+      "icon": "trophy",
+      "file": "svg/sales-ranking.svg"
+    },
+    {
+      "name": "采购申请",
+      "en": "Purchase Request",
+      "slug": "purchase-request",
+      "icon": "shopping-cart",
+      "file": "svg/purchase-request.svg"
+    },
+    {
+      "name": "寻源管理",
+      "en": "Sourcing",
+      "slug": "sourcing",
+      "icon": "search",
+      "file": "svg/sourcing.svg"
+    },
+    {
+      "name": "供应商管理",
+      "en": "Suppliers",
+      "slug": "supplier-management",
+      "icon": "building-2",
+      "file": "svg/supplier-management.svg"
+    },
+    {
+      "name": "供应商评估",
+      "en": "Supplier Evaluation",
+      "slug": "supplier-evaluation",
+      "icon": "clipboard-check",
+      "file": "svg/supplier-evaluation.svg"
+    },
+    {
+      "name": "询价管理",
+      "en": "RFQ Management",
+      "slug": "rfq-management",
+      "icon": "messages-square",
+      "file": "svg/rfq-management.svg"
+    },
+    {
+      "name": "报价管理",
+      "en": "Quote Management",
+      "slug": "quote-management",
+      "icon": "receipt-text",
+      "file": "svg/quote-management.svg"
+    },
+    {
+      "name": "比价管理",
+      "en": "Quote Comparison",
+      "slug": "quote-comparison",
+      "icon": "git-compare",
+      "file": "svg/quote-comparison.svg"
+    },
+    {
+      "name": "采购订单",
+      "en": "Purchase Orders",
+      "slug": "purchase-orders",
+      "icon": "shopping-bag",
+      "file": "svg/purchase-orders.svg"
+    },
+    {
+      "name": "采购合同",
+      "en": "Purchase Contracts",
+      "slug": "purchase-contracts",
+      "icon": "file-signature",
+      "file": "svg/purchase-contracts.svg"
+    },
+    {
+      "name": "到货通知",
+      "en": "Arrival Notice",
+      "slug": "arrival-notice",
+      "icon": "truck",
+      "file": "svg/arrival-notice.svg"
+    },
+    {
+      "name": "收货管理",
+      "en": "Receiving",
+      "slug": "receiving",
+      "icon": "package-open",
+      "file": "svg/receiving.svg"
+    },
+    {
+      "name": "来料检验",
+      "en": "Incoming Inspection",
+      "slug": "incoming-inspection",
+      "icon": "scan-line",
+      "file": "svg/incoming-inspection.svg"
+    },
+    {
+      "name": "入库上架",
+      "en": "Putaway",
+      "slug": "putaway",
+      "icon": "package-plus",
+      "file": "svg/putaway.svg"
+    },
+    {
+      "name": "出库拣货",
+      "en": "Picking",
+      "slug": "picking",
+      "icon": "package-open",
+      "file": "svg/picking.svg"
+    },
+    {
+      "name": "库存调拨",
+      "en": "Stock Transfer",
+      "slug": "stock-transfer",
+      "icon": "arrow-right-left",
+      "file": "svg/stock-transfer.svg"
+    },
+    {
+      "name": "库存盘点",
+      "en": "Stocktaking",
+      "slug": "stocktaking",
+      "icon": "clipboard-list",
+      "file": "svg/stocktaking.svg"
+    },
+    {
+      "name": "库存预警",
+      "en": "Stock Warning",
+      "slug": "stock-warning",
+      "icon": "package-search",
+      "file": "svg/stock-warning.svg"
+    },
+    {
+      "name": "批次追溯",
+      "en": "Batch Traceability",
+      "slug": "batch-traceability",
+      "icon": "route",
+      "file": "svg/batch-traceability.svg"
+    },
+    {
+      "name": "物流跟踪",
+      "en": "Logistics Tracking",
+      "slug": "logistics-tracking",
+      "icon": "map-pinned",
+      "file": "svg/logistics-tracking.svg"
+    },
+    {
+      "name": "采购退货",
+      "en": "Purchase Returns",
+      "slug": "purchase-returns",
+      "icon": "package-x",
+      "file": "svg/purchase-returns.svg"
+    },
+    {
+      "name": "采购成本",
+      "en": "Purchase Cost",
+      "slug": "purchase-cost",
+      "icon": "calculator",
+      "file": "svg/purchase-cost.svg"
+    },
+    {
+      "name": "仓库作业",
+      "en": "Warehouse Operations",
+      "slug": "warehouse-operations",
+      "icon": "package-open",
+      "file": "svg/warehouse-operations.svg"
+    },
+    {
+      "name": "物料编码",
+      "en": "Material Coding",
+      "slug": "material-coding",
+      "icon": "barcode",
+      "file": "svg/material-coding.svg"
+    },
+    {
+      "name": "物料清单",
+      "en": "Bill of Materials",
+      "slug": "bill-of-materials",
+      "icon": "list-tree",
+      "file": "svg/bill-of-materials.svg"
+    },
+    {
+      "name": "工单受理",
+      "en": "Ticket Intake",
+      "slug": "ticket-intake",
+      "icon": "inbox",
+      "file": "svg/ticket-intake.svg"
+    },
+    {
+      "name": "服务队列",
+      "en": "Service Queue",
+      "slug": "service-queue",
+      "icon": "rows-3",
+      "file": "svg/service-queue.svg"
+    },
+    {
+      "name": "SLA管理",
+      "en": "SLA Management",
+      "slug": "sla-management",
+      "icon": "timer",
+      "file": "svg/sla-management.svg"
+    },
+    {
+      "name": "智能分派",
+      "en": "Smart Assignment",
+      "slug": "smart-assignment",
+      "icon": "shuffle",
+      "file": "svg/smart-assignment.svg"
+    },
+    {
+      "name": "工单升级",
+      "en": "Ticket Escalation",
+      "slug": "ticket-escalation",
+      "icon": "circle-arrow-up",
+      "file": "svg/ticket-escalation.svg"
+    },
+    {
+      "name": "服务跟进",
+      "en": "Service Follow-up",
+      "slug": "service-follow-up",
+      "icon": "route",
+      "file": "svg/service-follow-up.svg"
+    },
+    {
+      "name": "知识推荐",
+      "en": "Knowledge Suggestions",
+      "slug": "knowledge-suggestions",
+      "icon": "lightbulb",
+      "file": "svg/knowledge-suggestions.svg"
+    },
+    {
+      "name": "机器人客服",
+      "en": "Bot Support",
+      "slug": "bot-support",
+      "icon": "bot",
+      "file": "svg/bot-support.svg"
+    },
+    {
+      "name": "人工客服",
+      "en": "Human Support",
+      "slug": "human-support",
+      "icon": "headset",
+      "file": "svg/human-support.svg"
+    },
+    {
+      "name": "呼叫中心",
+      "en": "Call Center",
+      "slug": "call-center",
+      "icon": "phone-call",
+      "file": "svg/call-center.svg"
+    },
+    {
+      "name": "在线客服",
+      "en": "Online Support",
+      "slug": "online-support",
+      "icon": "messages-square",
+      "file": "svg/online-support.svg"
+    },
+    {
+      "name": "客户之声",
+      "en": "Voice of Customer",
+      "slug": "voice-of-customer",
+      "icon": "audio-lines",
+      "file": "svg/voice-of-customer.svg"
+    },
+    {
+      "name": "满意度评价",
+      "en": "Satisfaction",
+      "slug": "satisfaction",
+      "icon": "smile",
+      "file": "svg/satisfaction.svg"
+    },
+    {
+      "name": "投诉管理",
+      "en": "Complaints",
+      "slug": "complaints",
+      "icon": "message-square-warning",
+      "file": "svg/complaints.svg"
+    },
+    {
+      "name": "退款处理",
+      "en": "Refunds",
+      "slug": "refunds",
+      "icon": "badge-dollar-sign",
+      "file": "svg/refunds.svg"
+    },
+    {
+      "name": "退换货",
+      "en": "Returns & Exchanges",
+      "slug": "returns-exchanges",
+      "icon": "package-x",
+      "file": "svg/returns-exchanges.svg"
+    },
+    {
+      "name": "返修管理",
+      "en": "Repair Service",
+      "slug": "repair-service",
+      "icon": "wrench",
+      "file": "svg/repair-service.svg"
+    },
+    {
+      "name": "远程支持",
+      "en": "Remote Support",
+      "slug": "remote-support",
+      "icon": "screen-share",
+      "file": "svg/remote-support.svg"
+    },
+    {
+      "name": "服务报告",
+      "en": "Service Report",
+      "slug": "service-report",
+      "icon": "file-chart-column",
+      "file": "svg/service-report.svg"
+    },
+    {
+      "name": "黑名单管理",
+      "en": "Blacklist",
+      "slug": "blacklist",
+      "icon": "ban",
+      "file": "svg/blacklist.svg"
+    },
+    {
+      "name": "访客管理",
+      "en": "Visitor Management",
+      "slug": "visitor-management",
+      "icon": "contact",
+      "file": "svg/visitor-management.svg"
+    },
+    {
+      "name": "车辆管理",
+      "en": "Vehicle Management",
+      "slug": "vehicle-management",
+      "icon": "car-front",
+      "file": "svg/vehicle-management.svg"
+    },
+    {
+      "name": "停车管理",
+      "en": "Parking",
+      "slug": "parking-management",
+      "icon": "circle-parking",
+      "file": "svg/parking-management.svg"
+    },
+    {
+      "name": "门禁管理",
+      "en": "Access Management",
+      "slug": "access-management",
+      "icon": "door-closed",
+      "file": "svg/access-management.svg"
+    },
+    {
+      "name": "工位预订",
+      "en": "Desk Booking",
+      "slug": "desk-booking",
+      "icon": "armchair",
+      "file": "svg/desk-booking.svg"
+    },
+    {
+      "name": "会议室排期",
+      "en": "Room Schedule",
+      "slug": "room-schedule",
+      "icon": "calendar-days",
+      "file": "svg/room-schedule.svg"
+    },
+    {
+      "name": "办公用品",
+      "en": "Office Supplies",
+      "slug": "office-supplies",
+      "icon": "package",
+      "file": "svg/office-supplies.svg"
+    },
+    {
+      "name": "印章管理",
+      "en": "Seal Management",
+      "slug": "seal-management",
+      "icon": "stamp",
+      "file": "svg/seal-management.svg"
+    },
+    {
+      "name": "证照管理",
+      "en": "Certificate Management",
+      "slug": "certificate-management",
+      "icon": "badge-check",
+      "file": "svg/certificate-management.svg"
+    },
+    {
+      "name": "值班管理",
+      "en": "Duty Roster",
+      "slug": "duty-roster",
+      "icon": "calendar-clock",
+      "file": "svg/duty-roster.svg"
+    },
+    {
+      "name": "食堂管理",
+      "en": "Canteen",
+      "slug": "canteen",
+      "icon": "utensils",
+      "file": "svg/canteen.svg"
+    },
+    {
+      "name": "班车管理",
+      "en": "Shuttle Bus",
+      "slug": "shuttle-bus",
+      "icon": "bus-front",
+      "file": "svg/shuttle-bus.svg"
+    },
+    {
+      "name": "保洁管理",
+      "en": "Cleaning",
+      "slug": "cleaning",
+      "icon": "spray-can",
+      "file": "svg/cleaning.svg"
+    },
+    {
+      "name": "报修管理",
+      "en": "Repair Request",
+      "slug": "repair-request",
+      "icon": "wrench",
+      "file": "svg/repair-request.svg"
+    },
+    {
+      "name": "能耗管理",
+      "en": "Energy Management",
+      "slug": "energy-management",
+      "icon": "gauge",
+      "file": "svg/energy-management.svg"
+    },
+    {
+      "name": "安保巡检",
+      "en": "Security Patrol",
+      "slug": "security-patrol",
+      "icon": "shield-check",
+      "file": "svg/security-patrol.svg"
+    },
+    {
+      "name": "视频监控",
+      "en": "CCTV Monitoring",
+      "slug": "cctv-monitoring",
+      "icon": "cctv",
+      "file": "svg/cctv-monitoring.svg"
+    },
+    {
+      "name": "园区地图",
+      "en": "Campus Map",
+      "slug": "campus-map",
+      "icon": "map",
+      "file": "svg/campus-map.svg"
+    },
+    {
+      "name": "资产盘点",
+      "en": "Asset Inventory",
+      "slug": "asset-inventory",
+      "icon": "clipboard-list",
+      "file": "svg/asset-inventory.svg"
+    },
+    {
+      "name": "公告栏",
+      "en": "Bulletin Board",
+      "slug": "bulletin-board",
+      "icon": "layout-list",
+      "file": "svg/bulletin-board.svg"
+    },
+    {
+      "name": "需求池",
+      "en": "Requirement Pool",
+      "slug": "requirement-pool",
+      "icon": "inbox",
+      "file": "svg/requirement-pool.svg"
+    },
+    {
+      "name": "迭代计划",
+      "en": "Iteration Plan",
+      "slug": "iteration-plan",
+      "icon": "calendar-range",
+      "file": "svg/iteration-plan.svg"
+    },
+    {
+      "name": "敏捷冲刺",
+      "en": "Sprint",
+      "slug": "sprint",
+      "icon": "gauge",
+      "file": "svg/sprint.svg"
+    },
+    {
+      "name": "研发任务",
+      "en": "Development Tasks",
+      "slug": "development-tasks",
+      "icon": "list-todo",
+      "file": "svg/development-tasks.svg"
+    },
+    {
+      "name": "代码仓库",
+      "en": "Code Repository",
+      "slug": "code-repository",
+      "icon": "git-branch",
+      "file": "svg/code-repository.svg"
+    },
+    {
+      "name": "分支管理",
+      "en": "Branch Management",
+      "slug": "branch-management",
+      "icon": "git-fork",
+      "file": "svg/branch-management.svg"
+    },
+    {
+      "name": "合并请求",
+      "en": "Merge Request",
+      "slug": "merge-request",
+      "icon": "git-pull-request",
+      "file": "svg/merge-request.svg"
+    },
+    {
+      "name": "代码评审",
+      "en": "Code Review",
+      "slug": "code-review",
+      "icon": "search-code",
+      "file": "svg/code-review.svg"
+    },
+    {
+      "name": "测试用例",
+      "en": "Test Cases",
+      "slug": "test-cases",
+      "icon": "flask-conical",
+      "file": "svg/test-cases.svg"
+    },
+    {
+      "name": "测试执行",
+      "en": "Test Execution",
+      "slug": "test-execution",
+      "icon": "play",
+      "file": "svg/test-execution.svg"
+    },
+    {
+      "name": "缺陷跟踪",
+      "en": "Bug Tracking",
+      "slug": "bug-tracking",
+      "icon": "bug",
+      "file": "svg/bug-tracking.svg"
+    },
+    {
+      "name": "发布计划",
+      "en": "Release Plan",
+      "slug": "release-plan",
+      "icon": "calendar-check",
+      "file": "svg/release-plan.svg"
+    },
+    {
+      "name": "版本发布",
+      "en": "Release",
+      "slug": "release",
+      "icon": "rocket",
+      "file": "svg/release.svg"
+    },
+    {
+      "name": "持续集成",
+      "en": "Continuous Integration",
+      "slug": "continuous-integration",
+      "icon": "workflow",
+      "file": "svg/continuous-integration.svg"
+    },
+    {
+      "name": "自动部署",
+      "en": "Automated Deployment",
+      "slug": "automated-deployment",
+      "icon": "cloud-upload",
+      "file": "svg/automated-deployment.svg"
+    },
+    {
+      "name": "环境管理",
+      "en": "Environment Management",
+      "slug": "environment-management",
+      "icon": "server-cog",
+      "file": "svg/environment-management.svg"
+    },
+    {
+      "name": "服务目录",
+      "en": "Service Catalog",
+      "slug": "service-catalog",
+      "icon": "library",
+      "file": "svg/service-catalog.svg"
+    },
+    {
+      "name": "API文档",
+      "en": "API Documentation",
+      "slug": "api-documentation",
+      "icon": "file-code-2",
+      "file": "svg/api-documentation.svg"
+    },
+    {
+      "name": "日志查询",
+      "en": "Log Search",
+      "slug": "log-search",
+      "icon": "scroll-text",
+      "file": "svg/log-search.svg"
+    },
+    {
+      "name": "性能监控",
+      "en": "Performance Monitoring",
+      "slug": "performance-monitoring",
+      "icon": "activity",
+      "file": "svg/performance-monitoring.svg"
+    },
+    {
+      "name": "故障事件",
+      "en": "Incidents",
+      "slug": "incidents",
+      "icon": "siren",
+      "file": "svg/incidents.svg"
+    },
+    {
+      "name": "值班响应",
+      "en": "On-call Response",
+      "slug": "on-call-response",
+      "icon": "phone-call",
+      "file": "svg/on-call-response.svg"
+    },
+    {
+      "name": "版本回滚",
+      "en": "Rollback",
+      "slug": "rollback",
+      "icon": "rotate-ccw",
+      "file": "svg/rollback.svg"
+    },
+    {
+      "name": "功能开关",
+      "en": "Feature Flags",
+      "slug": "feature-flags",
+      "icon": "toggle-right",
+      "file": "svg/feature-flags.svg"
+    },
+    {
+      "name": "制度中心",
+      "en": "Policy Center",
+      "slug": "policy-center",
+      "icon": "book-lock",
+      "file": "svg/policy-center.svg"
+    },
+    {
+      "name": "合规检查",
+      "en": "Compliance Check",
+      "slug": "compliance-check",
+      "icon": "shield-check",
+      "file": "svg/compliance-check.svg"
+    },
+    {
+      "name": "风险识别",
+      "en": "Risk Identification",
+      "slug": "risk-identification",
+      "icon": "scan-search",
+      "file": "svg/risk-identification.svg"
+    },
+    {
+      "name": "风险评估",
+      "en": "Risk Assessment",
+      "slug": "risk-assessment",
+      "icon": "gauge",
+      "file": "svg/risk-assessment.svg"
+    },
+    {
+      "name": "风险矩阵",
+      "en": "Risk Matrix",
+      "slug": "risk-matrix",
+      "icon": "grid-3x3",
+      "file": "svg/risk-matrix.svg"
+    },
+    {
+      "name": "内部控制",
+      "en": "Internal Control",
+      "slug": "internal-control",
+      "icon": "shield-cog",
+      "file": "svg/internal-control.svg"
+    },
+    {
+      "name": "审计计划",
+      "en": "Audit Plan",
+      "slug": "audit-plan",
+      "icon": "calendar-search",
+      "file": "svg/audit-plan.svg"
+    },
+    {
+      "name": "审计证据",
+      "en": "Audit Evidence",
+      "slug": "audit-evidence",
+      "icon": "file-search",
+      "file": "svg/audit-evidence.svg"
+    },
+    {
+      "name": "审计整改",
+      "en": "Audit Remediation",
+      "slug": "audit-remediation",
+      "icon": "clipboard-check",
+      "file": "svg/audit-remediation.svg"
+    },
+    {
+      "name": "合同风险",
+      "en": "Contract Risk",
+      "slug": "contract-risk",
+      "icon": "file-warning",
+      "file": "svg/contract-risk.svg"
+    },
+    {
+      "name": "供应商风险",
+      "en": "Supplier Risk",
+      "slug": "supplier-risk",
+      "icon": "building-2",
+      "file": "svg/supplier-risk.svg"
+    },
+    {
+      "name": "客户信用审核",
+      "en": "Credit Review",
+      "slug": "credit-review",
+      "icon": "shield-user",
+      "file": "svg/credit-review.svg"
+    },
+    {
+      "name": "反欺诈",
+      "en": "Fraud Detection",
+      "slug": "fraud-detection",
+      "icon": "fingerprint",
+      "file": "svg/fraud-detection.svg"
+    },
+    {
+      "name": "反洗钱",
+      "en": "AML",
+      "slug": "aml",
+      "icon": "badge-dollar-sign",
+      "file": "svg/aml.svg"
+    },
+    {
+      "name": "数据隐私",
+      "en": "Data Privacy",
+      "slug": "data-privacy",
+      "icon": "eye-off",
+      "file": "svg/data-privacy.svg"
+    },
+    {
+      "name": "数据脱敏",
+      "en": "Data Masking",
+      "slug": "data-masking",
+      "icon": "scan-eye",
+      "file": "svg/data-masking.svg"
+    },
+    {
+      "name": "密钥管理",
+      "en": "Key Management",
+      "slug": "key-management",
+      "icon": "key-round",
+      "file": "svg/key-management.svg"
+    },
+    {
+      "name": "访问复核",
+      "en": "Access Review",
+      "slug": "access-review",
+      "icon": "user-round-check",
+      "file": "svg/access-review.svg"
+    },
+    {
+      "name": "安全事件",
+      "en": "Security Incidents",
+      "slug": "security-incidents",
+      "icon": "shield-alert",
+      "file": "svg/security-incidents.svg"
+    },
+    {
+      "name": "应急响应",
+      "en": "Emergency Response",
+      "slug": "emergency-response",
+      "icon": "siren",
+      "file": "svg/emergency-response.svg"
+    },
+    {
+      "name": "生产工单",
+      "en": "Production Order",
+      "slug": "production-order",
+      "icon": "clipboard",
+      "file": "svg/production-order.svg"
+    },
+    {
+      "name": "生产线",
+      "en": "Production Line",
+      "slug": "production-line",
+      "icon": "factory",
+      "file": "svg/production-line.svg"
+    },
+    {
+      "name": "工艺路线",
+      "en": "Process Routing",
+      "slug": "process-routing",
+      "icon": "route",
+      "file": "svg/process-routing.svg"
+    },
+    {
+      "name": "工艺参数",
+      "en": "Process Parameters",
+      "slug": "process-parameters",
+      "icon": "sliders-horizontal",
+      "file": "svg/process-parameters.svg"
+    },
+    {
+      "name": "生产领料",
+      "en": "Material Picking",
+      "slug": "material-picking",
+      "icon": "package-open",
+      "file": "svg/material-picking.svg"
+    },
+    {
+      "name": "退料管理",
+      "en": "Material Return",
+      "slug": "material-return",
+      "icon": "package-minus",
+      "file": "svg/material-return.svg"
+    },
+    {
+      "name": "报工管理",
+      "en": "Production Reporting",
+      "slug": "production-reporting",
+      "icon": "clipboard-check",
+      "file": "svg/production-reporting.svg"
+    },
+    {
+      "name": "在制品",
+      "en": "Work in Progress",
+      "slug": "work-in-progress",
+      "icon": "boxes",
+      "file": "svg/work-in-progress.svg"
+    },
+    {
+      "name": "设备台账",
+      "en": "Equipment Ledger",
+      "slug": "equipment-ledger",
+      "icon": "book-open",
+      "file": "svg/equipment-ledger.svg"
+    },
+    {
+      "name": "保养计划",
+      "en": "Maintenance Plan",
+      "slug": "maintenance-plan",
+      "icon": "calendar-cog",
+      "file": "svg/maintenance-plan.svg"
+    },
+    {
+      "name": "点检管理",
+      "en": "Inspection Management",
+      "slug": "inspection-management",
+      "icon": "clipboard-check",
+      "file": "svg/inspection-management.svg"
+    },
+    {
+      "name": "故障报修",
+      "en": "Fault Repair",
+      "slug": "fault-repair",
+      "icon": "wrench",
+      "file": "svg/fault-repair.svg"
+    },
+    {
+      "name": "停机分析",
+      "en": "Downtime Analysis",
+      "slug": "downtime-analysis",
+      "icon": "circle-pause",
+      "file": "svg/downtime-analysis.svg"
+    },
+    {
+      "name": "OEE分析",
+      "en": "OEE Analysis",
+      "slug": "oee-analysis",
+      "icon": "gauge",
+      "file": "svg/oee-analysis.svg"
+    },
+    {
+      "name": "质量检验",
+      "en": "Quality Inspection",
+      "slug": "quality-inspection",
+      "icon": "badge-check",
+      "file": "svg/quality-inspection.svg"
+    },
+    {
+      "name": "首件检验",
+      "en": "First Article Inspection",
+      "slug": "first-article-inspection",
+      "icon": "scan-line",
+      "file": "svg/first-article-inspection.svg"
+    },
+    {
+      "name": "过程检验",
+      "en": "In-process Inspection",
+      "slug": "in-process-inspection",
+      "icon": "list-checks",
+      "file": "svg/in-process-inspection.svg"
+    },
+    {
+      "name": "成品检验",
+      "en": "Final Inspection",
+      "slug": "final-inspection",
+      "icon": "package-check",
+      "file": "svg/final-inspection.svg"
+    },
+    {
+      "name": "不合格品",
+      "en": "Nonconforming Product",
+      "slug": "nonconforming-product",
+      "icon": "package-x",
+      "file": "svg/nonconforming-product.svg"
+    },
+    {
+      "name": "质量追溯",
+      "en": "Quality Traceability",
+      "slug": "quality-traceability",
+      "icon": "route",
+      "file": "svg/quality-traceability.svg"
+    },
+    {
+      "name": "纠正预防",
+      "en": "CAPA",
+      "slug": "capa",
+      "icon": "shield-plus",
+      "file": "svg/capa.svg"
+    },
+    {
+      "name": "质量看板",
+      "en": "Quality Dashboard",
+      "slug": "quality-dashboard",
+      "icon": "panels-top-left",
+      "file": "svg/quality-dashboard.svg"
+    },
+    {
+      "name": "产能分析",
+      "en": "Capacity Analysis",
+      "slug": "capacity-analysis",
+      "icon": "chart-no-axes-column-increasing",
+      "file": "svg/capacity-analysis.svg"
+    },
+    {
+      "name": "生产异常",
+      "en": "Production Exception",
+      "slug": "production-exception",
+      "icon": "triangle-alert",
+      "file": "svg/production-exception.svg"
+    },
+    {
+      "name": "员工花名册",
+      "en": "Employee Directory",
+      "slug": "employee-directory",
+      "icon": "contact",
+      "file": "svg/employee-directory.svg"
+    },
+    {
+      "name": "人员编制",
+      "en": "Headcount Planning",
+      "slug": "headcount-planning",
+      "icon": "users-round",
+      "file": "svg/headcount-planning.svg"
+    },
+    {
+      "name": "编制预算",
+      "en": "Headcount Budget",
+      "slug": "headcount-budget",
+      "icon": "calculator",
+      "file": "svg/headcount-budget.svg"
+    },
+    {
+      "name": "人员异动",
+      "en": "Employee Movement",
+      "slug": "employee-movement",
+      "icon": "user-round-cog",
+      "file": "svg/employee-movement.svg"
+    },
+    {
+      "name": "离职管理",
+      "en": "Offboarding",
+      "slug": "offboarding",
+      "icon": "user-round-x",
+      "file": "svg/offboarding.svg"
+    },
+    {
+      "name": "试用期管理",
+      "en": "Probation",
+      "slug": "probation-management",
+      "icon": "hourglass",
+      "file": "svg/probation-management.svg"
+    },
+    {
+      "name": "职级体系",
+      "en": "Job Level System",
+      "slug": "job-level-system",
+      "icon": "layers-3",
+      "file": "svg/job-level-system.svg"
+    },
+    {
+      "name": "任职资格",
+      "en": "Job Qualification",
+      "slug": "job-qualification",
+      "icon": "badge-check",
+      "file": "svg/job-qualification.svg"
+    },
+    {
+      "name": "胜任力模型",
+      "en": "Competency Model",
+      "slug": "competency-model",
+      "icon": "brain",
+      "file": "svg/competency-model.svg"
+    },
+    {
+      "name": "绩效目标",
+      "en": "Performance Goals",
+      "slug": "performance-goals",
+      "icon": "target",
+      "file": "svg/performance-goals.svg"
+    },
+    {
+      "name": "绩效校准",
+      "en": "Performance Calibration",
+      "slug": "performance-calibration",
+      "icon": "sliders-horizontal",
+      "file": "svg/performance-calibration.svg"
+    },
+    {
+      "name": "绩效面谈",
+      "en": "Performance Review",
+      "slug": "performance-review",
+      "icon": "messages-square",
+      "file": "svg/performance-review.svg"
+    },
+    {
+      "name": "晋升管理",
+      "en": "Promotion Management",
+      "slug": "promotion-management",
+      "icon": "trending-up",
+      "file": "svg/promotion-management.svg"
+    },
+    {
+      "name": "调薪管理",
+      "en": "Salary Adjustment",
+      "slug": "salary-adjustment",
+      "icon": "badge-dollar-sign",
+      "file": "svg/salary-adjustment.svg"
+    },
+    {
+      "name": "奖金管理",
+      "en": "Bonus Management",
+      "slug": "bonus-management",
+      "icon": "gift",
+      "file": "svg/bonus-management.svg"
+    },
+    {
+      "name": "福利管理",
+      "en": "Benefits Management",
+      "slug": "benefits-management",
+      "icon": "heart-handshake",
+      "file": "svg/benefits-management.svg"
+    },
+    {
+      "name": "假期余额",
+      "en": "Leave Balance",
+      "slug": "leave-balance",
+      "icon": "calendar-clock",
+      "file": "svg/leave-balance.svg"
+    },
+    {
+      "name": "招聘需求",
+      "en": "Hiring Requisition",
+      "slug": "hiring-requisition",
+      "icon": "user-round-plus",
+      "file": "svg/hiring-requisition.svg"
+    },
+    {
+      "name": "候选人评估",
+      "en": "Candidate Evaluation",
+      "slug": "candidate-evaluation",
+      "icon": "scan-face",
+      "file": "svg/candidate-evaluation.svg"
+    },
+    {
+      "name": "面试安排",
+      "en": "Interview Scheduling",
+      "slug": "interview-scheduling",
+      "icon": "calendar-search",
+      "file": "svg/interview-scheduling.svg"
+    },
+    {
+      "name": "Offer管理",
+      "en": "Offer Management",
+      "slug": "offer-management",
+      "icon": "file-check-2",
+      "file": "svg/offer-management.svg"
+    },
+    {
+      "name": "培训课程",
+      "en": "Training Courses",
+      "slug": "training-courses",
+      "icon": "book-open",
+      "file": "svg/training-courses.svg"
+    },
+    {
+      "name": "学习地图",
+      "en": "Learning Path",
+      "slug": "learning-path",
+      "icon": "route",
+      "file": "svg/learning-path.svg"
+    },
+    {
+      "name": "人才盘点",
+      "en": "Talent Review",
+      "slug": "talent-review",
+      "icon": "chart-no-axes-column-increasing",
+      "file": "svg/talent-review.svg"
+    },
+    {
+      "name": "总账管理",
+      "en": "General Ledger",
+      "slug": "general-ledger",
+      "icon": "book-open",
+      "file": "svg/general-ledger.svg"
+    },
+    {
+      "name": "会计凭证",
+      "en": "Accounting Voucher",
+      "slug": "accounting-voucher",
+      "icon": "receipt-text",
+      "file": "svg/accounting-voucher.svg"
+    },
+    {
+      "name": "科目管理",
+      "en": "Chart of Accounts",
+      "slug": "chart-of-accounts",
+      "icon": "list-tree",
+      "file": "svg/chart-of-accounts.svg"
+    },
+    {
+      "name": "资金计划",
+      "en": "Treasury Planning",
+      "slug": "treasury-planning",
+      "icon": "calendar-range",
+      "file": "svg/treasury-planning.svg"
+    },
+    {
+      "name": "现金流",
+      "en": "Cash Flow",
+      "slug": "cash-flow",
+      "icon": "chart-no-axes-combined",
+      "file": "svg/cash-flow.svg"
+    },
+    {
+      "name": "银行账户",
+      "en": "Bank Accounts",
+      "slug": "bank-accounts",
+      "icon": "landmark",
+      "file": "svg/bank-accounts.svg"
+    },
+    {
+      "name": "银企直联",
+      "en": "Bank Integration",
+      "slug": "bank-integration",
+      "icon": "link",
+      "file": "svg/bank-integration.svg"
+    },
+    {
+      "name": "付款审批",
+      "en": "Payment Approval",
+      "slug": "payment-approval",
+      "icon": "badge-check",
+      "file": "svg/payment-approval.svg"
+    },
+    {
+      "name": "收款核销",
+      "en": "Receipt Clearing",
+      "slug": "receipt-clearing",
+      "icon": "circle-check-big",
+      "file": "svg/receipt-clearing.svg"
+    },
+    {
+      "name": "对账管理",
+      "en": "Reconciliation",
+      "slug": "reconciliation",
+      "icon": "git-compare-arrows",
+      "file": "svg/reconciliation.svg"
+    },
+    {
+      "name": "费用预算",
+      "en": "Expense Budget",
+      "slug": "expense-budget",
+      "icon": "wallet-cards",
+      "file": "svg/expense-budget.svg"
+    },
+    {
+      "name": "差旅报销",
+      "en": "Travel Reimbursement",
+      "slug": "travel-reimbursement",
+      "icon": "plane",
+      "file": "svg/travel-reimbursement.svg"
+    },
+    {
+      "name": "借款管理",
+      "en": "Loan Management",
+      "slug": "loan-management",
+      "icon": "hand-coins",
+      "file": "svg/loan-management.svg"
+    },
+    {
+      "name": "发票查验",
+      "en": "Invoice Verification",
+      "slug": "invoice-verification",
+      "icon": "scan-line",
+      "file": "svg/invoice-verification.svg"
+    },
+    {
+      "name": "进项发票",
+      "en": "Input Invoice",
+      "slug": "input-invoice",
+      "icon": "file-down",
+      "file": "svg/input-invoice.svg"
+    },
+    {
+      "name": "销项发票",
+      "en": "Output Invoice",
+      "slug": "output-invoice",
+      "icon": "file-up",
+      "file": "svg/output-invoice.svg"
+    },
+    {
+      "name": "纳税申报",
+      "en": "Tax Filing",
+      "slug": "tax-filing",
+      "icon": "file-check-2",
+      "file": "svg/tax-filing.svg"
+    },
+    {
+      "name": "税务风险",
+      "en": "Tax Risk",
+      "slug": "tax-risk",
+      "icon": "shield-alert",
+      "file": "svg/tax-risk.svg"
+    },
+    {
+      "name": "固定资产",
+      "en": "Fixed Assets",
+      "slug": "fixed-assets",
+      "icon": "building-2",
+      "file": "svg/fixed-assets.svg"
+    },
+    {
+      "name": "资产折旧",
+      "en": "Asset Depreciation",
+      "slug": "asset-depreciation",
+      "icon": "chart-no-axes-column-decreasing",
+      "file": "svg/asset-depreciation.svg"
+    },
+    {
+      "name": "成本核算",
+      "en": "Cost Accounting",
+      "slug": "cost-accounting",
+      "icon": "calculator",
+      "file": "svg/cost-accounting.svg"
+    },
+    {
+      "name": "利润分析",
+      "en": "Profit Analysis",
+      "slug": "profit-analysis",
+      "icon": "chart-spline",
+      "file": "svg/profit-analysis.svg"
+    },
+    {
+      "name": "经营分析",
+      "en": "Business Analysis",
+      "slug": "business-analysis",
+      "icon": "chart-pie",
+      "file": "svg/business-analysis.svg"
+    },
+    {
+      "name": "财务关账",
+      "en": "Financial Close",
+      "slug": "financial-close",
+      "icon": "lock-keyhole",
+      "file": "svg/financial-close.svg"
+    },
+    {
+      "name": "市场活动",
+      "en": "Marketing Campaign",
+      "slug": "marketing-campaign",
+      "icon": "megaphone",
+      "file": "svg/marketing-campaign.svg"
+    },
+    {
+      "name": "活动计划",
+      "en": "Campaign Plan",
+      "slug": "campaign-plan",
+      "icon": "calendar-range",
+      "file": "svg/campaign-plan.svg"
+    },
+    {
+      "name": "活动报名",
+      "en": "Event Registration",
+      "slug": "event-registration",
+      "icon": "clipboard-check",
+      "file": "svg/event-registration.svg"
+    },
+    {
+      "name": "渠道管理",
+      "en": "Channel Management",
+      "slug": "channel-management",
+      "icon": "network",
+      "file": "svg/channel-management.svg"
+    },
+    {
+      "name": "渠道伙伴",
+      "en": "Channel Partners",
+      "slug": "channel-partners",
+      "icon": "handshake",
+      "file": "svg/channel-partners.svg"
+    },
+    {
+      "name": "推广素材",
+      "en": "Campaign Assets",
+      "slug": "campaign-assets",
+      "icon": "images",
+      "file": "svg/campaign-assets.svg"
+    },
+    {
+      "name": "内容运营",
+      "en": "Content Operations",
+      "slug": "content-operations",
+      "icon": "notebook-pen",
+      "file": "svg/content-operations.svg"
+    },
+    {
+      "name": "社媒运营",
+      "en": "Social Operations",
+      "slug": "social-operations",
+      "icon": "share-2",
+      "file": "svg/social-operations.svg"
+    },
+    {
+      "name": "用户增长",
+      "en": "User Growth",
+      "slug": "user-growth",
+      "icon": "trending-up",
+      "file": "svg/user-growth.svg"
+    },
+    {
+      "name": "拉新分析",
+      "en": "Acquisition Analysis",
+      "slug": "acquisition-analysis",
+      "icon": "user-round-plus",
+      "file": "svg/acquisition-analysis.svg"
+    },
+    {
+      "name": "留存分析",
+      "en": "Retention Analysis",
+      "slug": "retention-analysis",
+      "icon": "repeat-2",
+      "file": "svg/retention-analysis.svg"
+    },
+    {
+      "name": "转化分析",
+      "en": "Conversion Analysis",
+      "slug": "conversion-analysis",
+      "icon": "mouse-pointer-click",
+      "file": "svg/conversion-analysis.svg"
+    },
+    {
+      "name": "客群分群",
+      "en": "Audience Segmentation",
+      "slug": "audience-segmentation",
+      "icon": "users-round",
+      "file": "svg/audience-segmentation.svg"
+    },
+    {
+      "name": "用户旅程",
+      "en": "Customer Journey",
+      "slug": "customer-journey",
+      "icon": "route",
+      "file": "svg/customer-journey.svg"
+    },
+    {
+      "name": "营销自动化",
+      "en": "Marketing Automation",
+      "slug": "marketing-automation",
+      "icon": "timer-reset",
+      "file": "svg/marketing-automation.svg"
+    },
+    {
+      "name": "线索评分",
+      "en": "Lead Scoring",
+      "slug": "lead-scoring",
+      "icon": "badge-percent",
+      "file": "svg/lead-scoring.svg"
+    },
+    {
+      "name": "线索分配",
+      "en": "Lead Assignment",
+      "slug": "lead-assignment",
+      "icon": "shuffle",
+      "file": "svg/lead-assignment.svg"
+    },
+    {
+      "name": "客户触达",
+      "en": "Customer Outreach",
+      "slug": "customer-outreach",
+      "icon": "send",
+      "file": "svg/customer-outreach.svg"
+    },
+    {
+      "name": "客户回访",
+      "en": "Customer Follow-up",
+      "slug": "customer-follow-up",
+      "icon": "phone-call",
+      "file": "svg/customer-follow-up.svg"
+    },
+    {
+      "name": "客户关怀",
+      "en": "Customer Care",
+      "slug": "customer-care",
+      "icon": "heart-handshake",
+      "file": "svg/customer-care.svg"
+    },
+    {
+      "name": "会员管理",
+      "en": "Membership",
+      "slug": "membership-management",
+      "icon": "crown",
+      "file": "svg/membership-management.svg"
+    },
+    {
+      "name": "积分管理",
+      "en": "Loyalty Points",
+      "slug": "loyalty-points",
+      "icon": "coins",
+      "file": "svg/loyalty-points.svg"
+    },
+    {
+      "name": "优惠券管理",
+      "en": "Coupon Management",
+      "slug": "coupon-management",
+      "icon": "ticket-percent",
+      "file": "svg/coupon-management.svg"
+    },
+    {
+      "name": "营销看板",
+      "en": "Marketing Dashboard",
+      "slug": "marketing-dashboard",
+      "icon": "panels-top-left",
+      "file": "svg/marketing-dashboard.svg"
+    },
+    {
+      "name": "数据目录",
+      "en": "Data Catalog",
+      "slug": "data-catalog",
+      "icon": "list-tree",
+      "file": "svg/data-catalog.svg"
+    },
+    {
+      "name": "元数据管理",
+      "en": "Metadata Management",
+      "slug": "metadata-management",
+      "icon": "database",
+      "file": "svg/metadata-management.svg"
+    },
+    {
+      "name": "主数据管理",
+      "en": "Master Data",
+      "slug": "master-data",
+      "icon": "database-zap",
+      "file": "svg/master-data.svg"
+    },
+    {
+      "name": "数据标准",
+      "en": "Data Standards",
+      "slug": "data-standards",
+      "icon": "badge-check",
+      "file": "svg/data-standards.svg"
+    },
+    {
+      "name": "数据质量",
+      "en": "Data Quality",
+      "slug": "data-quality",
+      "icon": "shield-check",
+      "file": "svg/data-quality.svg"
+    },
+    {
+      "name": "数据血缘",
+      "en": "Data Lineage",
+      "slug": "data-lineage",
+      "icon": "git-fork",
+      "file": "svg/data-lineage.svg"
+    },
+    {
+      "name": "数据地图",
+      "en": "Data Map",
+      "slug": "data-map",
+      "icon": "map",
+      "file": "svg/data-map.svg"
+    },
+    {
+      "name": "数据授权",
+      "en": "Data Authorization",
+      "slug": "data-authorization",
+      "icon": "key-round",
+      "file": "svg/data-authorization.svg"
+    },
+    {
+      "name": "数据共享",
+      "en": "Data Sharing",
+      "slug": "data-sharing",
+      "icon": "share-2",
+      "file": "svg/data-sharing.svg"
+    },
+    {
+      "name": "数据订阅",
+      "en": "Data Subscription",
+      "slug": "data-subscription",
+      "icon": "bell-plus",
+      "file": "svg/data-subscription.svg"
+    },
+    {
+      "name": "指标管理",
+      "en": "Metric Management",
+      "slug": "metric-management",
+      "icon": "ruler",
+      "file": "svg/metric-management.svg"
+    },
+    {
+      "name": "指标口径",
+      "en": "Metric Definition",
+      "slug": "metric-definition",
+      "icon": "book-open",
+      "file": "svg/metric-definition.svg"
+    },
+    {
+      "name": "标签体系",
+      "en": "Tag Taxonomy",
+      "slug": "tag-taxonomy",
+      "icon": "tags",
+      "file": "svg/tag-taxonomy.svg"
+    },
+    {
+      "name": "特征管理",
+      "en": "Feature Management",
+      "slug": "feature-management",
+      "icon": "sliders-horizontal",
+      "file": "svg/feature-management.svg"
+    },
+    {
+      "name": "样本管理",
+      "en": "Sample Management",
+      "slug": "sample-management",
+      "icon": "flask-conical",
+      "file": "svg/sample-management.svg"
+    },
+    {
+      "name": "模型评估",
+      "en": "Model Evaluation",
+      "slug": "model-evaluation",
+      "icon": "scan-search",
+      "file": "svg/model-evaluation.svg"
+    },
+    {
+      "name": "模型发布",
+      "en": "Model Release",
+      "slug": "model-release",
+      "icon": "rocket",
+      "file": "svg/model-release.svg"
+    },
+    {
+      "name": "模型监控",
+      "en": "Model Monitoring",
+      "slug": "model-monitoring",
+      "icon": "activity",
+      "file": "svg/model-monitoring.svg"
+    },
+    {
+      "name": "提示词管理",
+      "en": "Prompt Management",
+      "slug": "prompt-management",
+      "icon": "message-square-code",
+      "file": "svg/prompt-management.svg"
+    },
+    {
+      "name": "知识检索",
+      "en": "Knowledge Retrieval",
+      "slug": "knowledge-retrieval",
+      "icon": "search",
+      "file": "svg/knowledge-retrieval.svg"
+    },
+    {
+      "name": "向量数据库",
+      "en": "Vector Database",
+      "slug": "vector-database",
+      "icon": "database",
+      "file": "svg/vector-database.svg"
+    },
+    {
+      "name": "智能问答",
+      "en": "Intelligent Q&A",
+      "slug": "intelligent-qa",
+      "icon": "bot-message-square",
+      "file": "svg/intelligent-qa.svg"
+    },
+    {
+      "name": "Agent编排",
+      "en": "Agent Orchestration",
+      "slug": "agent-orchestration",
+      "icon": "workflow",
+      "file": "svg/agent-orchestration.svg"
+    },
+    {
+      "name": "算力资源",
+      "en": "Compute Resources",
+      "slug": "compute-resources",
+      "icon": "server-cog",
+      "file": "svg/compute-resources.svg"
+    }
+  ],
+  "loaders": [
+    {
+      "name": "环形旋转",
+      "en": "Spinner",
+      "slug": "spinner",
+      "file": "loaders/spinner.svg"
+    },
+    {
+      "name": "三点呼吸",
+      "en": "Breathing Dots",
+      "slug": "breathing-dots",
+      "file": "loaders/breathing-dots.svg"
+    },
+    {
+      "name": "条形跳动",
+      "en": "Loading Bars",
+      "slug": "loading-bars",
+      "file": "loaders/loading-bars.svg"
+    },
+    {
+      "name": "脉冲圆点",
+      "en": "Pulse",
+      "slug": "pulse",
+      "file": "loaders/pulse.svg"
+    },
+    {
+      "name": "轨道绕行",
+      "en": "Orbit",
+      "slug": "orbit",
+      "file": "loaders/orbit.svg"
+    },
+    {
+      "name": "进度圆环",
+      "en": "Progress Ring",
+      "slug": "progress-ring",
+      "file": "loaders/progress-ring.svg"
+    },
+    {
+      "name": "双层波纹",
+      "en": "Ripple",
+      "slug": "ripple",
+      "file": "loaders/ripple.svg"
+    },
+    {
+      "name": "沙漏翻转",
+      "en": "Hourglass",
+      "slug": "hourglass",
+      "file": "loaders/hourglass.svg"
+    },
+    {
+      "name": "骨架屏",
+      "en": "Skeleton",
+      "slug": "skeleton",
+      "file": "loaders/skeleton.svg"
+    },
+    {
+      "name": "扫光加载",
+      "en": "Shimmer",
+      "slug": "shimmer",
+      "file": "loaders/shimmer.svg"
+    },
+    {
+      "name": "上传进度",
+      "en": "Uploading",
+      "slug": "uploading",
+      "file": "loaders/uploading.svg"
+    },
+    {
+      "name": "AI思考",
+      "en": "AI Thinking",
+      "slug": "ai-thinking",
+      "file": "loaders/ai-thinking.svg"
+    },
+    {
+      "name": "分步进度",
+      "en": "Step Progress",
+      "slug": "step-progress",
+      "file": "loaders/step-progress.svg"
+    },
+    {
+      "name": "文档解析",
+      "en": "Document Parsing",
+      "slug": "document-parsing",
+      "file": "loaders/document-parsing.svg"
+    },
+    {
+      "name": "数据流转",
+      "en": "Data Stream",
+      "slug": "data-stream",
+      "file": "loaders/data-stream.svg"
+    },
+    {
+      "name": "安全校验",
+      "en": "Security Check",
+      "slug": "security-check",
+      "file": "loaders/security-check.svg"
+    },
+    {
+      "name": "队列等待",
+      "en": "Queue Waiting",
+      "slug": "queue-waiting",
+      "file": "loaders/queue-waiting.svg"
+    },
+    {
+      "name": "服务连接",
+      "en": "Connecting",
+      "slug": "service-connecting",
+      "file": "loaders/service-connecting.svg"
+    },
+    {
+      "name": "表格加载",
+      "en": "Table Loading",
+      "slug": "table-loading",
+      "file": "loaders/table-loading.svg"
+    },
+    {
+      "name": "智能生成",
+      "en": "Smart Generating",
+      "slug": "smart-generating",
+      "file": "loaders/smart-generating.svg"
+    }
+  ],
+  "empty_states": [
+    {
+      "name": "暂无数据",
+      "en": "No Data",
+      "slug": "no-data",
+      "icon": "database",
+      "file": "empty-states/no-data.svg"
+    },
+    {
+      "name": "无搜索结果",
+      "en": "No Search Results",
+      "slug": "no-search-results",
+      "icon": "search-x",
+      "file": "empty-states/no-search-results.svg"
+    },
+    {
+      "name": "暂无权限",
+      "en": "No Permission",
+      "slug": "no-permission",
+      "icon": "shield-x",
+      "file": "empty-states/no-permission.svg"
+    },
+    {
+      "name": "网络异常",
+      "en": "Network Error",
+      "slug": "network-error",
+      "icon": "wifi-off",
+      "file": "empty-states/network-error.svg"
+    },
+    {
+      "name": "服务器异常",
+      "en": "Server Error",
+      "slug": "server-error",
+      "icon": "server-off",
+      "file": "empty-states/server-error.svg"
+    },
+    {
+      "name": "页面不存在",
+      "en": "Page Not Found",
+      "slug": "page-not-found",
+      "icon": "file-question-mark",
+      "file": "empty-states/page-not-found.svg"
+    },
+    {
+      "name": "暂无消息",
+      "en": "No Messages",
+      "slug": "no-messages",
+      "icon": "message-circle-off",
+      "file": "empty-states/no-messages.svg"
+    },
+    {
+      "name": "暂无任务",
+      "en": "No Tasks",
+      "slug": "no-tasks",
+      "icon": "clipboard-x",
+      "file": "empty-states/no-tasks.svg"
+    },
+    {
+      "name": "暂无文件",
+      "en": "No Files",
+      "slug": "no-files",
+      "icon": "folder-open",
+      "file": "empty-states/no-files.svg"
+    },
+    {
+      "name": "暂无订单",
+      "en": "No Orders",
+      "slug": "no-orders",
+      "icon": "package-open",
+      "file": "empty-states/no-orders.svg"
+    },
+    {
+      "name": "暂无项目",
+      "en": "No Projects",
+      "slug": "no-projects",
+      "icon": "folder-kanban",
+      "file": "empty-states/no-projects.svg"
+    },
+    {
+      "name": "暂无成员",
+      "en": "No Members",
+      "slug": "no-members",
+      "icon": "users",
+      "file": "empty-states/no-members.svg"
+    },
+    {
+      "name": "暂无设备",
+      "en": "No Devices",
+      "slug": "no-devices",
+      "icon": "cpu",
+      "file": "empty-states/no-devices.svg"
+    },
+    {
+      "name": "暂无告警",
+      "en": "No Alerts",
+      "slug": "no-alerts",
+      "icon": "bell-off",
+      "file": "empty-states/no-alerts.svg"
+    },
+    {
+      "name": "暂无收藏",
+      "en": "No Favorites",
+      "slug": "no-favorites",
+      "icon": "star-off",
+      "file": "empty-states/no-favorites.svg"
+    },
+    {
+      "name": "建设中",
+      "en": "Under Construction",
+      "slug": "under-construction",
+      "icon": "construction",
+      "file": "empty-states/under-construction.svg"
+    },
+    {
+      "name": "上传失败",
+      "en": "Upload Failed",
+      "slug": "upload-failed",
+      "icon": "cloud-off",
+      "file": "empty-states/upload-failed.svg"
+    },
+    {
+      "name": "加载失败",
+      "en": "Loading Failed",
+      "slug": "loading-failed",
+      "icon": "circle-alert",
+      "file": "empty-states/loading-failed.svg"
+    },
+    {
+      "name": "内容已清空",
+      "en": "Content Cleared",
+      "slug": "content-cleared",
+      "icon": "trash-2",
+      "file": "empty-states/content-cleared.svg"
+    },
+    {
+      "name": "筛选无结果",
+      "en": "No Filter Results",
+      "slug": "no-filter-results",
+      "icon": "list-filter",
+      "file": "empty-states/no-filter-results.svg"
+    },
+    {
+      "name": "暂无审批",
+      "en": "No Approvals",
+      "slug": "no-approvals",
+      "icon": "clipboard-check",
+      "file": "empty-states/no-approvals.svg"
+    },
+    {
+      "name": "暂无合同",
+      "en": "No Contracts",
+      "slug": "no-contracts",
+      "icon": "file-signature",
+      "file": "empty-states/no-contracts.svg"
+    },
+    {
+      "name": "暂无客户",
+      "en": "No Customers",
+      "slug": "no-customers",
+      "icon": "contact",
+      "file": "empty-states/no-customers.svg"
+    },
+    {
+      "name": "暂无供应商",
+      "en": "No Suppliers",
+      "slug": "no-suppliers",
+      "icon": "building-2",
+      "file": "empty-states/no-suppliers.svg"
+    },
+    {
+      "name": "暂无报表",
+      "en": "No Reports",
+      "slug": "no-reports",
+      "icon": "file-chart-column",
+      "file": "empty-states/no-reports.svg"
+    },
+    {
+      "name": "暂无发票",
+      "en": "No Invoices",
+      "slug": "no-invoices",
+      "icon": "receipt-text",
+      "file": "empty-states/no-invoices.svg"
+    },
+    {
+      "name": "暂无会议",
+      "en": "No Meetings",
+      "slug": "no-meetings",
+      "icon": "calendar-x-2",
+      "file": "empty-states/no-meetings.svg"
+    },
+    {
+      "name": "暂无知识",
+      "en": "No Knowledge",
+      "slug": "no-knowledge",
+      "icon": "book-open",
+      "file": "empty-states/no-knowledge.svg"
+    },
+    {
+      "name": "暂无模型",
+      "en": "No Models",
+      "slug": "no-models",
+      "icon": "brain-circuit",
+      "file": "empty-states/no-models.svg"
+    },
+    {
+      "name": "暂无审计记录",
+      "en": "No Audit Records",
+      "slug": "no-audit-records",
+      "icon": "shield-question",
+      "file": "empty-states/no-audit-records.svg"
+    },
+    {
+      "name": "暂无权限申请",
+      "en": "No Access Requests",
+      "slug": "no-access-requests",
+      "icon": "user-round-check",
+      "file": "empty-states/no-access-requests.svg"
+    },
+    {
+      "name": "暂无流程",
+      "en": "No Workflows",
+      "slug": "no-workflows",
+      "icon": "workflow",
+      "file": "empty-states/no-workflows.svg"
+    }
+  ],
+  "status_badges": [
+    {
+      "name": "待处理",
+      "en": "Pending",
+      "slug": "pending",
+      "theme": "gray",
+      "file": "status-badges/pending.svg"
+    },
+    {
+      "name": "处理中",
+      "en": "Processing",
+      "slug": "processing",
+      "theme": "blue",
+      "file": "status-badges/processing.svg"
+    },
+    {
+      "name": "已完成",
+      "en": "Completed",
+      "slug": "completed",
+      "theme": "green",
+      "file": "status-badges/completed.svg"
+    },
+    {
+      "name": "已通过",
+      "en": "Approved",
+      "slug": "approved",
+      "theme": "green",
+      "file": "status-badges/approved.svg"
+    },
+    {
+      "name": "已驳回",
+      "en": "Rejected",
+      "slug": "rejected",
+      "theme": "red",
+      "file": "status-badges/rejected.svg"
+    },
+    {
+      "name": "已取消",
+      "en": "Cancelled",
+      "slug": "cancelled",
+      "theme": "gray",
+      "file": "status-badges/cancelled.svg"
+    },
+    {
+      "name": "草稿",
+      "en": "Draft",
+      "slug": "draft",
+      "theme": "gray",
+      "file": "status-badges/draft.svg"
+    },
+    {
+      "name": "已提交",
+      "en": "Submitted",
+      "slug": "submitted",
+      "theme": "blue",
+      "file": "status-badges/submitted.svg"
+    },
+    {
+      "name": "待审批",
+      "en": "Awaiting Approval",
+      "slug": "awaiting-approval",
+      "theme": "amber",
+      "file": "status-badges/awaiting-approval.svg"
+    },
+    {
+      "name": "审批中",
+      "en": "In Review",
+      "slug": "in-review",
+      "theme": "blue",
+      "file": "status-badges/in-review.svg"
+    },
+    {
+      "name": "已逾期",
+      "en": "Overdue",
+      "slug": "overdue",
+      "theme": "red",
+      "file": "status-badges/overdue.svg"
+    },
+    {
+      "name": "已暂停",
+      "en": "Paused",
+      "slug": "paused",
+      "theme": "amber",
+      "file": "status-badges/paused.svg"
+    },
+    {
+      "name": "运行中",
+      "en": "Running",
+      "slug": "running",
+      "theme": "blue",
+      "file": "status-badges/running.svg"
+    },
+    {
+      "name": "正常",
+      "en": "Normal",
+      "slug": "normal",
+      "theme": "green",
+      "file": "status-badges/normal.svg"
+    },
+    {
+      "name": "异常",
+      "en": "Error",
+      "slug": "error",
+      "theme": "red",
+      "file": "status-badges/error.svg"
+    },
+    {
+      "name": "预警",
+      "en": "Warning",
+      "slug": "status-warning",
+      "theme": "amber",
+      "file": "status-badges/status-warning.svg"
+    },
+    {
+      "name": "离线",
+      "en": "Offline",
+      "slug": "offline",
+      "theme": "gray",
+      "file": "status-badges/offline.svg"
+    },
+    {
+      "name": "在线",
+      "en": "Online",
+      "slug": "online",
+      "theme": "green",
+      "file": "status-badges/online.svg"
+    },
+    {
+      "name": "已锁定",
+      "en": "Locked",
+      "slug": "locked",
+      "theme": "gray",
+      "file": "status-badges/locked.svg"
+    },
+    {
+      "name": "已启用",
+      "en": "Enabled",
+      "slug": "enabled",
+      "theme": "green",
+      "file": "status-badges/enabled.svg"
+    },
+    {
+      "name": "已停用",
+      "en": "Disabled",
+      "slug": "disabled",
+      "theme": "gray",
+      "file": "status-badges/disabled.svg"
+    },
+    {
+      "name": "高优先级",
+      "en": "High Priority",
+      "slug": "priority-high",
+      "theme": "red",
+      "file": "status-badges/priority-high.svg"
+    },
+    {
+      "name": "中优先级",
+      "en": "Medium Priority",
+      "slug": "priority-medium",
+      "theme": "amber",
+      "file": "status-badges/priority-medium.svg"
+    },
+    {
+      "name": "低优先级",
+      "en": "Low Priority",
+      "slug": "priority-low",
+      "theme": "blue",
+      "file": "status-badges/priority-low.svg"
+    }
+  ],
+  "illustrations": [
+    {
+      "name": "暂无数据",
+      "en": "No Data",
+      "slug": "illustration-no-data",
+      "sheet": 0,
+      "index": 0,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-data.png"
+    },
+    {
+      "name": "无搜索结果",
+      "en": "No Search Results",
+      "slug": "illustration-no-search-results",
+      "sheet": 0,
+      "index": 1,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-search-results.png"
+    },
+    {
+      "name": "暂无权限",
+      "en": "No Permission",
+      "slug": "illustration-no-permission",
+      "sheet": 0,
+      "index": 2,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-permission.png"
+    },
+    {
+      "name": "网络断开",
+      "en": "Network Disconnected",
+      "slug": "illustration-network-disconnected",
+      "sheet": 0,
+      "index": 3,
+      "type": "异常状态",
+      "file": "afee-illustrations/illustration-network-disconnected.png"
+    },
+    {
+      "name": "上传进行中",
+      "en": "Uploading",
+      "slug": "illustration-uploading",
+      "sheet": 0,
+      "index": 4,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-uploading.png"
+    },
+    {
+      "name": "数据同步中",
+      "en": "Data Syncing",
+      "slug": "illustration-data-syncing",
+      "sheet": 0,
+      "index": 5,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-data-syncing.png"
+    },
+    {
+      "name": "AI思考中",
+      "en": "AI Thinking",
+      "slug": "illustration-ai-thinking",
+      "sheet": 0,
+      "index": 6,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-ai-thinking.png"
+    },
+    {
+      "name": "审批处理中",
+      "en": "Approval Processing",
+      "slug": "illustration-approval-processing",
+      "sheet": 0,
+      "index": 7,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-approval-processing.png"
+    },
+    {
+      "name": "任务完成",
+      "en": "Task Completed",
+      "slug": "illustration-task-completed",
+      "sheet": 0,
+      "index": 8,
+      "type": "成功反馈",
+      "file": "afee-illustrations/illustration-task-completed.png"
+    },
+    {
+      "name": "系统维护",
+      "en": "System Maintenance",
+      "slug": "illustration-system-maintenance",
+      "sheet": 0,
+      "index": 9,
+      "type": "系统状态",
+      "file": "afee-illustrations/illustration-system-maintenance.png"
+    },
+    {
+      "name": "暂无消息",
+      "en": "No Messages",
+      "slug": "illustration-no-messages",
+      "sheet": 0,
+      "index": 10,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-messages.png"
+    },
+    {
+      "name": "页面建设中",
+      "en": "Under Construction",
+      "slug": "illustration-under-construction",
+      "sheet": 0,
+      "index": 11,
+      "type": "系统状态",
+      "file": "afee-illustrations/illustration-under-construction.png"
+    },
+    {
+      "name": "审核驳回",
+      "en": "Approval Rejected",
+      "slug": "illustration-approval-rejected",
+      "sheet": 1,
+      "index": 0,
+      "type": "失败反馈",
+      "file": "afee-illustrations/illustration-approval-rejected.png"
+    },
+    {
+      "name": "风险预警",
+      "en": "Risk Warning",
+      "slug": "illustration-risk-warning",
+      "sheet": 1,
+      "index": 1,
+      "type": "异常状态",
+      "file": "afee-illustrations/illustration-risk-warning.png"
+    },
+    {
+      "name": "提交成功",
+      "en": "Submission Successful",
+      "slug": "illustration-submission-successful",
+      "sheet": 1,
+      "index": 2,
+      "type": "成功反馈",
+      "file": "afee-illustrations/illustration-submission-successful.png"
+    },
+    {
+      "name": "支付成功",
+      "en": "Payment Successful",
+      "slug": "illustration-payment-successful",
+      "sheet": 1,
+      "index": 3,
+      "type": "成功反馈",
+      "file": "afee-illustrations/illustration-payment-successful.png"
+    },
+    {
+      "name": "导入成功",
+      "en": "Import Successful",
+      "slug": "illustration-import-successful",
+      "sheet": 1,
+      "index": 4,
+      "type": "成功反馈",
+      "file": "afee-illustrations/illustration-import-successful.png"
+    },
+    {
+      "name": "导入失败",
+      "en": "Import Failed",
+      "slug": "illustration-import-failed",
+      "sheet": 1,
+      "index": 5,
+      "type": "失败反馈",
+      "file": "afee-illustrations/illustration-import-failed.png"
+    },
+    {
+      "name": "报表生成中",
+      "en": "Generating Report",
+      "slug": "illustration-report-generating",
+      "sheet": 1,
+      "index": 6,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-report-generating.png"
+    },
+    {
+      "name": "数据加载中",
+      "en": "Loading Data",
+      "slug": "illustration-data-loading",
+      "sheet": 1,
+      "index": 7,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-data-loading.png"
+    },
+    {
+      "name": "文件解析中",
+      "en": "Parsing File",
+      "slug": "illustration-file-parsing",
+      "sheet": 1,
+      "index": 8,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-file-parsing.png"
+    },
+    {
+      "name": "权限申请中",
+      "en": "Permission Pending",
+      "slug": "illustration-permission-pending",
+      "sheet": 1,
+      "index": 9,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-permission-pending.png"
+    },
+    {
+      "name": "服务繁忙",
+      "en": "Service Busy",
+      "slug": "illustration-service-busy",
+      "sheet": 1,
+      "index": 10,
+      "type": "系统状态",
+      "file": "afee-illustrations/illustration-service-busy.png"
+    },
+    {
+      "name": "操作取消",
+      "en": "Operation Cancelled",
+      "slug": "illustration-operation-cancelled",
+      "sheet": 1,
+      "index": 11,
+      "type": "中性反馈",
+      "file": "afee-illustrations/illustration-operation-cancelled.png"
+    },
+    {
+      "name": "暂无审批",
+      "en": "No Approvals",
+      "slug": "illustration-no-approvals",
+      "sheet": 2,
+      "index": 0,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-approvals.png"
+    },
+    {
+      "name": "暂无合同",
+      "en": "No Contracts",
+      "slug": "illustration-no-contracts",
+      "sheet": 2,
+      "index": 1,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-contracts.png"
+    },
+    {
+      "name": "暂无客户",
+      "en": "No Customers",
+      "slug": "illustration-no-customers",
+      "sheet": 2,
+      "index": 2,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-customers.png"
+    },
+    {
+      "name": "暂无供应商",
+      "en": "No Suppliers",
+      "slug": "illustration-no-suppliers",
+      "sheet": 2,
+      "index": 3,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-suppliers.png"
+    },
+    {
+      "name": "暂无发票",
+      "en": "No Invoices",
+      "slug": "illustration-no-invoices",
+      "sheet": 2,
+      "index": 4,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-invoices.png"
+    },
+    {
+      "name": "暂无会议",
+      "en": "No Meetings",
+      "slug": "illustration-no-meetings",
+      "sheet": 2,
+      "index": 5,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-meetings.png"
+    },
+    {
+      "name": "暂无考勤数据",
+      "en": "No Attendance Data",
+      "slug": "illustration-no-attendance-data",
+      "sheet": 2,
+      "index": 6,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-attendance-data.png"
+    },
+    {
+      "name": "暂无候选人",
+      "en": "No Candidates",
+      "slug": "illustration-no-candidates",
+      "sheet": 2,
+      "index": 7,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-candidates.png"
+    },
+    {
+      "name": "薪资计算中",
+      "en": "Calculating Payroll",
+      "slug": "illustration-salary-calculating",
+      "sheet": 2,
+      "index": 8,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-salary-calculating.png"
+    },
+    {
+      "name": "预算审批中",
+      "en": "Budget Approval",
+      "slug": "illustration-budget-approval",
+      "sheet": 2,
+      "index": 9,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-budget-approval.png"
+    },
+    {
+      "name": "付款处理中",
+      "en": "Payment Processing",
+      "slug": "illustration-payment-processing",
+      "sheet": 2,
+      "index": 10,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-payment-processing.png"
+    },
+    {
+      "name": "报销审核中",
+      "en": "Expense Review",
+      "slug": "illustration-reimbursement-processing",
+      "sheet": 2,
+      "index": 11,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-reimbursement-processing.png"
+    },
+    {
+      "name": "暂无报表",
+      "en": "No Reports",
+      "slug": "illustration-no-reports",
+      "sheet": 3,
+      "index": 0,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-reports.png"
+    },
+    {
+      "name": "暂无看板",
+      "en": "No Dashboards",
+      "slug": "illustration-no-dashboards",
+      "sheet": 3,
+      "index": 1,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-dashboards.png"
+    },
+    {
+      "name": "暂无模型",
+      "en": "No Models",
+      "slug": "illustration-no-models",
+      "sheet": 3,
+      "index": 2,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-models.png"
+    },
+    {
+      "name": "暂无知识结果",
+      "en": "No Knowledge Results",
+      "slug": "illustration-no-knowledge-results",
+      "sheet": 3,
+      "index": 3,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-knowledge-results.png"
+    },
+    {
+      "name": "暂无审计记录",
+      "en": "No Audit Records",
+      "slug": "illustration-no-audit-records",
+      "sheet": 3,
+      "index": 4,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-audit-records.png"
+    },
+    {
+      "name": "暂无服务工单",
+      "en": "No Service Tickets",
+      "slug": "illustration-no-service-tickets",
+      "sheet": 3,
+      "index": 5,
+      "type": "缺省状态",
+      "file": "afee-illustrations/illustration-no-service-tickets.png"
+    },
+    {
+      "name": "数据导入中",
+      "en": "Importing Data",
+      "slug": "illustration-data-importing",
+      "sheet": 3,
+      "index": 6,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-data-importing.png"
+    },
+    {
+      "name": "模型训练中",
+      "en": "Training Model",
+      "slug": "illustration-model-training",
+      "sheet": 3,
+      "index": 7,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-model-training.png"
+    },
+    {
+      "name": "风险扫描中",
+      "en": "Scanning Risk",
+      "slug": "illustration-risk-scanning",
+      "sheet": 3,
+      "index": 8,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-risk-scanning.png"
+    },
+    {
+      "name": "客户触达中",
+      "en": "Customer Outreach",
+      "slug": "illustration-customer-outreach",
+      "sheet": 3,
+      "index": 9,
+      "type": "处理中",
+      "file": "afee-illustrations/illustration-customer-outreach.png"
+    },
+    {
+      "name": "报表导出完成",
+      "en": "Report Exported",
+      "slug": "illustration-report-exported",
+      "sheet": 3,
+      "index": 10,
+      "type": "成功反馈",
+      "file": "afee-illustrations/illustration-report-exported.png"
+    },
+    {
+      "name": "系统升级完成",
+      "en": "System Upgraded",
+      "slug": "illustration-system-upgraded",
+      "sheet": 3,
+      "index": 11,
+      "type": "成功反馈",
+      "file": "afee-illustrations/illustration-system-upgraded.png"
+    }
+  ],
+  "illustration_motions": [
+    {
+      "name": "上传动效",
+      "en": "Uploading Motion",
+      "slug": "motion-uploading",
+      "source": "illustration-uploading",
+      "story": "数据包沿箭头上传，进度条逐步完成",
+      "file": "afee-illustration-motion/motion-uploading.gif"
+    },
+    {
+      "name": "同步动效",
+      "en": "Syncing Motion",
+      "slug": "motion-data-syncing",
+      "source": "illustration-data-syncing",
+      "story": "传输光点沿双端数据链路循环",
+      "file": "afee-illustration-motion/motion-data-syncing.gif"
+    },
+    {
+      "name": "AI思考动效",
+      "en": "AI Thinking Motion",
+      "slug": "motion-ai-thinking",
+      "source": "illustration-ai-thinking",
+      "story": "思考点依次出现，星形助手眨眼回应",
+      "file": "afee-illustration-motion/motion-ai-thinking.gif"
+    },
+    {
+      "name": "审批动效",
+      "en": "Approval Motion",
+      "slug": "motion-approval-processing",
+      "source": "illustration-approval-processing",
+      "story": "时钟推进，单据在完成节点勾选",
+      "file": "afee-illustration-motion/motion-approval-processing.gif"
+    },
+    {
+      "name": "维护动效",
+      "en": "Maintenance Motion",
+      "slug": "motion-system-maintenance",
+      "source": "illustration-system-maintenance",
+      "story": "状态光点巡检齿轮并完成一圈检测",
+      "file": "afee-illustration-motion/motion-system-maintenance.gif"
+    },
+    {
+      "name": "报表生成动效",
+      "en": "Report Motion",
+      "slug": "motion-report-generating",
+      "source": "illustration-report-generating",
+      "story": "指标柱依次增长并点亮趋势节点",
+      "file": "afee-illustration-motion/motion-report-generating.gif"
+    },
+    {
+      "name": "数据加载动效",
+      "en": "Data Loading Motion",
+      "slug": "motion-data-loading",
+      "source": "illustration-data-loading",
+      "story": "高亮节点沿数据轨道逐项加载",
+      "file": "afee-illustration-motion/motion-data-loading.gif"
+    },
+    {
+      "name": "文件解析动效",
+      "en": "File Parsing Motion",
+      "slug": "motion-file-parsing",
+      "source": "illustration-file-parsing",
+      "story": "数据块由源文件迁移到结果文件",
+      "file": "afee-illustration-motion/motion-file-parsing.gif"
+    },
+    {
+      "name": "薪资计算动效",
+      "en": "Payroll Motion",
+      "slug": "motion-salary-calculating",
+      "source": "illustration-salary-calculating",
+      "story": "计算器逐项计算，薪资币堆完成汇总",
+      "file": "afee-illustration-motion/motion-salary-calculating.gif"
+    },
+    {
+      "name": "预算审批动效",
+      "en": "Budget Approval Motion",
+      "slug": "motion-budget-approval",
+      "source": "illustration-budget-approval",
+      "story": "预算节点依次点亮，时钟推进审批",
+      "file": "afee-illustration-motion/motion-budget-approval.gif"
+    },
+    {
+      "name": "付款处理动效",
+      "en": "Payment Motion",
+      "slug": "motion-payment-processing",
+      "source": "illustration-payment-processing",
+      "story": "资金光点沿路径进入付款账户",
+      "file": "afee-illustration-motion/motion-payment-processing.gif"
+    },
+    {
+      "name": "报销审核动效",
+      "en": "Expense Review Motion",
+      "slug": "motion-reimbursement-processing",
+      "source": "illustration-reimbursement-processing",
+      "story": "票据扫描完成后出现审核勾选",
+      "file": "afee-illustration-motion/motion-reimbursement-processing.gif"
+    },
+    {
+      "name": "数据导入动效",
+      "en": "Data Import Motion",
+      "slug": "motion-data-importing",
+      "source": "illustration-data-importing",
+      "story": "数据块由文件持续进入数据库",
+      "file": "afee-illustration-motion/motion-data-importing.gif"
+    },
+    {
+      "name": "模型训练动效",
+      "en": "Model Training Motion",
+      "slug": "motion-model-training",
+      "source": "illustration-model-training",
+      "story": "训练节点沿模型网络逐步激活",
+      "file": "afee-illustration-motion/motion-model-training.gif"
+    },
+    {
+      "name": "风险扫描动效",
+      "en": "Risk Scan Motion",
+      "slug": "motion-risk-scanning",
+      "source": "illustration-risk-scanning",
+      "story": "扫描线穿过盾牌并完成风险检测",
+      "file": "afee-illustration-motion/motion-risk-scanning.gif"
+    },
+    {
+      "name": "客户触达动效",
+      "en": "Outreach Motion",
+      "slug": "motion-customer-outreach",
+      "source": "illustration-customer-outreach",
+      "story": "消息由员工端发送并抵达客户头像",
+      "file": "afee-illustration-motion/motion-customer-outreach.gif"
+    },
+    {
+      "name": "搜索查询动效",
+      "en": "Searching Motion",
+      "slug": "motion-searching",
+      "source": "illustration-no-search-results",
+      "story": "扫描光标检索内容，候选结果依次出现",
+      "file": "afee-illustration-motion/motion-searching.gif"
+    },
+    {
+      "name": "网络重连动效",
+      "en": "Reconnect Motion",
+      "slug": "motion-network-reconnecting",
+      "source": "illustration-network-disconnected",
+      "story": "连接信号由终端向云端发起重试",
+      "file": "afee-illustration-motion/motion-network-reconnecting.gif"
+    },
+    {
+      "name": "任务完成动效",
+      "en": "Task Complete Motion",
+      "slug": "motion-task-completed",
+      "source": "illustration-task-completed",
+      "story": "完成勾选逐段绘制并触发成功反馈",
+      "file": "afee-illustration-motion/motion-task-completed.gif"
+    },
+    {
+      "name": "消息接收动效",
+      "en": "Message Motion",
+      "slug": "motion-message-received",
+      "source": "illustration-no-messages",
+      "story": "消息内容逐行出现并点亮未读提醒",
+      "file": "afee-illustration-motion/motion-message-received.gif"
+    },
+    {
+      "name": "提交成功动效",
+      "en": "Submission Motion",
+      "slug": "motion-submission-successful",
+      "source": "illustration-submission-successful",
+      "story": "提交光点沿路径抵达完成状态",
+      "file": "afee-illustration-motion/motion-submission-successful.gif"
+    },
+    {
+      "name": "支付成功动效",
+      "en": "Payment Success Motion",
+      "slug": "motion-payment-successful",
+      "source": "illustration-payment-successful",
+      "story": "票据完成扫描并点亮支付结果",
+      "file": "afee-illustration-motion/motion-payment-successful.gif"
+    },
+    {
+      "name": "导入完成动效",
+      "en": "Import Complete Motion",
+      "slug": "motion-import-successful",
+      "source": "illustration-import-successful",
+      "story": "数据块连续写入托盘并完成导入",
+      "file": "afee-illustration-motion/motion-import-successful.gif"
+    },
+    {
+      "name": "权限等待动效",
+      "en": "Permission Pending Motion",
+      "slug": "motion-permission-pending",
+      "source": "illustration-permission-pending",
+      "story": "权限钥匙校验，等待时钟持续推进",
+      "file": "afee-illustration-motion/motion-permission-pending.gif"
+    },
+    {
+      "name": "服务繁忙动效",
+      "en": "Service Busy Motion",
+      "slug": "motion-service-busy",
+      "source": "illustration-service-busy",
+      "story": "服务节点逐个处理，进度状态循环推进",
+      "file": "afee-illustration-motion/motion-service-busy.gif"
+    },
+    {
+      "name": "操作撤销动效",
+      "en": "Undo Motion",
+      "slug": "motion-operation-cancelled",
+      "source": "illustration-operation-cancelled",
+      "story": "撤销路径回退并恢复到初始节点",
+      "file": "afee-illustration-motion/motion-operation-cancelled.gif"
+    },
+    {
+      "name": "报表导出动效",
+      "en": "Report Export Motion",
+      "slug": "motion-report-exported",
+      "source": "illustration-report-exported",
+      "story": "报表数据沿路径写入文件夹并完成校验",
+      "file": "afee-illustration-motion/motion-report-exported.gif"
+    },
+    {
+      "name": "系统升级动效",
+      "en": "System Upgrade Motion",
+      "slug": "motion-system-upgraded",
+      "source": "illustration-system-upgraded",
+      "story": "升级数据经过组件链路并完成系统确认",
+      "file": "afee-illustration-motion/motion-system-upgraded.gif"
+    }
+  ]
+}

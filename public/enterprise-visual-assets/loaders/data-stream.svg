@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-data-stream">
+  <title id="title-data-stream">数据流转 / Data Stream</title>
+  <path d="M14 20h36M14 32h36M14 44h36" opacity=".18"/><circle r="3" fill="#1E6BFF" stroke="none"><animateMotion path="M14 20H50" dur="1.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#1E6BFF" stroke="none"><animateMotion path="M50 32H14" dur="1.2s" begin=".25s" repeatCount="indefinite"/></circle><circle r="3" fill="#1E6BFF" stroke="none"><animateMotion path="M14 44H50" dur="1.2s" begin=".5s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hero title visual comparison</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 24px;
+        background: #07101f;
+        color: #dbeaff;
+        font-family: Arial, sans-serif;
+      }
+      main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      figure {
+        margin: 0;
+        border: 1px solid #173c70;
+        padding: 14px;
+        background: #03070e;
+      }
+      figcaption {
+        margin-bottom: 10px;
+        color: #70aeff;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: 430px;
+        object-fit: contain;
+        background: #02060c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure>
+        <figcaption>REFERENCE / TYPOGRAPHY ONLY</figcaption>
+        <img src="./hero-title-reference.png" alt="Reference typography" />
+      </figure>
+      <figure>
+        <figcaption>IMPLEMENTATION / TITLE REGION</figcaption>
+        <img src="./hero-title-focus.png" alt="Implemented title region" />
+      </figure>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-table-loading">
+  <title id="title-table-loading">表格加载 / Table Loading</title>
+  <rect x="11" y="13" width="42" height="38" rx="5"/><path d="M11 25h42M25 13v38M39 13v38" opacity=".25"/><rect x="14" y="16" width="8" height="6" rx="2" fill="#1E6BFF" stroke="none"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/></rect><rect x="28" y="28" width="8" height="7" rx="2" fill="#1E6BFF" stroke="none"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin=".25s" repeatCount="indefinite"/></rect><rect x="42" y="39" width="8" height="8" rx="2" fill="#1E6BFF" stroke="none"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin=".5s" repeatCount="indefinite"/></rect>
+</svg>

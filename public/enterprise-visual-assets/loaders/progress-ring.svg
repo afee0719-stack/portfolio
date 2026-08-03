@@ -1,0 +1,5 @@
+<!-- AFEE Enterprise Loader System -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#172033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-progress-ring">
+  <title id="title-progress-ring">进度圆环 / Progress Ring</title>
+  <circle cx="32" cy="32" r="18" opacity=".12"/><circle cx="32" cy="32" r="18" stroke="#1E6BFF" stroke-dasharray="70 44" stroke-linecap="round" transform="rotate(-90 32 32)"><animate attributeName="stroke-dasharray" values="18 96;82 32;18 96" dur="1.7s" repeatCount="indefinite"/></circle>
+</svg>

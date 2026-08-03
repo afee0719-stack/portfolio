@@ -1,0 +1,9 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-service-catalog">
+  <title id="title-service-catalog">服务目录 / Service Catalog</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="m16 6 4 14" />
+  <path d="M12 6v14" />
+  <path class="icon-accent" d="M8 8v12" />
+  <path d="M4 4v16" />
+</svg>

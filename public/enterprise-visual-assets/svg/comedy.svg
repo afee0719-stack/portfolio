@@ -1,0 +1,14 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-comedy">
+  <title id="title-comedy">相声小品 / Comedy</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M2 10s3-3 3-8" />
+  <path d="M22 10s-3-3-3-8" />
+  <path d="M10 2c0 4.4-3.6 8-8 8" />
+  <path d="M14 2c0 4.4 3.6 8 8 8" />
+  <path d="M2 10s2 2 2 5" />
+  <path d="M22 10s-2 2-2 5" />
+  <path class="icon-accent" d="M8 15h8" />
+  <path d="M2 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1" />
+  <path d="M14 22v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1" />
+</svg>

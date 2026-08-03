@@ -1,0 +1,15 @@
+<!-- AFEE Enterprise Empty State System; icon geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" fill="none" role="img" aria-labelledby="title-no-contracts">
+  <title id="title-no-contracts">暂无合同 / No Contracts</title>
+  <defs><linearGradient id="surface" x1="56" y1="24" x2="190" y2="150"><stop stop-color="#F8FAFD"/><stop offset="1" stop-color="#EAF1FF"/></linearGradient></defs>
+  <ellipse cx="120" cy="148" rx="57" ry="8" fill="#D9E4F5" opacity=".42"/>
+  <circle cx="120" cy="82" r="58" fill="url(#surface)" stroke="#DFE7F2"/>
+  <path d="M72 57h18M155 45h13M68 112h12M162 121h10" stroke="#B9CAE3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="75" cy="42" r="3" fill="#1E6BFF" opacity=".9"/>
+  <circle cx="170" cy="71" r="4" fill="#C7D9FF"/>
+  <rect x="164" y="101" width="8" height="8" rx="2.5" fill="#1E6BFF" opacity=".18" transform="rotate(18 168 105)"/>
+  <g transform="translate(82 44) scale(3.16)" fill="none" stroke="#172033" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z" />
+  <path d="M14.487 7.858A1 1 0 0 1 14 7V2" />
+  <path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516" />
+  <path class="icon-accent" d="M8 18h1" /></g>
+</svg>

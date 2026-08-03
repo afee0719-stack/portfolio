@@ -1,0 +1,7 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-blacklist">
+  <title id="title-blacklist">黑名单管理 / Blacklist</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <circle class="icon-accent" cx="12" cy="12" r="10" />
+  <path d="M4.929 4.929 19.07 19.071" />
+</svg>

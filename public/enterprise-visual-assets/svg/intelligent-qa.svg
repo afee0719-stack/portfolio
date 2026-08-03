@@ -1,0 +1,11 @@
+<!-- AFEE Enterprise Icon System; geometry derived from Lucide (ISC) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title-intelligent-qa">
+  <title id="title-intelligent-qa">智能问答 / Intelligent Q&amp;A</title>
+  <style>.icon-accent{stroke:#1E6BFF}</style>
+  <path d="M12 6V2H8" />
+  <path d="M15 11v2" />
+  <path class="icon-accent" d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z" />
+  <path d="M9 11v2" />
+</svg>

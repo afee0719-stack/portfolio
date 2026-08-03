@@ -1,0 +1,16 @@
+:root {
+  --icon-primary: #172033;
+  --icon-accent: #1E6BFF;
+  --icon-stroke: 1.8;
+}
+.afee-icon {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  color: var(--icon-primary);
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.afee-icon .icon-accent { stroke: var(--icon-accent); }
