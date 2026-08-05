@@ -228,7 +228,7 @@ function HomeHero() {
   )
 }
 
-function MarqueeRow({ images, direction, loadImages }: { images: string[]; direction: 'left' | 'right'; loadImages: boolean }) {
+function MarqueeRow({ images, direction }: { images: string[]; direction: 'left' | 'right' }) {
   const repeated = [...images, ...images, ...images]
 
   return (
@@ -237,9 +237,10 @@ function MarqueeRow({ images, direction, loadImages }: { images: string[]; direc
         {repeated.map((src, index) => (
           <img
             className="marquee-tile"
-            src={loadImages ? src : undefined}
+            src={src}
             alt=""
             loading="lazy"
+            decoding="async"
             key={`${src}-${index}`}
           />
         ))}
@@ -251,29 +252,11 @@ function MarqueeRow({ images, direction, loadImages }: { images: string[]; direc
 function MarqueeSection() {
   const topRow = showcaseImages.slice(0, 4)
   const bottomRow = showcaseImages.slice(4, 8)
-  const sectionRef = useRef<HTMLDivElement>(null)
-  const [loadImages, setLoadImages] = useState(false)
-
-  useEffect(() => {
-    const section = sectionRef.current
-    if (!section || !('IntersectionObserver' in window)) {
-      setLoadImages(true)
-      return undefined
-    }
-
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return
-      setLoadImages(true)
-      observer.disconnect()
-    }, { rootMargin: '300px 0px' })
-    observer.observe(section)
-    return () => observer.disconnect()
-  }, [])
 
   return (
-    <div className="marquee-section" ref={sectionRef}>
-      <MarqueeRow images={topRow} direction="right" loadImages={loadImages} />
-      <MarqueeRow images={bottomRow} direction="left" loadImages={loadImages} />
+    <div className="marquee-section">
+      <MarqueeRow images={topRow} direction="right" />
+      <MarqueeRow images={bottomRow} direction="left" />
     </div>
   )
 }
@@ -696,7 +679,8 @@ function ProjectCard({
               <img
                 src={src}
                 alt={`${project.name} ${imageIndex === 0 ? 'project overview' : 'supporting interface'}`}
-                loading="lazy"
+                loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
               />
             </figure>
           ))}
