@@ -36,9 +36,16 @@ import {
   useTransform,
   type MotionValue,
 } from 'framer-motion'
+import awardAiToolsThird from './assets/awards/ai-tools-third.jpg'
+import awardEsgGold2025 from './assets/awards/esg-gold-2025.jpg'
+import awardEsgSilver2026 from './assets/awards/esg-silver-2026.jpg'
+import awardGoldenIdea from './assets/awards/golden-idea.jpg'
+import awardIfusionFirst from './assets/awards/ifusion-first.jpg'
+import awardShenzhenFiveSmall from './assets/awards/shenzhen-five-small.jpg'
+import awardSmartInnovation from './assets/awards/smart-innovation.jpg'
+import awardSupervisorTraining from './assets/awards/supervisor-training.jpg'
 import adesignPlatformCase from './assets/optimized/adesign-platform-case.jpg'
 import bIconLibraryCase from './assets/optimized/b-icon-library-case.jpg'
-import digitalTwinParkCase from './assets/optimized/digital-twin-park-case.jpg'
 import enterpriseComponentSystemCase from './assets/optimized/enterprise-component-system-case.jpg'
 import aboutMoon from './assets/optimized/about-moon.png'
 import aboutObject from './assets/optimized/about-object.png'
@@ -66,6 +73,7 @@ const sereneAssets = {
 
 const neuralEase = [0.16, 1, 0.3, 1] as const
 const enterpriseAssetLibraryUrl = `${import.meta.env.BASE_URL}enterprise-visual-assets/index.html`
+const digitalTwinPrototypeUrl = `${import.meta.env.BASE_URL}digital-twin/index.html`
 
 const decorImages = {
   moon: aboutMoon,
@@ -141,6 +149,46 @@ function PortfolioNavigation({
   )
 }
 
+function SubtleAmbientMotion() {
+  return (
+    <div className="subtle-ambient-motion" aria-hidden="true">
+      <i />
+      <i />
+      <span />
+    </div>
+  )
+}
+
+function CaseRouteNavigation({
+  className,
+  label,
+  backHref = '#projects',
+  backLabel = '全部项目',
+}: {
+  className: string
+  label: string
+  backHref?: string
+  backLabel?: string
+}) {
+  const [showQr, setShowQr] = useState(false)
+
+  return (
+    <>
+      <nav className={`${className} case-route-nav`} aria-label={`${label} 页面导航`}>
+        <a className="case-route-brand" href="#hero">AFEE</a>
+        <span className="case-route-label">{label}</span>
+        <div className="case-route-actions">
+          <a href={backHref}><ArrowLeft size={15} />{backLabel}</a>
+          <button type="button" onClick={() => setShowQr(true)}>
+            <MessageCircle size={15} />联系我
+          </button>
+        </div>
+      </nav>
+      <ContactQrModal open={showQr} onClose={() => setShowQr(false)} />
+    </>
+  )
+}
+
 type FadeInProps = {
   children: ReactNode
   delay?: number
@@ -173,10 +221,13 @@ function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href
 }
 
 function HomeHero() {
+  const [showQr, setShowQr] = useState(false)
+
   return (
     <section className="home-carousel home-single-hero" id="hero" aria-label="Afee portfolio introduction">
       <video className="serene-video" src={sereneAssets.video} autoPlay muted loop playsInline preload="metadata" />
       <div className="serene-overlay" aria-hidden="true" />
+      <SubtleAmbientMotion />
 
       <motion.header
         className="serene-nav"
@@ -184,7 +235,7 @@ function HomeHero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: neuralEase }}
       >
-        <PortfolioNavigation className="serene-portfolio-nav" />
+        <PortfolioNavigation className="serene-portfolio-nav" inlineOnMobile onContact={() => setShowQr(true)} />
       </motion.header>
 
       <motion.div
@@ -224,6 +275,7 @@ function HomeHero() {
           <a href="#resume">查看网页版简历</a>
         </div>
       </motion.aside>
+      <ContactQrModal open={showQr} onClose={() => setShowQr(false)} />
     </section>
   )
 }
@@ -320,6 +372,7 @@ function AboutSection() {
   ]
   return (
     <section className="about-section-jack" id="about">
+      <SubtleAmbientMotion />
       <FadeIn delay={0.1} x={-80} y={0} duration={0.9} className="about-decor decor-moon">
         <img src={decorImages.moon} alt="" loading="lazy" />
       </FadeIn>
@@ -561,12 +614,13 @@ function AbilityPage() {
 
   return (
     <main className="ability-page">
-      <header className="ability-page-nav">
-        <a href="#about"><ArrowLeft size={17} strokeWidth={2.3} /> Back About</a>
-        <span>AFEE / ABILITY ARCHIVE</span>
-      </header>
+      <CaseRouteNavigation
+        className="ability-page-nav"
+        label="AFEE / ABILITY ARCHIVE"
+        backHref="#about"
+        backLabel="返回 About"
+      />
       <ServicesSection />
-      <BackToTopButton />
     </main>
   )
 }
@@ -606,7 +660,7 @@ const projects = [
     status: '脱敏展示',
     tags: ['Industrial Dashboard', 'Information Architecture', 'Digital Twin'],
     actions: [{ href: '#digital-twin-park', label: 'View Case' }],
-    images: [digitalTwinParkCase],
+    images: [showcase01],
   },
   {
     number: '04',
@@ -644,14 +698,14 @@ function ProjectCard({
   progress: MotionValue<number>
 }) {
   const range: [number, number] = [index / total, 1]
-  const targetScale = 1 - (total - 1 - index) * 0.03
+  const targetScale = 1 - (total - 1 - index) * 0.018
   const scale = useTransform(progress, range, [1, targetScale])
 
   return (
     <div className="project-sticky-shell">
       <motion.article
         className="project-card"
-        style={{ scale, top: `calc(6rem + ${index * 28}px)` }}
+        style={{ scale, top: `calc(5.5rem + ${index * 18}px)` }}
       >
         <div className="project-top">
           <strong>{project.number}</strong>
@@ -676,12 +730,18 @@ function ProjectCard({
         <div className={`project-images project-images-${project.images.length}`}>
           {project.images.map((src, imageIndex) => (
             <figure className={imageIndex === 0 ? 'project-image-primary' : 'project-image-secondary'} key={src}>
-              <img
-                src={src}
-                alt={`${project.name} ${imageIndex === 0 ? 'project overview' : 'supporting interface'}`}
-                loading={index === 0 ? 'eager' : 'lazy'}
-                decoding="async"
-              />
+              <a
+                className="project-image-link"
+                href={project.actions[Math.min(imageIndex, project.actions.length - 1)].href}
+                aria-label={`查看${project.category}${project.actions.length > 1 ? `：${project.actions[Math.min(imageIndex, project.actions.length - 1)].label}` : ''}`}
+              >
+                <img
+                  src={src}
+                  alt={`${project.name} ${imageIndex === 0 ? 'project overview' : 'supporting interface'}`}
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                  decoding="async"
+                />
+              </a>
             </figure>
           ))}
         </div>
@@ -701,24 +761,19 @@ function ProjectsSection() {
     <section className="projects-section" id="projects" ref={ref}>
       <h2 className="hero-heading section-heading">Project</h2>
       <div className="projects-intro">
-        <span>SELECTED WORK / 03</span>
-        <p>三项代表案例分别覆盖现场工作流、设计资产平台与工业运营决策。</p>
+        <span>SELECTED WORK / 05</span>
+        <p>五项代表案例覆盖现场工作流、设计资产平台、数字孪生运营、智能座舱与企业级组件治理。</p>
       </div>
       <div className="project-stack">
-        {projects.slice(0, 3).map((project, index) => (
+        {projects.map((project, index) => (
           <ProjectCard
             project={project}
             index={index}
-            total={3}
+            total={projects.length}
             progress={scrollYProgress}
             key={project.number}
           />
         ))}
-      </div>
-      <div className="secondary-work-links" aria-label="Additional work">
-        <span>专项补充</span>
-        <a href="#xiaomi-cockpit">小米智能驾舱概念设计 <ArrowRight size={15} /></a>
-        <a href="#enterprise-component-system">企业级组件体系 <ArrowRight size={15} /></a>
       </div>
     </section>
   )
@@ -893,10 +948,8 @@ function WukongProjectPage() {
   return (
     <main className="wukong-page">
       <header className="wukong-detail-hero">
-        <nav className="wukong-detail-nav">
-          <a href="#projects">← Back Projects</a>
-          <span>WUKONG CASE STUDY</span>
-        </nav>
+        <SubtleAmbientMotion />
+        <CaseRouteNavigation className="wukong-detail-nav" label="WUKONG CASE STUDY" />
         <section className="wukong-hero-grid">
           <div className="wukong-hero-copy">
             <p>AR 工业巡检系统</p>
@@ -904,8 +957,7 @@ function WukongProjectPage() {
             <span>Wukong Intelligent Inspection</span>
             <p className="wukong-hero-desc">面向工业现场点检，把任务接收、路径导航、设备识别、数据查看和异常协作组织为连续工作流，减少信息在多入口之间切换。</p>
             <div className="wukong-hero-actions">
-              <a href="#wukong-case-body">View Case</a>
-              <a href="#projects">Back Projects</a>
+              <a href="#wukong-case-body">查看完整案例</a>
             </div>
           </div>
           <div className="wukong-hero-visual">
@@ -1175,10 +1227,7 @@ function ADesignPlatformPage() {
   return (
     <main className="adesign-page">
       <header className="adesign-hero">
-        <nav className="adesign-top-nav">
-          <a href="#projects">← Back Projects</a>
-          <span>ADESIGN PLATFORM CASE</span>
-        </nav>
+        <CaseRouteNavigation className="adesign-top-nav" label="ADESIGN PLATFORM CASE" />
 
         <div className="adesign-hero-grid">
           <FadeIn className="adesign-hero-copy" y={24}>
@@ -1605,10 +1654,7 @@ function DesignAssetCasePage({
   return (
     <main className="design-case-page">
       <header className="design-case-hero">
-        <nav className="design-case-nav">
-          <a href="#projects">← Back Projects</a>
-          <span>{label}</span>
-        </nav>
+        <CaseRouteNavigation className="design-case-nav" label={label} />
         <section className="design-case-intro">
           <span>02</span>
           <div>
@@ -1626,24 +1672,48 @@ function DesignAssetCasePage({
   )
 }
 
+const digitalTwinViews = [
+  {
+    number: '01',
+    label: 'GLOBAL OVERVIEW',
+    title: '园区总览',
+    description: '先回答园区现在怎么样：把建筑、设备、产能、告警与碳排放统一到一张运营视图中，帮助管理者快速识别全局状态。',
+    caption: '园区对象、运行状态与异常信息在同一层级完成总览。',
+    image: showcase02,
+  },
+  {
+    number: '02',
+    label: 'ENVIRONMENT & ENERGY',
+    title: '环境与能耗',
+    description: '围绕能源中心、变配电站和生产车间组织能耗结构、趋势与节能建议，让空间对象与运营指标形成直接关联。',
+    caption: '从园区空间进入环境与能耗指标，减少跨系统查找。',
+    image: showcase03,
+  },
+  {
+    number: '03',
+    label: 'DATA ANALYSIS',
+    title: '数据分析',
+    description: '将业务分布、能耗对比、告警趋势与综合评分转化为可比较的指标，支持问题定位、趋势判断与持续优化。',
+    caption: '以对比、趋势与异常优先级支撑运营决策。',
+    image: showcase04,
+  },
+] as const
+
 function DigitalTwinProjectPage() {
-  const [scrollWindow, setScrollWindow] = useState<Window | null>(null)
   const caseMeta = [
     ['项目状态', '脱敏展示'],
     ['我的角色', '信息架构 / 数据可视化 / UI'],
     ['项目周期', '阶段性项目'],
     ['团队协作', '产品 / 研发 / 园区业务'],
-    ['负责范围', '运营总览 / 设备监控 / 告警 / 能耗'],
-    ['定性结果', '统一园区对象、状态与任务入口'],
+    ['负责范围', '园区总览 / 环境能耗 / 数据分析'],
+    ['定性结果', '形成看全局、查对象、做判断的浏览路径'],
   ] as const
 
   return (
     <main className="digital-twin-embed-page">
       <header className="digital-twin-case-hero">
-        <nav>
-          <a href="#projects">← Back Projects</a>
-          <span>FOXC0NN DIGITAL TWIN CASE</span>
-        </nav>
+        <SubtleAmbientMotion />
+        <CaseRouteNavigation className="digital-twin-case-nav" label="FOXC0NN DIGITAL TWIN CASE" />
         <div className="digital-twin-case-grid">
           <div>
             <p>SMART INDUSTRIAL CAMPUS</p>
@@ -1651,25 +1721,61 @@ function DigitalTwinProjectPage() {
             <strong>连接园区、设备与数据，支撑运营判断和异常处置。</strong>
             <p>面对园区信息分散、监控对象复杂和角色关注点不同的问题，重新组织总览、设备、告警与能耗信息，让管理者先看全局、再定位对象、最后进入任务。</p>
           </div>
-          <img src={digitalTwinParkCase} alt="厂区数字孪生运营平台概览" loading="eager" />
+          <img src={showcase01} alt="厂区数字孪生运营平台项目封面" loading="eager" />
         </div>
         <CaseMetaGrid items={caseMeta} />
       </header>
-      <section className="digital-twin-case-frame" aria-labelledby="digital-twin-full-case">
-        <div>
-          <span>INTERACTIVE CASE</span>
-          <h2 id="digital-twin-full-case">完整交互案例</h2>
-          <p>以下内容为脱敏后的交互式案例，可切换章节与界面状态。</p>
+      <section className="digital-twin-story" aria-labelledby="digital-twin-story-title">
+        <header className="digital-twin-story-intro">
+          <span>CASE NARRATIVE / 03 CORE VIEWS</span>
+          <div>
+            <h2 id="digital-twin-story-title">从全局态势到运营决策</h2>
+            <p>保留三个最能说明项目逻辑的核心视图，按“先看全局、再看专题、最后做分析”的顺序组织内容。</p>
+          </div>
+        </header>
+        <nav className="digital-twin-story-nav" aria-label="数字孪生案例章节">
+          {digitalTwinViews.map((view) => (
+            <button
+              type="button"
+              onClick={() => document.getElementById(`digital-twin-view-${view.number}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+              key={view.number}
+            >
+              <span>{view.number}</span>
+              {view.title}
+            </button>
+          ))}
+        </nav>
+        <div className="digital-twin-story-list">
+          {digitalTwinViews.map((view, index) => (
+            <article
+              className={`digital-twin-story-item${index % 2 ? ' is-reverse' : ''}`}
+              id={`digital-twin-view-${view.number}`}
+              key={view.number}
+            >
+              <div className="digital-twin-story-copy">
+                <strong>{view.number}</strong>
+                <span>{view.label}</span>
+                <h3>{view.title}</h3>
+                <p>{view.description}</p>
+              </div>
+              <figure>
+                <ZoomableImage src={view.image} alt={`厂区数字孪生运营平台：${view.title}`} />
+                <figcaption>{view.caption}</figcaption>
+              </figure>
+            </article>
+          ))}
         </div>
-        <iframe
-          className="digital-twin-embed"
-          src="/digital-twin/index.html"
-          title="厂区数字孪生运营平台完整案例"
-          loading="lazy"
-          onLoad={(event) => setScrollWindow(event.currentTarget.contentWindow)}
-        />
       </section>
-      <BackToTopButton scrollTarget={scrollWindow} />
+      <section className="digital-twin-prototype-cta" aria-labelledby="digital-twin-prototype-title">
+        <div>
+          <span>INTERACTIVE PROTOTYPE</span>
+          <h2 id="digital-twin-prototype-title">继续查看完整交互原型</h2>
+          <p>完整版本保留章节切换与界面状态演示，作为需要深入了解时的独立入口。</p>
+        </div>
+        <a href={digitalTwinPrototypeUrl} target="_blank" rel="noreferrer">
+          打开交互原型 <ArrowRight size={18} />
+        </a>
+      </section>
     </main>
   )
 }
@@ -1711,10 +1817,7 @@ function XiaomiCockpitProjectPage() {
             />
           ))}
         </div>
-        <nav className="xiaomi-nav">
-          <a href="#projects">← Back Projects</a>
-          <span>XIAOMI SMART COCKPIT CASE</span>
-        </nav>
+        <CaseRouteNavigation className="xiaomi-nav" label="XIAOMI SMART COCKPIT CASE" />
         <section className="xiaomi-intro">
           <div className="xiaomi-logo-mark">
             <svg viewBox="0 0 48 48" role="img" aria-label="Xiaomi logo">
@@ -1774,10 +1877,8 @@ function EnterpriseComponentProjectPage() {
   return (
     <main className="enterprise-page">
       <header className="enterprise-hero">
-        <nav className="enterprise-nav">
-          <a href="#projects">← Back Projects</a>
-          <span>FOXC0NN COMPONENT SYSTEM CASE</span>
-        </nav>
+        <SubtleAmbientMotion />
+        <CaseRouteNavigation className="enterprise-nav" label="FOXC0NN COMPONENT SYSTEM CASE" />
         <section className="enterprise-intro">
           <div>
             <p>Design System / Component Library / Enterprise Experience</p>
@@ -1859,12 +1960,17 @@ function EnterpriseComponentProjectPage() {
 }
 
 function RecruitingPageHeader({ label }: { label: string }) {
+  const [showQr, setShowQr] = useState(false)
+
   return (
-    <header className="recruiting-page-header">
-      <a href="#hero" aria-label="返回首页">AFEE</a>
-      <span>{label}</span>
-      <PortfolioNavigation />
-    </header>
+    <>
+      <header className="recruiting-page-header">
+        <a href="#hero" aria-label="返回首页">AFEE</a>
+        <span>{label}</span>
+        <PortfolioNavigation inlineOnMobile onContact={() => setShowQr(true)} />
+      </header>
+      <ContactQrModal open={showQr} onClose={() => setShowQr(false)} />
+    </>
   )
 }
 
@@ -1916,6 +2022,7 @@ function LeadershipPage() {
     <main className="recruiting-page leadership-page">
       <RecruitingPageHeader label="LEADERSHIP / SYSTEMS" />
       <section className="recruiting-hero">
+        <SubtleAmbientMotion />
         <p>DESIGN LEADERSHIP</p>
         <h1>让设计成为团队可持续执行的产品能力</h1>
         <span>以项目推进、质量机制与资产治理说明我如何组织复杂工作，而不是罗列抽象管理词。</span>
@@ -1945,6 +2052,67 @@ function LeadershipPage() {
     </main>
   )
 }
+
+const resumeAwards = [
+  {
+    year: '2026',
+    title: '深圳市职工“五小”创新成果优秀奖',
+    honor: '产业集群优秀创新成果',
+    detail: '“虚实智瞳”AR + AI 工业设备巡检及维保解决方案',
+    image: awardShenzhenFiveSmall,
+    featured: true,
+  },
+  {
+    year: '2025',
+    title: 'iFusion AI 创新应用大赛',
+    honor: '一等奖',
+    detail: 'A事业群工会 · AI 创新应用',
+    image: awardIfusionFirst,
+    featured: true,
+  },
+  {
+    year: '2025',
+    title: 'AI 工具辅助效能提升技能比武',
+    honor: '个人赛季军',
+    detail: 'A事业群工会',
+    image: awardAiToolsThird,
+  },
+  {
+    year: '2025',
+    title: '树典范·立标杆·争楷模评优评先',
+    honor: '智能创新奖',
+    detail: '深圳 A 事业群工会',
+    image: awardSmartInnovation,
+  },
+  {
+    year: '2025',
+    title: 'FOXCONN ESG',
+    honor: '金奖',
+    detail: 'ESG 创新实践',
+    image: awardEsgGold2025,
+  },
+  {
+    year: '2026',
+    title: 'FOXCONN ESG',
+    honor: '银奖',
+    detail: 'ESG 创新实践',
+    image: awardEsgSilver2026,
+  },
+  {
+    year: '2026',
+    title: '三化金点子创新创意大赛',
+    honor: '优胜奖',
+    detail: '创新创意实践',
+    image: awardGoldenIdea,
+  },
+  {
+    year: '2024',
+    title: '鸿鹄·启航课级主管训练营',
+    honor: '结业认证',
+    detail: '富士康大学 · 主管能力训练',
+    image: awardSupervisorTraining,
+  },
+] as const
 
 function ResumePage() {
   return (
@@ -1987,8 +2155,32 @@ function ResumePage() {
           ))}
         </div>
       </section>
+      <section className="resume-awards" aria-labelledby="resume-awards-title">
+        <header>
+          <span>03</span>
+          <div>
+            <h2 id="resume-awards-title">荣誉与奖项</h2>
+            <p>围绕 AI 创新、工业数字化、ESG 实践与团队管理的阶段性认可。</p>
+          </div>
+          <strong>2024 — 2026 / 08 ITEMS</strong>
+        </header>
+        <div className="resume-awards-grid">
+          {resumeAwards.map((award) => (
+            <article className={`resume-award-card${'featured' in award && award.featured ? ' is-featured' : ''}`} key={`${award.year}-${award.title}`}>
+              <figure className="resume-award-media">
+                <ZoomableImage src={award.image} alt={`${award.year} ${award.title} ${award.honor}`} />
+              </figure>
+              <div className="resume-award-copy">
+                <div><span>{award.year}</span><b>{award.honor}</b></div>
+                <h3>{award.title}</h3>
+                <p>{award.detail}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
       <section className="resume-education">
-        <span>03</span><h2>教育背景</h2><p>郑州大学 / 视觉传达专业</p>
+        <span>04</span><h2>教育背景</h2><p>郑州大学 / 视觉传达专业</p>
       </section>
       <section className="resume-footer-cta">
         <a href="#recruiter">打开招聘者速览</a>
@@ -2002,7 +2194,12 @@ function RecruiterPage() {
   return (
     <main className="recruiting-page recruiter-page">
       <div className="recruiter-toolbar">
-        <a href="#resume">← 完整简历</a>
+        <nav aria-label="招聘者速览导航">
+          <a href="#hero">首页</a>
+          <a href="#projects">全部项目</a>
+          <a href="#resume">完整简历</a>
+          <a href="#contact">联系我</a>
+        </nav>
         <button type="button" onClick={() => window.print()}><Printer size={16} />打印 / 保存 PDF</button>
       </div>
       <section className="recruiter-head">
@@ -2205,7 +2402,7 @@ export default function App() {
       '#about': 'AFEE 的职业经历、企业产品设计背景与公开联系方式。',
       '#ability': 'AFEE 在复杂系统、协作、设计治理与产品体验方面的能力结构。',
       '#leadership': '通过项目推进与设计资产治理案例，说明 AFEE 的设计领导力与协作机制。',
-      '#resume': 'AFEE 的网页版简历，包含工作经历、代表项目、教育背景与联系方式。',
+      '#resume': 'AFEE 的网页版简历，包含工作经历、代表项目、荣誉奖项、教育背景与联系方式。',
       '#recruiter': '面向招聘方的 AFEE 作品集速览，集中展示代表项目、职责与设计领导力。',
       '#wukong-device': '悟空 AR 智能点检案例：任务接收、路径导航、设备识别与异常协作工作流。',
       '#adesign-platform': 'ADesign 企业 AIGC 设计平台案例：规范、组件、模板与设计资产协作。',
