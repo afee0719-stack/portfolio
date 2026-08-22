@@ -32,9 +32,7 @@ import {
 } from 'lucide-react'
 import {
   motion,
-  useScroll,
-  useTransform,
-  type MotionValue,
+  useReducedMotion,
 } from 'framer-motion'
 import awardAiToolsThird from './assets/awards/ai-tools-third.jpg'
 import awardEsgGold2025 from './assets/awards/esg-gold-2025.jpg'
@@ -44,7 +42,6 @@ import awardIfusionFirst from './assets/awards/ifusion-first.jpg'
 import awardShenzhenFiveSmall from './assets/awards/shenzhen-five-small.jpg'
 import awardSmartInnovation from './assets/awards/smart-innovation.jpg'
 import awardSupervisorTraining from './assets/awards/supervisor-training.jpg'
-import adesignPlatformCase from './assets/optimized/adesign-platform-case.jpg'
 import bIconLibraryCase from './assets/optimized/b-icon-library-case.jpg'
 import enterpriseComponentSystemCase from './assets/optimized/enterprise-component-system-case.jpg'
 import aboutMoon from './assets/optimized/about-moon.png'
@@ -64,6 +61,11 @@ import wukongCaseLong from './assets/optimized/wukong-case-long.jpg'
 import wukongCover from './assets/optimized/wukong-cover.avif'
 import wechatQr from './assets/wechat-qr.jpg'
 import xiaomiCockpitCase from './assets/optimized/xiaomi-cockpit-case.jpg'
+import adesignPreview from './assets/previews/adesign-preview.avif'
+import bIconLibraryPreview from './assets/previews/b-icon-library-preview.avif'
+import enterpriseComponentsPreview from './assets/previews/enterprise-components-preview.avif'
+import wukongArPreview from './assets/previews/wukong-ar-preview.avif'
+import xiaomiCockpitPreview from './assets/previews/xiaomi-cockpit-preview.avif'
 
 const showcaseImages = [showcase01, showcase02, showcase03, showcase04, showcase05, showcase06, showcase07, showcase08] as const
 
@@ -199,16 +201,68 @@ type FadeInProps = {
 }
 
 function FadeIn({ children, delay = 0, duration = 0.7, x = 0, y = 30, className }: FadeInProps) {
+  const reduceMotion = useReducedMotion()
+
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, x, y }}
+      initial={reduceMotion ? false : { opacity: 0, x, y }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, margin: '50px', amount: 0 }}
-      transition={{ delay, duration, ease: [0.25, 0.1, 0.25, 1] }}
+      transition={{ delay: reduceMotion ? 0 : delay, duration: reduceMotion ? 0 : duration, ease: [0.25, 0.1, 0.25, 1] }}
     >
       {children}
     </motion.div>
+  )
+}
+
+function HeroBackgroundVideo() {
+  const [shouldLoad, setShouldLoad] = useState(false)
+  const [isReady, setIsReady] = useState(false)
+
+  useEffect(() => {
+    const desktop = window.matchMedia('(min-width: 769px)')
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection
+
+    if (!desktop.matches || reducedMotion.matches || connection?.saveData) return undefined
+
+    let timer = 0
+    let idleId = 0
+    const startLoading = () => setShouldLoad(true)
+    const idleWindow = window as Window & {
+      requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
+      cancelIdleCallback?: (id: number) => void
+    }
+
+    if (idleWindow.requestIdleCallback) {
+      idleId = idleWindow.requestIdleCallback(startLoading, { timeout: 1600 })
+    } else {
+      timer = window.setTimeout(startLoading, 700)
+    }
+
+    return () => {
+      if (timer) window.clearTimeout(timer)
+      if (idleId) idleWindow.cancelIdleCallback?.(idleId)
+    }
+  }, [])
+
+  if (!shouldLoad) return null
+
+  return (
+    <video
+      className={`serene-video ${isReady ? 'is-ready' : ''}`}
+      src={sereneAssets.video}
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="none"
+      tabIndex={-1}
+      aria-hidden="true"
+      disablePictureInPicture
+      onCanPlay={() => setIsReady(true)}
+    />
   )
 }
 
@@ -222,16 +276,17 @@ function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href
 
 function HomeHero() {
   const [showQr, setShowQr] = useState(false)
+  const reduceMotion = useReducedMotion()
 
   return (
     <section className="home-carousel home-single-hero" id="hero" aria-label="Afee portfolio introduction">
-      <video className="serene-video" src={sereneAssets.video} autoPlay muted loop playsInline preload="metadata" />
+      <HeroBackgroundVideo />
       <div className="serene-overlay" aria-hidden="true" />
       <SubtleAmbientMotion />
 
       <motion.header
         className="serene-nav"
-        initial={{ opacity: 0, y: -18 }}
+        initial={reduceMotion ? false : { opacity: 0, y: -18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: neuralEase }}
       >
@@ -240,7 +295,7 @@ function HomeHero() {
 
       <motion.div
         className="serene-content"
-        initial={{ opacity: 0, y: 26 }}
+        initial={reduceMotion ? false : { opacity: 0, y: 26 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.28, duration: 0.95, ease: neuralEase }}
       >
@@ -262,7 +317,7 @@ function HomeHero() {
 
       <motion.aside
         className="serene-quote liquid-glass"
-        initial={{ opacity: 0, y: 34, scale: 0.98 }}
+        initial={reduceMotion ? false : { opacity: 0, y: 34, scale: 0.98 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ delay: 0.58, duration: 1, ease: neuralEase }}
       >
@@ -635,7 +690,7 @@ const projects = [
     status: '脱敏展示',
     tags: ['Workflow Redesign', 'Spatial Interaction', 'Multi-device Experience'],
     actions: [{ href: '#wukong-device', label: 'View Case' }],
-    images: [wukongArScreens, wukongCover],
+    images: [wukongArPreview, wukongCover],
   },
   {
     number: '02',
@@ -649,7 +704,7 @@ const projects = [
       { href: '#adesign-platform', label: 'ADesign' },
       { href: '#b-icon-library', label: 'Icon Library' },
     ],
-    images: [adesignPlatformCase, bIconLibraryCase],
+    images: [adesignPreview, bIconLibraryPreview],
   },
   {
     number: '03',
@@ -671,7 +726,7 @@ const projects = [
     status: '概念设计',
     tags: ['Scenario Design', 'Cockpit UI', 'Multi-device Experience'],
     actions: [{ href: '#xiaomi-cockpit', label: 'View Case' }],
-    images: [xiaomiCockpitCase],
+    images: [xiaomiCockpitPreview],
   },
   {
     number: '05',
@@ -682,30 +737,22 @@ const projects = [
     status: '脱敏展示',
     tags: ['Design System', 'Component Governance', 'Industrial UI'],
     actions: [{ href: '#enterprise-component-system', label: 'View Case' }],
-    images: [enterpriseComponentSystemCase],
+    images: [enterpriseComponentsPreview],
   },
 ]
 
 function ProjectCard({
   project,
   index,
-  total,
-  progress,
 }: {
   project: (typeof projects)[number]
   index: number
-  total: number
-  progress: MotionValue<number>
 }) {
-  const range: [number, number] = [index / total, 1]
-  const targetScale = 1 - (total - 1 - index) * 0.018
-  const scale = useTransform(progress, range, [1, targetScale])
-
   return (
     <div className="project-sticky-shell">
-      <motion.article
+      <article
         className="project-card"
-        style={{ scale, top: `calc(5.5rem + ${index * 18}px)` }}
+        style={{ top: `calc(5.5rem + ${index * 18}px)` }}
       >
         <div className="project-top">
           <strong>{project.number}</strong>
@@ -738,27 +785,22 @@ function ProjectCard({
                 <img
                   src={src}
                   alt={`${project.name} ${imageIndex === 0 ? 'project overview' : 'supporting interface'}`}
-                  loading={index === 0 ? 'eager' : 'lazy'}
+                  loading="lazy"
                   decoding="async"
+                  fetchPriority="low"
                 />
               </a>
             </figure>
           ))}
         </div>
-      </motion.article>
+      </article>
     </div>
   )
 }
 
 function ProjectsSection() {
-  const ref = useRef<HTMLElement>(null)
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ['start start', 'end end'],
-  })
-
   return (
-    <section className="projects-section" id="projects" ref={ref}>
+    <section className="projects-section" id="projects">
       <h2 className="hero-heading section-heading">Project</h2>
       <div className="projects-intro">
         <span>SELECTED WORK / 05</span>
@@ -769,8 +811,6 @@ function ProjectsSection() {
           <ProjectCard
             project={project}
             index={index}
-            total={projects.length}
-            progress={scrollYProgress}
             key={project.number}
           />
         ))}

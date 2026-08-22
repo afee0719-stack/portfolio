@@ -6487,10 +6487,18 @@
     }, { threshold: 0.12 });
     reveals.forEach(el => observer.observe(el));
 
-    window.addEventListener('scroll', () => {
+    let progressFrame = 0;
+    const updateProgress = () => {
+      progressFrame = 0;
       const max = document.documentElement.scrollHeight - innerHeight;
       progress.style.width = `${Math.max(0, Math.min(100, scrollY / max * 100))}%`;
-    }, { passive: true });
+    };
+    const queueProgressUpdate = () => {
+      if (!progressFrame) progressFrame = requestAnimationFrame(updateProgress);
+    };
+    window.addEventListener('scroll', queueProgressUpdate, { passive: true });
+    window.addEventListener('resize', queueProgressUpdate, { passive: true });
+    updateProgress();
 
     const componentData = {
       layer: {
@@ -6918,6 +6926,9 @@
     let width = 0;
     let height = 0;
     let tick = 0;
+    let canvasFrame = 0;
+    let canvasVisible = false;
+    const reduceCanvasMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     function resizeCanvas() {
       const rect = canvas.getBoundingClientRect();
@@ -7045,13 +7056,48 @@
       cuboid(-40, -10, 92, 80, 114, true);
       drawRoute();
       drawParticles();
+    }
 
-      requestAnimationFrame(drawScene);
+    function stopCanvas() {
+      if (!canvasFrame) return;
+      cancelAnimationFrame(canvasFrame);
+      canvasFrame = 0;
+    }
+
+    function animateCanvas() {
+      canvasFrame = 0;
+      drawScene();
+      if (canvasVisible && !document.hidden && !reduceCanvasMotion) {
+        canvasFrame = requestAnimationFrame(animateCanvas);
+      }
+    }
+
+    function startCanvas() {
+      if (canvasFrame || !canvasVisible || document.hidden) return;
+      if (reduceCanvasMotion) {
+        drawScene();
+        return;
+      }
+      canvasFrame = requestAnimationFrame(animateCanvas);
     }
 
     resizeCanvas();
-    addEventListener('resize', resizeCanvas);
-    drawScene();
+    addEventListener('resize', () => {
+      resizeCanvas();
+      if (canvasVisible) drawScene();
+    }, { passive: true });
+
+    const canvasObserver = new IntersectionObserver(([entry]) => {
+      canvasVisible = Boolean(entry?.isIntersecting);
+      if (canvasVisible) startCanvas();
+      else stopCanvas();
+    }, { rootMargin: '160px 0px' });
+    canvasObserver.observe(canvas);
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopCanvas();
+      else startCanvas();
+    });
   </script>
 </body>
 </html>
