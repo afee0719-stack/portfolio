@@ -66,6 +66,10 @@ import bIconLibraryPreview from './assets/previews/b-icon-library-preview.avif'
 import enterpriseComponentsPreview from './assets/previews/enterprise-components-preview.avif'
 import wukongArPreview from './assets/previews/wukong-ar-preview.avif'
 import xiaomiCockpitPreview from './assets/previews/xiaomi-cockpit-preview.avif'
+import heroDashboardCinematic from './assets/optimized/hero-dashboard-cinematic.avif'
+import heroFactoryCinematic from './assets/optimized/hero-factory-cinematic.avif'
+import heroStarsCinematic from './assets/optimized/hero-stars-cinematic.avif'
+import heroTitleCinematic from './assets/optimized/hero-title-cinematic-transparent.avif'
 
 const showcaseImages = [showcase01, showcase02, showcase03, showcase04, showcase05, showcase06, showcase07, showcase08] as const
 
@@ -76,6 +80,11 @@ const sereneAssets = {
 const neuralEase = [0.16, 1, 0.3, 1] as const
 const enterpriseAssetLibraryUrl = `${import.meta.env.BASE_URL}enterprise-visual-assets/index.html`
 const digitalTwinPrototypeUrl = `${import.meta.env.BASE_URL}digital-twin/index.html`
+const heroCinematicAssets = {
+  stars: heroStarsCinematic,
+  factory: heroFactoryCinematic,
+  dashboard: heroDashboardCinematic,
+}
 
 const decorImages = {
   moon: aboutMoon,
@@ -209,7 +218,7 @@ function FadeIn({ children, delay = 0, duration = 0.7, x = 0, y = 30, className 
       initial={reduceMotion ? false : { opacity: 0, x, y }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, margin: '50px', amount: 0 }}
-      transition={{ delay: reduceMotion ? 0 : delay, duration: reduceMotion ? 0 : duration, ease: [0.25, 0.1, 0.25, 1] }}
+      transition={{ delay: reduceMotion ? 0 : delay, duration: reduceMotion ? 0 : duration, ease: neuralEase }}
     >
       {children}
     </motion.div>
@@ -221,7 +230,7 @@ function HeroBackgroundVideo() {
   const [isReady, setIsReady] = useState(false)
 
   useEffect(() => {
-    const desktop = window.matchMedia('(min-width: 769px)')
+    const desktop = window.matchMedia('(min-width: 681px)')
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
     const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection
 
@@ -274,62 +283,83 @@ function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href
   )
 }
 
+function HeroCinematicBackdrop() {
+  return (
+    <div className="hero-cinematic-backdrop" aria-hidden="true">
+      <img className="hero-cinematic-stars" src={heroCinematicAssets.stars} alt="" fetchPriority="high" />
+      <img className="hero-cinematic-factory" src={heroCinematicAssets.factory} alt="" fetchPriority="high" />
+      <div className="hero-cinematic-dashboard">
+        <img src={heroCinematicAssets.dashboard} alt="" loading="eager" decoding="async" />
+      </div>
+      <span className="hero-cinematic-diagonal" />
+    </div>
+  )
+}
+
 function HomeHero() {
   const [showQr, setShowQr] = useState(false)
   const reduceMotion = useReducedMotion()
 
   return (
-    <section className="home-carousel home-single-hero" id="hero" aria-label="Afee portfolio introduction">
-      <HeroBackgroundVideo />
-      <div className="serene-overlay" aria-hidden="true" />
-      <SubtleAmbientMotion />
+    <section
+      className="home-carousel home-single-hero"
+      id="hero"
+      aria-label="Afee portfolio introduction"
+    >
+      <div className="hero-sticky-stage">
+        <HeroBackgroundVideo />
+        <HeroCinematicBackdrop />
+        <div className="serene-overlay" aria-hidden="true" />
+        <SubtleAmbientMotion />
 
-      <motion.header
-        className="serene-nav"
-        initial={reduceMotion ? false : { opacity: 0, y: -18 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: neuralEase }}
-      >
-        <PortfolioNavigation className="serene-portfolio-nav" inlineOnMobile onContact={() => setShowQr(true)} />
-      </motion.header>
+        <motion.header
+          className="serene-nav"
+          initial={reduceMotion ? false : { opacity: 0, y: -18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: neuralEase }}
+        >
+          <PortfolioNavigation className="serene-portfolio-nav" inlineOnMobile onContact={() => setShowQr(true)} />
+        </motion.header>
 
-      <motion.div
-        className="serene-content"
-        initial={reduceMotion ? false : { opacity: 0, y: 26 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.28, duration: 0.95, ease: neuralEase }}
-      >
-        <p className="serene-eyebrow">AFEE / MULTI-PLATFORM EXPERIENCE DESIGN</p>
-        <h1>
-          <span>多端多场景</span>
-          <span>体验设计</span>
-        </h1>
-        <div className="serene-content-meta">
-          <p className="serene-value">把复杂企业系统，设计成可理解、可执行、可规模化的产品体验。</p>
-          <div className="serene-tags" aria-label="Core capabilities">
-            <span>B端复杂系统</span>
-            <span>Design System</span>
-            <span>AI 体验</span>
-            <span>跨端协同</span>
+        <motion.div
+          className="serene-content"
+          initial={reduceMotion ? false : { opacity: 0, y: 26 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.28, duration: 0.95, ease: neuralEase }}
+        >
+          <p className="serene-eyebrow">AFEE / MULTI-PLATFORM EXPERIENCE DESIGN</p>
+          <h1 className="sr-only">多端多场景体验设计</h1>
+          <span className="hero-ghost-word" aria-hidden="true">DESIGN</span>
+          <div className="hero-title-frame" aria-hidden="true">
+            <img className="hero-title-art" src={heroTitleCinematic} alt="" fetchPriority="high" />
           </div>
-        </div>
-      </motion.div>
+          <div className="serene-content-meta">
+            <p className="serene-value">把复杂企业系统，设计成可理解、可执行、可规模化的产品体验。</p>
+            <div className="serene-tags" aria-label="Core capabilities">
+              <span>B端复杂系统</span>
+              <span>Design System</span>
+              <span>AI 体验</span>
+              <span>跨端协同</span>
+            </div>
+          </div>
+        </motion.div>
 
-      <motion.aside
-        className="serene-quote liquid-glass"
-        initial={reduceMotion ? false : { opacity: 0, y: 34, scale: 0.98 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ delay: 0.58, duration: 1, ease: neuralEase }}
-      >
-        <div className="serene-proof-list" aria-label="Career summary">
-          <p><strong>2016 — NOW</strong><span>综合职业经历</span></p>
-          <p><strong>2021 — NOW</strong><span>企业产品设计与管理</span></p>
-        </div>
-        <div className="serene-actions">
-          <a href="#projects">查看核心案例 <ArrowRight size={16} /></a>
-          <a href="#resume">查看网页版简历</a>
-        </div>
-      </motion.aside>
+        <motion.aside
+          className="serene-quote liquid-glass"
+          initial={reduceMotion ? false : { opacity: 0, y: 34, scale: 0.98 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ delay: 0.58, duration: 1, ease: neuralEase }}
+        >
+          <div className="serene-proof-list" aria-label="Career summary">
+            <p><strong>2016-2021</strong><span>部队机关文书及创业</span></p>
+            <p><strong>2021 — NOW</strong><span>企业产品设计与管理</span></p>
+          </div>
+          <div className="serene-actions">
+            <a href="#projects">查看核心案例 <ArrowRight size={16} /></a>
+            <a href="#resume">查看网页版简历</a>
+          </div>
+        </motion.aside>
+      </div>
       <ContactQrModal open={showQr} onClose={() => setShowQr(false)} />
     </section>
   )
@@ -954,7 +984,7 @@ function ZoomableImage({
   return (
     <>
       <button ref={triggerRef} className="zoomable-image" type="button" onClick={() => setOpen(true)} aria-label={`放大查看：${alt}`}>
-        <img src={src} alt={alt} loading={loading} />
+        <img src={src} alt={alt} loading={loading} decoding="async" />
         <span>点击放大</span>
       </button>
       {open && (
@@ -962,7 +992,7 @@ function ZoomableImage({
           if (event.target === event.currentTarget) setOpen(false)
         }}>
           <button ref={closeRef} type="button" onClick={() => setOpen(false)} aria-label="关闭图片预览"><X size={21} /></button>
-          <img src={src} alt={alt} />
+          <img src={src} alt={alt} decoding="async" />
         </div>
       )}
     </>
@@ -2397,6 +2427,11 @@ export default function App() {
     if (!['#hero', '#projects', '#contact'].includes(hash)) return
 
     const frame = window.requestAnimationFrame(() => {
+      if (hash === '#hero') {
+        window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+        return
+      }
+
       document.querySelector(hash)?.scrollIntoView({ block: 'start' })
     })
 

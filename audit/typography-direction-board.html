@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AFEE Typography Directions</title>
+    <style>
+      @font-face {
+        font-family: "Kanit";
+        src: url("../public/fonts/kanit-700.woff2") format("woff2");
+        font-weight: 700;
+      }
+
+      @font-face {
+        font-family: "Kanit";
+        src: url("../public/fonts/kanit-900.woff2") format("woff2");
+        font-weight: 900;
+      }
+
+      @font-face {
+        font-family: "Instrument Serif";
+        src: url("../public/fonts/instrument-serif-normal.woff2") format("woff2");
+        font-weight: 400;
+      }
+
+      :root {
+        color-scheme: dark;
+        font-family: "Kanit", "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: #03060b;
+        color: #f5f8ff;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; min-width: 320px; background: #03060b; }
+
+      .board {
+        min-height: 100vh;
+        padding: 56px;
+        background:
+          linear-gradient(rgba(124, 165, 220, 0.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(124, 165, 220, 0.055) 1px, transparent 1px),
+          radial-gradient(circle at 50% 0%, rgba(0, 93, 253, 0.12), transparent 34%),
+          #03060b;
+        background-size: 72px 72px, 72px 72px, auto, auto;
+      }
+
+      .board-header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: end;
+        gap: 24px;
+        max-width: 1440px;
+        margin: 0 auto 30px;
+        border-bottom: 1px solid rgba(194, 216, 255, 0.18);
+        padding-bottom: 20px;
+      }
+
+      .board-header span,
+      .eyebrow,
+      .spec {
+        color: #72aaff;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.3;
+        text-transform: uppercase;
+      }
+
+      .board-header h1 { margin: 4px 0 0; font-size: 34px; line-height: 1.1; }
+      .board-header p { max-width: 440px; margin: 0; color: #9ca8b9; font-size: 14px; line-height: 1.7; text-align: right; }
+
+      .directions {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+        max-width: 1440px;
+        margin: 0 auto;
+      }
+
+      .direction {
+        position: relative;
+        min-width: 0;
+        min-height: 600px;
+        overflow: hidden;
+        border: 1px solid rgba(178, 208, 255, 0.18);
+        border-radius: 6px;
+        background: rgba(6, 11, 20, 0.88);
+        padding: 28px;
+      }
+
+      .direction::before {
+        position: absolute;
+        top: 0;
+        left: 28px;
+        width: 72px;
+        height: 2px;
+        background: #005dfd;
+        box-shadow: 0 0 18px rgba(0, 93, 253, 0.9);
+        content: "";
+      }
+
+      .direction-head { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+      .direction-head h2 { margin: 8px 0 0; font-size: 22px; line-height: 1.2; }
+      .direction-head b { color: rgba(225, 236, 255, 0.32); font-size: 52px; line-height: 0.9; }
+
+      .sample {
+        display: grid;
+        min-height: 300px;
+        place-items: center;
+        margin-top: 38px;
+        border-block: 1px solid rgba(178, 208, 255, 0.12);
+        padding: 38px 0;
+        text-align: center;
+      }
+
+      .sample-inner { width: 100%; min-width: 0; overflow: hidden; }
+      .eyebrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-bottom: 22px; }
+      .eyebrow::before, .eyebrow::after { width: 34px; height: 1px; background: rgba(0, 93, 253, 0.9); content: ""; }
+
+      .hero-title {
+        margin: 0;
+        font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-size: clamp(48px, 4.6vw, 76px);
+        font-weight: 900;
+        line-height: 1.02;
+      }
+
+      .hero-title span { display: block; }
+
+      .precision .hero-title {
+        color: #f8fbff;
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.62);
+        text-shadow:
+          0 2px 0 #e2effc,
+          0 5px 0 #9dbddb,
+          0 8px 0 #416f9c,
+          0 13px 22px rgba(0, 18, 48, 0.9),
+          0 0 26px rgba(0, 93, 253, 0.32);
+      }
+
+      .precision .hero-title span + span { margin-top: 18px; color: #eaf4ff; }
+
+      .spatial .sample {
+        background:
+          linear-gradient(90deg, transparent 49.8%, rgba(0, 93, 253, 0.3) 50%, transparent 50.2%),
+          linear-gradient(transparent 49.8%, rgba(0, 93, 253, 0.3) 50%, transparent 50.2%);
+      }
+
+      .spatial .hero-title span:first-child { color: #f6f9ff; }
+      .spatial .hero-title span:last-child {
+        margin-top: 12px;
+        color: rgba(0, 93, 253, 0.12);
+        -webkit-text-stroke: 2px #8bbcff;
+        text-shadow: 0 0 22px rgba(0, 93, 253, 0.26);
+      }
+
+      .editorial .sample { text-align: left; }
+      .editorial .eyebrow { justify-content: flex-start; }
+      .editorial .eyebrow::after { display: none; }
+      .editorial .hero-title { font-size: clamp(42px, 4vw, 66px); line-height: 1.08; }
+      .editorial .hero-title span:first-child { color: #f6f7f9; }
+      .editorial .hero-title span:last-child {
+        margin-top: 8px;
+        color: #03060b;
+        -webkit-text-stroke: 1px #f87952;
+        text-shadow: 8px 8px 0 rgba(0, 93, 253, 0.68);
+      }
+
+      .section-sample {
+        display: grid;
+        grid-template-columns: 48px 1fr;
+        gap: 14px;
+        align-items: end;
+        margin-top: 28px;
+      }
+
+      .section-sample b { color: #005dfd; font-size: 13px; }
+      .section-sample h3 { margin: 0; color: #eaf1fb; font-size: 24px; line-height: 1.1; }
+      .section-sample p { grid-column: 2; margin: 8px 0 0; color: #8491a5; font-size: 13px; line-height: 1.6; }
+
+      .direction-foot { position: absolute; right: 28px; bottom: 24px; left: 28px; display: flex; justify-content: space-between; gap: 14px; }
+      .direction-foot span { color: #8c99ad; font-size: 12px; }
+      .direction-foot strong { color: #dce8f9; font-size: 12px; }
+
+      .recommend {
+        border-color: rgba(0, 93, 253, 0.64);
+        box-shadow: inset 0 0 0 1px rgba(0, 93, 253, 0.15), 0 24px 80px rgba(0, 28, 84, 0.28);
+      }
+
+      .recommend::after {
+        position: absolute;
+        top: 18px;
+        right: 20px;
+        border: 1px solid rgba(105, 168, 255, 0.4);
+        border-radius: 999px;
+        padding: 5px 8px;
+        background: rgba(0, 93, 253, 0.15);
+        color: #a8ceff;
+        content: "RECOMMENDED";
+        font-size: 10px;
+        font-weight: 700;
+      }
+
+      @media (max-width: 980px) {
+        .board { padding: 28px 18px; }
+        .board-header { grid-template-columns: 1fr; }
+        .board-header h1 { font-size: 28px; overflow-wrap: anywhere; }
+        .board-header p { max-width: 100%; text-align: left; overflow-wrap: anywhere; }
+        .directions { grid-template-columns: 1fr; }
+        .direction { min-height: 560px; padding: 22px; }
+        .eyebrow { font-size: 10px; }
+        .eyebrow::before, .eyebrow::after { width: 18px; }
+        .hero-title, .editorial .hero-title { font-size: 40px; }
+        .section-sample { grid-template-columns: 38px minmax(0, 1fr); gap: 10px; }
+        .section-sample h3, .section-sample p { min-width: 0; overflow-wrap: anywhere; }
+        .recommend::after { display: none; }
+        .direction-foot { position: static; margin-top: 38px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="board">
+      <header class="board-header">
+        <div>
+          <span>AFEE / TYPOGRAPHY SYSTEM STUDY</span>
+          <h1>作品集标题视觉方向</h1>
+        </div>
+        <p>同一文案、同一信息层级，只比较字形气质、层次和节奏。正式页面仍保持内容优先。</p>
+      </header>
+
+      <section class="directions">
+        <article class="direction precision recommend">
+          <header class="direction-head">
+            <div><span class="spec">Precision Manufacturing</span><h2>精密切层</h2></div>
+            <b>01</b>
+          </header>
+          <div class="sample">
+            <div class="sample-inner">
+              <div class="eyebrow">MULTI-PLATFORM EXPERIENCE DESIGN</div>
+              <h2 class="hero-title"><span>多端多场景</span><span>体验设计</span></h2>
+            </div>
+          </div>
+          <div class="section-sample"><b>02</b><h3>精选项目</h3><p>冷白实体字、蓝灰切层与克制微光，适配工业、B端、XR 与数字孪生。</p></div>
+          <footer class="direction-foot"><span>高级 · 稳定 · 制造感</span><strong>首屏推荐</strong></footer>
+        </article>
+
+        <article class="direction spatial">
+          <header class="direction-head">
+            <div><span class="spec">Spatial System</span><h2>空间框架</h2></div>
+            <b>02</b>
+          </header>
+          <div class="sample">
+            <div class="sample-inner">
+              <div class="eyebrow">MULTI-PLATFORM EXPERIENCE DESIGN</div>
+              <h2 class="hero-title"><span>多端多场景</span><span>体验设计</span></h2>
+            </div>
+          </div>
+          <div class="section-sample"><b>03</b><h3>设计方法</h3><p>实体与描边形成系统层级，更轻、更理性，适合章节标题与方法论页面。</p></div>
+          <footer class="direction-foot"><span>理性 · 空间 · 系统感</span><strong>章节推荐</strong></footer>
+        </article>
+
+        <article class="direction editorial">
+          <header class="direction-head">
+            <div><span class="spec">Editorial Technology</span><h2>编辑科技</h2></div>
+            <b>03</b>
+          </header>
+          <div class="sample">
+            <div class="sample-inner">
+              <div class="eyebrow">MULTI-PLATFORM EXPERIENCE DESIGN</div>
+              <h2 class="hero-title"><span>多端多场景</span><span>体验设计</span></h2>
+            </div>
+          </div>
+          <div class="section-sample"><b>04</b><h3>职业经历</h3><p>扁平高对比与橙蓝错位，个性更强，但对企业级作品集的稳定感稍弱。</p></div>
+          <footer class="direction-foot"><span>个性 · 编辑 · 品牌感</span><strong>局部点缀</strong></footer>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

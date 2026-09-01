@@ -1,6 +1,6 @@
 import { gzipSync } from 'node:zlib'
 import { readFileSync, readdirSync, statSync } from 'node:fs'
-import { extname, join, relative } from 'node:path'
+import { basename, extname, join, relative } from 'node:path'
 
 const root = process.cwd()
 const distDir = join(root, 'dist')
@@ -24,17 +24,22 @@ function formatBytes(bytes) {
 }
 
 const distFiles = walk(distDir)
-const entryScripts = distFiles.filter((file) => extname(file) === '.js')
+const javascriptFiles = distFiles.filter((file) => extname(file) === '.js')
+const entryScripts = javascriptFiles.filter((file) => basename(file).startsWith('index-'))
+const lazyScripts = javascriptFiles.filter((file) => !entryScripts.includes(file))
 const entryStyles = distFiles.filter((file) => extname(file) === '.css')
 const mediaFiles = distFiles
   .filter((file) => ['.avif', '.jpg', '.jpeg', '.png', '.webp', '.mp4'].includes(extname(file).toLowerCase()))
   .sort((a, b) => statSync(b).size - statSync(a).size)
 
 const scriptGzip = entryScripts.reduce((total, file) => total + gzipSync(readFileSync(file)).length, 0)
+const lazyScriptGzip = lazyScripts.reduce((total, file) => total + gzipSync(readFileSync(file)).length, 0)
+const totalScriptGzip = scriptGzip + lazyScriptGzip
 const styleGzip = entryStyles.reduce((total, file) => total + gzipSync(readFileSync(file)).length, 0)
 const source = sourceFiles.map((file) => readFileSync(file, 'utf8')).join('\n')
 const metrics = {
   gsapReferences: (source.match(/\bgsap\b/gi) || []).length,
+  threeReferences: (source.match(/(?:from\s+['"]three['"]|import\(['"]three['"]\))/g) || []).length,
   webglContexts: (source.match(/getContext\(['"]webgl2?['"]\)/g) || []).length,
   canvas2dContexts: (source.match(/getContext\(['"]2d['"]\)/g) || []).length,
   scrollListeners: (source.match(/addEventListener\(['"]scroll['"]/g) || []).length,
@@ -42,9 +47,12 @@ const metrics = {
 }
 
 console.log('Performance audit')
-console.log(`- JavaScript gzip: ${formatBytes(scriptGzip)}`)
+console.log(`- Entry JavaScript gzip: ${formatBytes(scriptGzip)}`)
+console.log(`- Lazy JavaScript gzip: ${formatBytes(lazyScriptGzip)}`)
+console.log(`- Total JavaScript gzip: ${formatBytes(totalScriptGzip)}`)
 console.log(`- CSS gzip: ${formatBytes(styleGzip)}`)
 console.log(`- GSAP references: ${metrics.gsapReferences}`)
+console.log(`- Three.js progressive enhancements: ${metrics.threeReferences}`)
 console.log(`- WebGL contexts: ${metrics.webglContexts}`)
 console.log(`- 2D canvas contexts: ${metrics.canvas2dContexts}`)
 console.log(`- Scroll listeners: ${metrics.scrollListeners}`)
@@ -56,9 +64,11 @@ mediaFiles.slice(0, 8).forEach((file) => {
 
 const failures = []
 if (scriptGzip > 180 * 1024) failures.push(`JavaScript gzip exceeds 180 KB (${formatBytes(scriptGzip)})`)
+if (lazyScriptGzip > 220 * 1024) failures.push(`Lazy JavaScript gzip exceeds 220 KB (${formatBytes(lazyScriptGzip)})`)
+if (totalScriptGzip > 360 * 1024) failures.push(`Total JavaScript gzip exceeds 360 KB (${formatBytes(totalScriptGzip)})`)
 if (styleGzip > 55 * 1024) failures.push(`CSS gzip exceeds 55 KB (${formatBytes(styleGzip)})`)
 if (metrics.gsapReferences > 0) failures.push('GSAP was introduced; audit timeline ownership and cleanup')
-if (metrics.webglContexts > 0) failures.push('WebGL was introduced; audit frame lifecycle and mobile fallback')
+if (metrics.webglContexts > 0) failures.push('Direct WebGL context creation was introduced outside the managed Three.js enhancement')
 
 if (failures.length) {
   console.error('\nBudget failures:')

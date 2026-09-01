@@ -1,17 +1,30 @@
-# Digital Twin Case Design QA
+# Design QA
+
+final result: blocked
 
 ## Scope
 
-- Source references: the four supplied Foxconn digital-twin dashboard images.
-- Implementation: project 03 card and the `#digital-twin-park` case page.
-- Checked viewports: 1440 x 900 and 390 x 844.
+- Selected hero typography direction implemented from the approved reference.
+- Original animated video background retained as a desktop progressive enhancement.
+- Mobile, reduced-motion, and save-data modes retain the lightweight static hero.
+- Existing hero copy, career summary, navigation, and primary actions preserved.
 
-## Results
+## Automated verification
 
-- The cover, campus overview, environment and energy, and data-analysis views are each used once in the case narrative.
-- Desktop and mobile layouts keep headings, copy, images, captions, and navigation clear without overlap or horizontal overflow.
-- Chapter controls scroll within the case without changing the hash route.
-- Image enlargement, project return navigation, and the independent interactive-prototype link remain functional.
-- No console warnings or errors were observed during the checked states.
+- `npm run lint`: passed.
+- `npm run build`: passed.
+- `npm run perf:check`: passed all core budgets.
+- `git diff --check`: passed.
 
-final result: passed
+## Performance result
+
+- Entry JavaScript: 120.9 KB gzip.
+- CSS: 34.0 KB gzip.
+- GSAP references: 0.
+- Three.js/WebGL contexts: 0.
+- Scroll listeners: 3.
+- Remote video sources: 1, deferred to desktop idle time only.
+
+## Visual verification blocker
+
+The in-app browser security policy blocked reloading the local preview URL, so the updated running build could not be captured at the same viewport as the reference for a final side-by-side comparison. The local server is running and the build is available for manual inspection.
