@@ -230,11 +230,10 @@ function HeroBackgroundVideo() {
   const [isReady, setIsReady] = useState(false)
 
   useEffect(() => {
-    const desktop = window.matchMedia('(min-width: 681px)')
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
     const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection
 
-    if (!desktop.matches || reducedMotion.matches || connection?.saveData) return undefined
+    if (reducedMotion.matches || connection?.saveData) return undefined
 
     let timer = 0
     let idleId = 0
@@ -266,7 +265,7 @@ function HeroBackgroundVideo() {
       muted
       loop
       playsInline
-      preload="none"
+      preload="metadata"
       tabIndex={-1}
       aria-hidden="true"
       disablePictureInPicture
