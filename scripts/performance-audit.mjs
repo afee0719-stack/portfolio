@@ -7,6 +7,9 @@ const distDir = join(root, 'dist')
 const sourceFiles = [
   join(root, 'src', 'App.tsx'),
   join(root, 'src', 'index.css'),
+  join(root, 'src', 'WukongVisionCase.tsx'),
+  join(root, 'src', 'wukong-vision.css'),
+  join(root, 'src', 'home-refinement.css'),
   join(root, 'public', 'digital-twin', 'index.html'),
 ]
 

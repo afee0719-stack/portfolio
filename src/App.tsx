@@ -1,4 +1,4 @@
-import { type ReactNode, useEffect, useRef, useState } from 'react'
+import { type ReactNode, lazy, Suspense, useEffect, useRef, useState } from 'react'
 import {
   Activity,
   ArrowLeft,
@@ -69,7 +69,9 @@ import xiaomiCockpitPreview from './assets/previews/xiaomi-cockpit-preview.avif'
 import heroDashboardCinematic from './assets/optimized/hero-dashboard-cinematic.avif'
 import heroFactoryCinematic from './assets/optimized/hero-factory-cinematic.avif'
 import heroStarsCinematic from './assets/optimized/hero-stars-cinematic.avif'
-import heroTitleCinematic from './assets/optimized/hero-title-cinematic-transparent.avif'
+import visionProHardware from './assets/optimized/vision-pro-hardware.jpg'
+
+const WukongVisionCase = lazy(() => import('./WukongVisionCase'))
 
 const showcaseImages = [showcase01, showcase02, showcase03, showcase04, showcase05, showcase06, showcase07, showcase08] as const
 
@@ -228,6 +230,7 @@ function FadeIn({ children, delay = 0, duration = 0.7, x = 0, y = 30, className 
 function HeroBackgroundVideo() {
   const [shouldLoad, setShouldLoad] = useState(false)
   const [isReady, setIsReady] = useState(false)
+  const videoRef = useRef<HTMLVideoElement>(null)
 
   useEffect(() => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -255,10 +258,34 @@ function HeroBackgroundVideo() {
     }
   }, [])
 
+  useEffect(() => {
+    const video = videoRef.current
+    if (!video || !shouldLoad) return
+    let visible = video.getBoundingClientRect().bottom > 0
+    const updatePlayback = () => {
+      if (visible && !document.hidden) {
+        void video.play().catch(() => { /* Keep the static fallback when autoplay is unavailable. */ })
+      } else video.pause()
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting
+      updatePlayback()
+    }, { threshold: 0.01 })
+    observer.observe(video)
+    document.addEventListener('visibilitychange', updatePlayback)
+    updatePlayback()
+    return () => {
+      observer.disconnect()
+      document.removeEventListener('visibilitychange', updatePlayback)
+      video.pause()
+    }
+  }, [shouldLoad])
+
   if (!shouldLoad) return null
 
   return (
     <video
+      ref={videoRef}
       className={`serene-video ${isReady ? 'is-ready' : ''}`}
       src={sereneAssets.video}
       autoPlay
@@ -301,7 +328,7 @@ function HomeHero() {
 
   return (
     <section
-      className="home-carousel home-single-hero"
+      className="home-carousel home-single-hero hero-refined"
       id="hero"
       aria-label="Afee portfolio introduction"
     >
@@ -327,11 +354,10 @@ function HomeHero() {
           transition={{ delay: 0.28, duration: 0.95, ease: neuralEase }}
         >
           <p className="serene-eyebrow">AFEE / MULTI-PLATFORM EXPERIENCE DESIGN</p>
-          <h1 className="sr-only">多端多场景体验设计</h1>
-          <span className="hero-ghost-word" aria-hidden="true">DESIGN</span>
-          <div className="hero-title-frame" aria-hidden="true">
-            <img className="hero-title-art" src={heroTitleCinematic} alt="" fetchPriority="high" />
-          </div>
+          <h1 className="afee-display-title" aria-label="多端多场景体验设计">
+            <span className="afee-title-context">多端<span className="afee-title-divider" aria-hidden="true" />多场景</span>
+            <span className="afee-title-main"><span>体验</span><span>设计</span></span>
+          </h1>
           <div className="serene-content-meta">
             <p className="serene-value">把复杂企业系统，设计成可理解、可执行、可规模化的产品体验。</p>
             <div className="serene-tags" aria-label="Core capabilities">
@@ -409,7 +435,7 @@ function ProofStrip() {
     <section className="proof-section" aria-labelledby="proof-title">
       <div className="proof-heading">
         <span>PROOF / 01</span>
-        <h2 id="proof-title">从视觉表达走向企业产品与设计治理</h2>
+        <h2 id="proof-title"><span>从视觉表达</span><span>走向企业产品<wbr />与设计治理</span></h2>
         <p>用工作流、系统规则和跨职能协作解决复杂业务问题，而不只完成界面包装。</p>
       </div>
       <div className="proof-grid">
@@ -714,11 +740,11 @@ const projects = [
     number: '01',
     category: '悟空智能点检',
     name: 'AR Industrial Inspection System',
-    summary: '把任务接收、路径导航、设备识别与异常协作整理为连续的现场巡检工作流。',
+    summary: '串联任务、设备识别与异常协作，并拓展 Apple Vision Pro 空间点检体验。',
     role: '体验设计 / 交互 / UI',
-    status: '脱敏展示',
+    status: '脱敏案例 / Vision Pro 概念拓展',
     tags: ['Workflow Redesign', 'Spatial Interaction', 'Multi-device Experience'],
-    actions: [{ href: '#wukong-device', label: 'View Case' }],
+    actions: [{ href: '#wukong-device', label: '完整产品设计案例' }],
     images: [wukongArPreview, wukongCover],
   },
   {
@@ -830,11 +856,10 @@ function ProjectCard({
 function ProjectsSection() {
   return (
     <section className="projects-section" id="projects">
-      <h2 className="hero-heading section-heading">Project</h2>
-      <div className="projects-intro">
-        <span>SELECTED WORK / 05</span>
+      <header className="projects-heading-row">
+        <div><span className="home-section-kicker">01 / SELECTED WORK</span><h2>Project<span aria-hidden="true"> / 05</span></h2></div>
         <p>五项代表案例覆盖现场工作流、设计资产平台、数字孪生运营、智能座舱与企业级组件治理。</p>
-      </div>
+      </header>
       <div className="project-stack">
         {projects.map((project, index) => (
           <ProjectCard
@@ -1007,62 +1032,38 @@ function WukongProjectPage() {
     ['负责范围', '工作流 / 原型 / 视觉'],
     ['定性结果', '串联任务、识别与异常协作'],
   ] as const
-  const features = ['火眼识别', '数据透视', '智能巡检', '远程协作']
-  const caseSections = [
-    ['01', '任务接收与导航', '将巡检任务、路径指引、设备状态整合到 AR 视野中，降低现场操作判断成本。'],
-    ['02', '设备识别与数据透视', '通过设备识别与实时数据浮层，让巡检人员快速定位关键参数和风险信号。'],
-    ['03', '异常速报与远程协作', '异常场景中建立记录、标注、专家协同闭环，提升问题响应效率。'],
-  ]
-
   return (
-    <main className="wukong-page">
+    <main className="wukong-page wukong-vision-page">
       <header className="wukong-detail-hero">
         <SubtleAmbientMotion />
         <CaseRouteNavigation className="wukong-detail-nav" label="WUKONG CASE STUDY" />
         <section className="wukong-hero-grid">
           <div className="wukong-hero-copy">
-            <p>AR 工业巡检系统</p>
+            <p>AR 工业巡检 / VISION PRO 概念拓展</p>
             <h1>悟空智能点检</h1>
             <span>Wukong Intelligent Inspection</span>
             <p className="wukong-hero-desc">面向工业现场点检，把任务接收、路径导航、设备识别、数据查看和异常协作组织为连续工作流，减少信息在多入口之间切换。</p>
             <div className="wukong-hero-actions">
-              <a href="#wukong-case-body">查看完整案例</a>
+              <button type="button" onClick={() => document.getElementById('wukong-case-body')?.scrollIntoView({ block: 'start' })}>查看完整案例 <ArrowRight size={17} /></button>
             </div>
           </div>
           <div className="wukong-hero-visual">
-            <ZoomableImage src={wukongArScreens} alt="悟空智能点检 AR 巡检任务与导航界面" loading="eager" />
+            <img src={visionProHardware} alt="Apple Vision Pro，悟空空间点检概念方案的目标设备" width="820" height="530" />
+            <p>APPLE VISION PRO <span>目标设备 / 概念方案</span></p>
           </div>
         </section>
         <CaseMetaGrid items={specs} />
       </header>
 
-      <section className="wukong-white-case" id="wukong-case-body">
-        <div className="wukong-case-cover">
-          <div>
-            <span>01</span>
-            <h2>悟空智能点检</h2>
-            <p>围绕现场任务链路梳理信息优先级，在 AR 视野中集中呈现任务、路径、对象状态与协作入口。</p>
-            <div className="wukong-feature-pills">
-              {features.map((feature) => (
-                <b key={feature}>{feature}</b>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        <div className="wukong-case-sections">
-          {caseSections.map(([number, title, desc]) => (
-            <article key={number}>
-              <strong>{number}</strong>
-              <h3>{title}</h3>
-              <p>{desc}</p>
-            </article>
-          ))}
-        </div>
-
-        <div className="wukong-long-shot">
-          <ZoomableImage src={wukongCaseLong} alt="悟空智能点检流程、界面与状态设计案例" />
-        </div>
+      <Suspense fallback={<p className="wk-loading" role="status">正在载入产品设计案例…</p>}><WukongVisionCase /></Suspense>
+      <section className="wukong-archive">
+        <details><summary><span>ARCHIVE / 原始 AR 设计稿</span><span>任务导航、设备识别与完整长图</span></summary>
+          <p>以下保留原有 AR 方案，作为 Vision Pro 概念拓展的工作流来源；设备形态和界面表达与新方案不同。</p>
+          <ZoomableImage src={wukongArScreens} alt="原始 AR 巡检任务与导航界面" />
+          <ZoomableImage src={wukongCaseLong} alt="原始悟空智能点检流程、界面与状态设计长图" />
+        </details>
+        <p className="wk-asset-credit">设备图片：<a href="https://www.apple.com/apple-vision-pro/" target="_blank" rel="noreferrer">Apple 官网</a> · 项目为独立概念展示。</p>
+        <a className="wk-back-projects" href="#projects"><ArrowLeft size={17} />返回全部项目</a>
       </section>
     </main>
   )

@@ -1,0 +1,12 @@
+AFEE Display Subset
+
+Source: Smiley Sans Oblique 2.0.1 by atelierAnchor
+https://github.com/atelier-anchor/smiley-sans/releases/tag/v2.0.1
+
+This subset retains only the glyphs used by the homepage display headings.
+It is renamed to AFEE Display Subset to respect the reserved font names.
+Original glyph designs are unchanged. See AFEE-Display-LICENSE.txt for the
+copyright notice and SIL Open Font License 1.1, which also covers this subset.
+
+Rebuild from the official SmileySans-Oblique.ttf using fonttools[woff]:
+python3 scripts/subset-display-font.py /path/to/SmileySans-Oblique.ttf
