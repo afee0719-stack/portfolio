@@ -16,6 +16,7 @@ import {
   Library,
   Menu,
   MessageCircle,
+  MonitorSmartphone,
   Palette,
   PenTool,
   Printer,
@@ -66,28 +67,17 @@ import bIconLibraryPreview from './assets/previews/b-icon-library-preview.avif'
 import enterpriseComponentsPreview from './assets/previews/enterprise-components-preview.avif'
 import wukongArPreview from './assets/previews/wukong-ar-preview.avif'
 import xiaomiCockpitPreview from './assets/previews/xiaomi-cockpit-preview.avif'
-import heroDashboardCinematic from './assets/optimized/hero-dashboard-cinematic.avif'
-import heroFactoryCinematic from './assets/optimized/hero-factory-cinematic.avif'
-import heroStarsCinematic from './assets/optimized/hero-stars-cinematic.avif'
+import heroTitleArtwork from './assets/optimized/hero-title-cinematic.webp'
 import visionProHardware from './assets/optimized/vision-pro-hardware.jpg'
+import HeroEarth from './HeroEarth'
 
 const WukongVisionCase = lazy(() => import('./WukongVisionCase'))
 
 const showcaseImages = [showcase01, showcase02, showcase03, showcase04, showcase05, showcase06, showcase07, showcase08] as const
 
-const sereneAssets = {
-  video: 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260613_180732_a54afbf6-b30d-470e-861f-669871f09f67.mp4',
-}
-
 const neuralEase = [0.16, 1, 0.3, 1] as const
 const enterpriseAssetLibraryUrl = `${import.meta.env.BASE_URL}enterprise-visual-assets/index.html`
 const digitalTwinPrototypeUrl = `${import.meta.env.BASE_URL}digital-twin/index.html`
-const heroCinematicAssets = {
-  stars: heroStarsCinematic,
-  factory: heroFactoryCinematic,
-  dashboard: heroDashboardCinematic,
-}
-
 const decorImages = {
   moon: aboutMoon,
   object: aboutObject,
@@ -227,80 +217,6 @@ function FadeIn({ children, delay = 0, duration = 0.7, x = 0, y = 30, className 
   )
 }
 
-function HeroBackgroundVideo() {
-  const [shouldLoad, setShouldLoad] = useState(false)
-  const [isReady, setIsReady] = useState(false)
-  const videoRef = useRef<HTMLVideoElement>(null)
-
-  useEffect(() => {
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection
-
-    if (reducedMotion.matches || connection?.saveData) return undefined
-
-    let timer = 0
-    let idleId = 0
-    const startLoading = () => setShouldLoad(true)
-    const idleWindow = window as Window & {
-      requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
-      cancelIdleCallback?: (id: number) => void
-    }
-
-    if (idleWindow.requestIdleCallback) {
-      idleId = idleWindow.requestIdleCallback(startLoading, { timeout: 1600 })
-    } else {
-      timer = window.setTimeout(startLoading, 700)
-    }
-
-    return () => {
-      if (timer) window.clearTimeout(timer)
-      if (idleId) idleWindow.cancelIdleCallback?.(idleId)
-    }
-  }, [])
-
-  useEffect(() => {
-    const video = videoRef.current
-    if (!video || !shouldLoad) return
-    let visible = video.getBoundingClientRect().bottom > 0
-    const updatePlayback = () => {
-      if (visible && !document.hidden) {
-        void video.play().catch(() => { /* Keep the static fallback when autoplay is unavailable. */ })
-      } else video.pause()
-    }
-    const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting
-      updatePlayback()
-    }, { threshold: 0.01 })
-    observer.observe(video)
-    document.addEventListener('visibilitychange', updatePlayback)
-    updatePlayback()
-    return () => {
-      observer.disconnect()
-      document.removeEventListener('visibilitychange', updatePlayback)
-      video.pause()
-    }
-  }, [shouldLoad])
-
-  if (!shouldLoad) return null
-
-  return (
-    <video
-      ref={videoRef}
-      className={`serene-video ${isReady ? 'is-ready' : ''}`}
-      src={sereneAssets.video}
-      autoPlay
-      muted
-      loop
-      playsInline
-      preload="metadata"
-      tabIndex={-1}
-      aria-hidden="true"
-      disablePictureInPicture
-      onCanPlay={() => setIsReady(true)}
-    />
-  )
-}
-
 function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href?: string; label?: string }) {
   return (
     <a className="live-button" href={href}>
@@ -309,21 +225,9 @@ function LiveProjectButton({ href = '#contact', label = 'Live Project' }: { href
   )
 }
 
-function HeroCinematicBackdrop() {
-  return (
-    <div className="hero-cinematic-backdrop" aria-hidden="true">
-      <img className="hero-cinematic-stars" src={heroCinematicAssets.stars} alt="" fetchPriority="high" />
-      <img className="hero-cinematic-factory" src={heroCinematicAssets.factory} alt="" fetchPriority="high" />
-      <div className="hero-cinematic-dashboard">
-        <img src={heroCinematicAssets.dashboard} alt="" loading="eager" decoding="async" />
-      </div>
-      <span className="hero-cinematic-diagonal" />
-    </div>
-  )
-}
-
 function HomeHero() {
   const [showQr, setShowQr] = useState(false)
+  const [titleReady, setTitleReady] = useState(false)
   const reduceMotion = useReducedMotion()
 
   return (
@@ -333,10 +237,8 @@ function HomeHero() {
       aria-label="Afee portfolio introduction"
     >
       <div className="hero-sticky-stage">
-        <HeroBackgroundVideo />
-        <HeroCinematicBackdrop />
+        <HeroEarth />
         <div className="serene-overlay" aria-hidden="true" />
-        <SubtleAmbientMotion />
 
         <motion.header
           className="serene-nav"
@@ -354,17 +256,17 @@ function HomeHero() {
           transition={{ delay: 0.28, duration: 0.95, ease: neuralEase }}
         >
           <p className="serene-eyebrow">AFEE / MULTI-PLATFORM EXPERIENCE DESIGN</p>
-          <h1 className="afee-display-title" aria-label="多端多场景体验设计">
-            <span className="afee-title-context">多端<span className="afee-title-divider" aria-hidden="true" />多场景</span>
-            <span className="afee-title-main"><span>体验</span><span>设计</span></span>
+          <h1 className={`afee-display-title ${titleReady ? 'has-artwork' : ''}`} aria-label="多端多场景体验设计">
+            <span className="afee-title-fallback"><span>多端多场景</span><strong>体验设计</strong></span>
+            <img className="afee-title-artwork" src={heroTitleArtwork} width="1536" height="1024" alt="" aria-hidden="true" fetchPriority="high" onLoad={() => setTitleReady(true)} onError={() => setTitleReady(false)} />
           </h1>
           <div className="serene-content-meta">
             <p className="serene-value">把复杂企业系统，设计成可理解、可执行、可规模化的产品体验。</p>
             <div className="serene-tags" aria-label="Core capabilities">
-              <span>B端复杂系统</span>
-              <span>Design System</span>
-              <span>AI 体验</span>
-              <span>跨端协同</span>
+              <span><Layers3 size={15} aria-hidden="true" />B端复杂系统</span>
+              <span><LayoutGrid size={15} aria-hidden="true" />Design System</span>
+              <span><Bot size={15} aria-hidden="true" />AI 体验</span>
+              <span><MonitorSmartphone size={15} aria-hidden="true" />跨端协同</span>
             </div>
           </div>
         </motion.div>
