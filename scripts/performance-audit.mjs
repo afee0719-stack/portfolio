@@ -4,15 +4,7 @@ import { basename, extname, join, relative } from 'node:path'
 
 const root = process.cwd()
 const distDir = join(root, 'dist')
-const sourceFiles = [
-  join(root, 'src', 'App.tsx'),
-  join(root, 'src', 'HeroEarth.tsx'),
-  join(root, 'src', 'index.css'),
-  join(root, 'src', 'WukongVisionCase.tsx'),
-  join(root, 'src', 'wukong-vision.css'),
-  join(root, 'src', 'home-refinement.css'),
-  join(root, 'public', 'digital-twin', 'index.html'),
-]
+const sourceFiles = ['App.tsx', 'Vortex.tsx', 'index.css'].map((name) => join(root, 'src', name))
 
 function walk(directory) {
   return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
@@ -28,7 +20,9 @@ function formatBytes(bytes) {
 }
 
 const distFiles = walk(distDir)
-const javascriptFiles = distFiles.filter((file) => extname(file) === '.js')
+// Each case loads its own standalone prototypes only when opened.
+const javascriptFiles = walk(join(distDir, 'assets')).filter((file) => extname(file) === '.js')
+const caseFiles = walk(join(distDir, 'cases'))
 const entryScripts = javascriptFiles.filter((file) => basename(file).startsWith('index-'))
 const lazyScripts = javascriptFiles.filter((file) => !entryScripts.includes(file))
 const entryStyles = distFiles.filter((file) => extname(file) === '.css')
@@ -51,6 +45,7 @@ const metrics = {
 }
 
 console.log('Performance audit')
+console.log(`- Standalone cases: ${formatBytes(caseFiles.reduce((sum, file) => sum + statSync(file).size, 0))}`)
 console.log(`- Entry JavaScript gzip: ${formatBytes(scriptGzip)}`)
 console.log(`- Lazy JavaScript gzip: ${formatBytes(lazyScriptGzip)}`)
 console.log(`- Total JavaScript gzip: ${formatBytes(totalScriptGzip)}`)
@@ -67,6 +62,22 @@ mediaFiles.slice(0, 8).forEach((file) => {
 })
 
 const failures = []
+for (const file of distFiles) {
+  if (statSync(file).size > 24 * 1024 * 1024) failures.push(`${relative(distDir, file)} exceeds the 24 MB upload budget`)
+}
+if (statSync(join(root, 'src', 'assets', 'vortex.webp')).size > 400 * 1024) failures.push('vortex.webp exceeds 400 KB')
+const heroMediaBudgets = [
+  ['earth-mobile.mp4', 400 * 1024],
+  ['earth-desktop.mp4', 1024 * 1024],
+  ['earth-poster.jpg', 100 * 1024],
+  ['hero-title-cinematic.webp', 150 * 1024],
+]
+console.log('- Archived media budgets (not shipped):')
+heroMediaBudgets.forEach(([name, budget]) => {
+  const size = statSync(join(root, 'src', 'assets', 'optimized', name)).size
+  console.log(`  ${name}: ${formatBytes(size)} / ${formatBytes(budget)}`)
+  if (size > budget) failures.push(`${name} exceeds ${formatBytes(budget)} (${formatBytes(size)})`)
+})
 if (scriptGzip > 180 * 1024) failures.push(`JavaScript gzip exceeds 180 KB (${formatBytes(scriptGzip)})`)
 if (lazyScriptGzip > 220 * 1024) failures.push(`Lazy JavaScript gzip exceeds 220 KB (${formatBytes(lazyScriptGzip)})`)
 if (totalScriptGzip > 360 * 1024) failures.push(`Total JavaScript gzip exceeds 360 KB (${formatBytes(totalScriptGzip)})`)

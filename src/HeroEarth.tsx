@@ -23,6 +23,7 @@ export default function HeroEarth() {
     let wantsMotion = !reduceMotion && !connection?.saveData
     let blocked = false
     setHasFrame(false)
+    setPlaying(false)
     video.muted = true
     video.defaultMuted = true
 

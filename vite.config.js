@@ -1,7 +1,19 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  base: './',
+  publicDir: 'static',
+  build: { modulePreload: false, rolldownOptions: { output: { format: 'iife' } } },
+  plugins: [
+    react(),
+    {
+      // The single production bundle can also run from a local file:// preview.
+      name: 'local-preview',
+      apply: 'build',
+      transformIndexHtml(html) {
+        return html.replace('type="module" crossorigin', 'defer').replace('rel="stylesheet" crossorigin', 'rel="stylesheet"')
+      },
+    },
+  ],
 })
