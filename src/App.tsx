@@ -52,40 +52,90 @@ function Navigation({ resume, onChat }: { resume: boolean; onChat: () => void })
   )
 }
 
-function Letterform() {
+const profile = [
+  {
+    label: '跨端体验设计',
+    detail: '设计 21 个界面，串联头显巡检与 PC 派单。',
+    link: '悟空巡检 · 概念设计', href: './cases/wukong/index.html',
+  },
+  {
+    label: '设计管理',
+    detail: '带队评审设计方案，统一组件与模板规范。',
+    link: 'A-Design 项目', href: './cases/adesign/index.html',
+  },
+  {
+    label: 'AI 创新实践',
+    detail: '获 2025 年 iFusion AI 创新应用大赛一等奖。',
+    link: '查看获奖证书', href: awardIfusionFirst,
+  },
+]
+
+function ProfileStudy() {
   return (
     <svg className="studio" viewBox="0 0 600 460" aria-hidden="true">
       <defs>
         <linearGradient id="ink" x1="0" y1="0" x2=".62" y2="1">
           <stop stopColor="#fff" />
-          <stop offset=".58" stopColor="#d6d8dc" />
-          <stop offset="1" stopColor="#888e99" />
+          <stop offset=".35" stopColor="#eaf3ff" />
+          <stop offset=".67" stopColor="#abbfdc" />
+          <stop offset=".93" stopColor="#647fa7" />
+          <stop offset="1" stopColor="#accaff" />
         </linearGradient>
         <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="1.15" fill="#c6cbd4" opacity=".21" />
         </pattern>
       </defs>
       <rect width="600" height="460" fill="url(#points)" />
-      <g fill="none" stroke="#9fa7b9" opacity=".38">
-        <path d="M26 80H561 M56 380H575 M46 320H561 M281 30L67 427 M444 30L511 427" />
-        <path strokeDasharray="4 5" d="M332 20V434 M139 24V428 M490 25V428 M58 257H566" />
+      <g className="glyph">
+        <g fill="none" stroke="#9fa7b9" opacity=".38">
+          <path d="M26 80H561 M56 380H575 M46 320H561 M281 30L67 427 M444 30L511 427" />
+          <path strokeDasharray="4 5" d="M332 20V434 M139 24V428 M490 25V428 M58 257H566" />
+        </g>
+        <path className="contour" pathLength="1" fill="url(#ink)" fillRule="evenodd" stroke="#488aff" strokeWidth="2"
+          d="M93 380L225 135Q253 80 315 80H452L503 380H399L391 320H237L207 380Z M269 257H382L368 150H325Q318 150 314 162Z" />
+        <g className="nodes" stroke="#428aff" strokeWidth="2" fill="#f8f9fb">
+          <path d="M231 80H399 M203 178L247 92" />
+          <circle cx="231" cy="80" r="5" /><circle cx="399" cy="80" r="5" />
+          <circle cx="203" cy="178" r="5" /><circle cx="247" cy="92" r="5" />
+          {[[225,135],[452,80],[503,380],[399,380],[391,320],[237,320],[207,380],[93,380],[269,257],[382,257],[368,150],[325,150],[314,162]].map(([x,y]) =>
+            <rect key={x} x={x - 4} y={y - 4} width="8" height="8" />)}
+          <rect className="anchor" x="309" y="74" width="12" height="12" fill="#347bff" stroke="white" />
+        </g>
+        <path className="pointer" d="M322 89L335 133L342 117L359 113Z" fill="#0b0c0e" stroke="white" strokeWidth="3" strokeLinejoin="round" />
       </g>
-      <path className="contour" pathLength="1" fill="url(#ink)" fillRule="evenodd" stroke="#488aff" strokeWidth="2"
-        d="M93 380L225 135Q253 80 315 80H452L503 380H399L391 320H237L207 380Z M269 257H382L368 150H325Q318 150 314 162Z" />
-      <g className="nodes" stroke="#428aff" strokeWidth="2" fill="#f8f9fb">
-        <path d="M231 80H399 M203 178L247 92" />
-        <circle cx="231" cy="80" r="5" /><circle cx="399" cy="80" r="5" />
-        <circle cx="203" cy="178" r="5" /><circle cx="247" cy="92" r="5" />
-        {[[225,135],[452,80],[503,380],[399,380],[391,320],[237,320],[207,380],[93,380],[269,257],[382,257],[368,150],[325,150],[314,162]].map(([x,y]) =>
-          <rect key={x} x={x - 4} y={y - 4} width="8" height="8" />)}
-        <rect className="anchor" x="309" y="74" width="12" height="12" fill="#347bff" stroke="white" />
+      <g className="layers">
+        <g stroke="#73adff" strokeDasharray="4 6" opacity=".7">
+          <path d="M76 150v181M296 35v182M524 150v181M300 258v180" />
+        </g>
+        {[2,1,0].map(i => (
+          <g key={i} className={'s' + i}>
+            <g transform={`translate(300 ${148+i*82}) matrix(.86 .425 -.86 .425 0 0)`}>
+              <rect x="-136" y="-136" width="272" height="272" rx="18" fill={['url(#ink)','#2155ccdb','#0b214799'][i]} stroke="#9bcfff" strokeWidth="2" />
+              {i === 2 && <rect x="-121" y="-121" width="242" height="242" fill="url(#points)" />}
+              {i === 1 && <g fill="#a2c8ff">{[0,1,2,3].map(j => <rect key={j} x={-116+j*60} y="64" width="50" height="50" rx="9" />)}</g>}
+              {i === 0 && <>
+                <path d="M-111 -86H111M-108 62H104" stroke="#7694c5" strokeWidth="2" />
+                {[-108,-94,-80].map(v => <circle key={v} cx={v} cy="-108" r="4.2" fill="#45608a" />)}
+                {[58,97,81,127,72,104,51,83].map((v,j) =>
+                  <rect key={j} x={-106+27*j} y={62-v} width="17" height={v} rx="4" fill={j === 3 ? '#104ece' : '#4f92ff'} />)}
+                <path d="M-105 92H-45 M-18 92H36 M59 92H103" stroke="#6786b6" strokeWidth="10" strokeLinecap="round" />
+              </>}
+            </g>
+          </g>
+        ))}
       </g>
-      <path className="pointer" d="M322 89L335 133L342 117L359 113Z" fill="#0b0c0e" stroke="white" strokeWidth="3" strokeLinejoin="round" />
+      <g className="honour" textAnchor="middle" fill="url(#ink)">
+        <text x="300" y="175" fontSize="25" fontWeight="600" letterSpacing="4">iFusion</text>
+        <text x="300" y="253" fontSize="62" fontWeight="650">一等奖</text>
+        <text x="300" y="300" fontSize="21" letterSpacing="5">2025</text>
+      </g>
     </svg>
   )
 }
 
 function Home() {
+  const [chapter, setChapter] = useState(0)
+  const proof = profile[chapter]
   return (
     <main className="journey">
       <section className="cover" id="hero" aria-labelledby="direction" tabIndex={-1}>
@@ -110,13 +160,28 @@ function Home() {
         <div className="profile frame">
           <div className="identity">
             <h2 className="display" id="about-title">ABOUT ME</h2>
-            <h3>张海涛 <span>AFEE</span></h3>
-            <p className="role">富士康 UI 设计主管 <i /> 深圳</p>
-            <p className="bio">我为制造业团队设计数字产品。做巡检系统时，我把头显里的异常标记带进电脑端工单，让主管打开工单就能看到需要复核的部位。</p>
-            <p className="bio">我负责团队的设计评审，也和同事一起把常用的交互规则整理成组件与模板。</p>
-            <a className="action" href="#resume">查看网页版简历 <ArrowUpRight size={18} /></a>
+            <h3>张海涛 <span>富士康 UI 设计主管</span></h3>
+            <p className="role">深圳 <i /> 2021.06 至今 <i /> 郑州大学 · 视觉传达</p>
+            <div className="topics" role="group" aria-label="个人经历">
+              {profile.map((item, i) => (
+                <button key={item.label} aria-pressed={chapter === i} aria-controls="proof">
+                  <span>0{i + 1}</span>
+                  <strong>{item.label}</strong>
+                  <small>{item.detail}</small>
+                </button>
+              ))}
+            </div>
+            <div className="profile-actions">
+              <a className="action" href="#resume">查看完整简历 <ArrowUpRight size={17} /></a>
+              <a className="evidence" id="proof" href={proof.href} target="_blank" rel="noreferrer">
+                {proof.link} <ArrowUpRight size={16} />
+              </a>
+            </div>
           </div>
-          <Letterform />
+          <div className="study" aria-hidden="true">
+            <canvas className="fibres" />
+            <ProfileStudy />
+          </div>
         </div>
       </section>
       <section className="works frame" id="projects" tabIndex={-1} aria-labelledby="project-title">
@@ -137,7 +202,7 @@ function Home() {
           ))}
         </div>
       </section>
-      <Vortex />
+      <Vortex onChapter={setChapter} />
     </main>
   )
 }

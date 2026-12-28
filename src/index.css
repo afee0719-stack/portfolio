@@ -163,22 +163,90 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .tagline { font-size: clamp(16px,1.37vw,25px); font-weight: 450; letter-spacing: .1em; color: #dcdddf }
 .tagline i, .role i { display: inline-block; width: 1px; height: .85em; background: #68696e; margin: 0 .85em; transform: skew(-20deg) }
 
+@media (prefers-reduced-motion: no-preference) {
+  .headline h1 { animation: cut-in .85s cubic-bezier(.22,.75,.2,1) both }
+  .tagline, .edition { animation: lift .65s .16s ease-out both }
+  .factory picture { transform: scale(calc(1 + .105 * var(--push, 0))); transform-origin: 52.18% 78% }
+  .headline { opacity: calc(1 - var(--push, 0)); translate: 0 calc(-8svh * var(--push, 0)) }
+  .project .art {
+    transform: perspective(1100px) translateY(calc(24px * var(--rise, 0))) rotateX(calc(29deg * var(--rise, 0)));
+    transform-origin: 50% 0;
+    opacity: calc(1 - .87 * var(--rise, 0));
+  }
+  .project img:first-child { transition: transform .7s cubic-bezier(.18,.7,.26,1) }
+  .project:is(:hover,:focus-visible) img:first-child { transform: scale(1.065) }
+}
+@keyframes cut-in {
+  from { clip-path: inset(0 100% 0 -4%); transform: translateY(.14em) }
+  to { clip-path: inset(-4%); transform: translateY(0) }
+}
+@keyframes lift { from { transform: translateY(12px); opacity: 0 } }
+
 .profile {
   display: grid;
   align-items: center;
-  grid-template-columns: 40% 52%;
+  grid-template-columns: 44% 51%;
   justify-content: space-between;
   min-height: 100svh;
-  padding-block: 72px 110px;
+  padding-block: 38px 114px;
 }
-.studio { width: 100%; display: block }
+#about.pinned::after { content: ""; display: block; height: 120svh }
+.pinned .profile { position: sticky; top: 0 }
+.study { position: relative; width: min(100%, 89svh); margin: auto; aspect-ratio: 600 / 460 }
+.studio, .fibres { position: absolute; inset: 0; width: 100%; height: 100%; display: block }
+.fibres { mask-image: radial-gradient(ellipse 52% 53%, black 76%, transparent) }
 .studio .contour { stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--trace, 1)) }
 .studio .nodes { opacity: var(--trace, 1) }
 .studio .pointer { transform: translate(0, calc((1 - var(--trace, 1)) * 65px)) }
-.identity h3 { font-size: clamp(22px,2vw,34px); margin-top: clamp(24px,2.6vw,48px) }
-.identity h3 span { font: 700 .84em Kanit, sans-serif; margin-left: 6px; color: #adaeb4 }
-.role { font-size: clamp(16px,1.28vw,21px); letter-spacing: .05em; margin-top: 8px; color: #dddee1 }
-.bio { font-size: clamp(15px,1.1vw,18px); color: #b1b2ba; line-height: 1.9; margin-top: 1em; max-width: 32em; text-wrap: pretty }
+.glyph { opacity: var(--letter, 1) }
+.layers, .honour { transform-origin: center }
+.layers {
+  opacity: var(--stack, 0);
+  transform: perspective(850px) rotateY(calc(36deg * var(--turn, 0)));
+}
+.s0 { transform: translateY(calc(110px * (1 - var(--stack, 0)))) }
+.s2 { transform: translateY(calc(-110px * (1 - var(--stack, 0)))) }
+.honour { opacity: var(--award, 0); transform: scale(calc(.8 + .2 * var(--award, 0))) }
+.identity .display { font-size: clamp(62px, min(7.45vw,12svh), 126px) }
+.identity h3 { font-size: clamp(26px,2.1vw,38px); margin-top: clamp(12px,2svh,34px); letter-spacing: -.02em }
+.identity h3 span { font-size: .62em; font-weight: 500; margin-left: 10px; color: #e1e5ec; letter-spacing: .02em }
+.role { font-size: clamp(14px,1.04vw,17px); margin-top: 4px; color: var(--muted) }
+.topics { margin-block: clamp(20px,3.6svh,42px) clamp(18px,3.1svh,35px); border-bottom: 1px solid var(--line) }
+.topics button {
+  display: grid;
+  grid-template-columns: 2.35em 1fr;
+  text-align: left;
+  position: relative;
+  width: 100%;
+  min-height: 48px;
+  border-top: 1px solid var(--line);
+  padding: clamp(10px,1.65svh,24px) 0;
+  color: #b3b7c2;
+  transition: color .32s;
+}
+.topics button::before {
+  position: absolute;
+  content: "";
+  inset: -1px 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, #aee6ff, #337bff 42%, #3071f600);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform .5s cubic-bezier(.2,.75,.2,1);
+}
+.topics button[aria-pressed="true"]::before { transform: scaleX(1) }
+.topics button:is([aria-pressed="true"], :focus-visible) { color: white }
+.topics button[aria-pressed="true"] span { color: #74b3ff }
+.topics span { font: 500 13px/1.6 ui-monospace, monospace; letter-spacing: .06em; align-self: center }
+.topics strong { font-size: clamp(18px,1.32vw,24px); font-weight: 560 }
+.topics small { grid-column: 2; text-wrap: pretty; font-size: clamp(14px,1.04vw,18px); margin-top: 4px; color: var(--muted) }
+.topics button[aria-pressed="true"] small { color: #dce5f4 }
+@media (hover: hover) {
+  .topics button:hover, .evidence:hover { color: #b4d8ff }
+}
+.profile-actions, .evidence { display: flex; align-items: center }
+.profile-actions { gap: clamp(16px,2vw,34px) }
+.evidence { gap: 6px; min-height: 44px; font-size: 15px; color: #91bfff; font-weight: 500 }
 .action, .resume button {
   width: fit-content;
   min-height: 48px;
@@ -192,7 +260,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   font-weight: 550;
   transition: background .25s,border-color .25s;
 }
-.identity .action { margin-top: 28px }
 .action:hover, .resume button:hover, .action:first-child:hover { background: #284f96; border-color: #70bcff }
 
 .works { min-height: 100svh; padding-block: 9svh 126px; display: grid; align-content: center }
@@ -292,14 +359,21 @@ dialog a { min-height: 44px; justify-content: center; gap: 9px; font-size: 14px 
   .headline { top: 38% }
 }
 @media (max-width: 760px), (max-aspect-ratio: 4/5) {
-  .profile { grid-template-columns: 1fr; align-content: center; padding-block: 36px 106px }
-  .studio { grid-row: 1; width: min(100%, 43svh); margin: 0 auto 15px }
+  .profile { grid-template-columns: 1fr; align-content: center; padding-block: 16px 100px; max-width: 540px }
+  .study { grid-row: 1; width: min(98%, 36svh); margin: 0 auto 10px }
   .display { font-size: clamp(58px,15vw,96px) }
-  .identity h3 { margin-top: 15px }
-  .role { margin-top: 3px; font-size: 15px }
-  .bio { font-size: clamp(14px,3.85vw,17px); line-height: 1.76; margin-top: .8em }
-  .identity .action { margin-top: 19px }
-  .identity { padding-right: 4px }
+  .identity .display { font-size: clamp(46px,min(14.5vw,7.5svh),78px) }
+  .identity h3 { margin-top: 8px; font-size: 24px }
+  .identity h3 span { margin-left: 6px; font-size: 15px }
+  .role { margin-top: 0; font-size: 13px }
+  .role i { margin-inline: .47em }
+  .topics { margin: 17px 0 }
+  .topics button { padding: 10px 0; grid-template-columns: 1.8em 1fr }
+  .topics strong { font-size: 16px; font-weight: 600 }
+  .topics small { margin-top: 2px; line-height: 1.5; font-size: 13px }
+  .topics span { font-size: 12px }
+  .profile-actions { gap: 14px }
+  .identity .action, .evidence { font-size: 13px; min-height: 44px; gap: 5px }
   .works { padding-top: 7svh }
   .project-intro { margin-bottom: 30px }
   .project-intro .display { font-size: min(12.4vw,98px) }
@@ -342,14 +416,18 @@ dialog a { min-height: 44px; justify-content: center; gap: 9px; font-size: 14px 
 }
 @media (max-height: 710px) and (orientation: portrait) {
   .profile { padding-block: 18px 90px }
-  .studio { width: 34svh; margin-bottom: 6px }
-  .identity h3, .identity .action { margin-top: 10px }
-  .bio { font-size: 14px; line-height: 1.65 }
+  .study { width: 26svh; margin-bottom: 5px }
+  .topics { margin: 10px 0 }
+  .topics button { padding-block: 6px }
   .factory { width: min(169vw,85svh); bottom: 10% }
 }
 @media (max-width: 374px) {
   .frame { width: calc(100% - 30px) }
   .action { font-size: 13px; padding-inline: 12px }
+  .identity .action { padding-inline: 10px }
+  .identity .action, .evidence { font-size: 12px }
+  .profile-actions { gap: 9px }
+  .role { font-size: 12px }
   .dock a:first-child { font-size: 13px }
 }
 @media (max-height: 550px) and (orientation: landscape) {
@@ -363,7 +441,7 @@ dialog a { min-height: 44px; justify-content: center; gap: 9px; font-size: 14px 
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto }
-  *, *::before { transition: none !important }
+  *, *::before, *::after { transition: none !important }
   .vortex { display: none }
   .grip { background: linear-gradient(140deg,#75baff,#206df9 38%,#104ab7 93%); border-radius: 5% }
 }

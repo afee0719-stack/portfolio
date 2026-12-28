@@ -180,3 +180,58 @@ export function prism(c: Brush, size: number, turn: number, twist: number, open:
   c.scale(1, .11)
   light(c, size * (1.45 + open * 1.4), .51 + open * .34)
 }
+
+// The same fibres run through the pen stroke, the exploded component and the iris.
+// Coordinates match the SVG so the two layers stay registered through resizing.
+export function weave(c: Brush, time: number) {
+  const stack = Math.min(time, 1)
+  const iris = time - stack
+  const twist = Math.sin(time * Math.PI)
+  c.save()
+  c.clearRect(0, 0, 600, 460)
+  c.translate(300, 230)
+  c.globalCompositeOperation = 'lighter'
+  light(c, 224, .18 + .65 * Math.abs(twist))
+  c.scale(1 - .14 * twist ** 2, 1 - .14 * twist ** 2)
+  c.rotate(twist * .94)
+  const ink = c.createLinearGradient(-245, -160, 245, 178)
+  ink.addColorStop(0, '#07278b')
+  ink.addColorStop(.23, '#375bff')
+  ink.addColorStop(.42, '#7fcfff')
+  ink.addColorStop(.55, '#4582ff')
+  ink.addColorStop(.78, '#8aeaff')
+  ink.addColorStop(1, '#1937aa')
+  c.strokeStyle = ink
+  const count = 288
+  for (let i = 0; i < count; i++) {
+    const f = i / count, phase = f * tau, seed = i * 13.53
+    const angle = phase + time * 2.1
+    const roll = Math.sin(angle * 4 + iris * 2.7)
+    const focus = .5 + .5 * Math.cos(phase * 7 + time * 3)
+    const inner = 125 + roll * 6
+    const outer = 197 + 11 * Math.cos(angle * 9) + 11 * Math.sin(seed)
+    const stem = 1 - iris
+    const turn = angle + .68 + .21 * focus
+    const left = (f - .5) * (133 + 130 * stack)
+    const wave = 84 * Math.sin(phase * .6 + time * 3.4) + 102 * twist
+    const x = -stem * (254 + 21 * Math.sin(seed)) + iris * inner * Math.cos(angle)
+    const y = stem * (left + wave) + iris * inner * Math.sin(angle)
+    const endX = stem * (251 + 23 * Math.cos(seed)) + iris * outer * Math.cos(turn)
+    const endY = stem * (left - wave) + iris * outer * Math.sin(turn)
+    c.beginPath()
+    c.moveTo(x, y)
+    c.bezierCurveTo(
+      -stem * 114 + iris * 113 * Math.cos(turn), stem * (176 * Math.cos(phase + time) - wave) + iris * 113 * Math.sin(turn),
+      stem * 117 + iris * 186 * Math.cos(angle), stem * (wave - 180 * Math.sin(phase + time)) + iris * 186 * Math.sin(angle),
+      endX, endY)
+    c.lineWidth = i % 14 ? .62 + (1 - focus) * 1.6 : 6
+    c.globalAlpha = (i % 14 ? .045 + .33 * focus ** 4 : .048) * (.7 + 1.45 * iris + .6 * Math.abs(twist))
+    c.stroke()
+    if (i % 3 === 0) {
+      c.globalAlpha = .32 + .54 * focus
+      glint(c, endX, endY, i % 21 ? 1.6 : 5.5)
+      glint(c, x, y, i % 12 ? 1.8 : 4)
+    }
+  }
+  c.restore()
+}

@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self' blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="../../favicon.svg">
 <title>悟空-移动巡检 · 产品与体验设计 | 张海涛</title>
 <style>
@@ -8,9 +8,9 @@
 button,select{border:0;font:inherit;color:inherit;cursor:pointer;background:none;outline-offset:3px;height:36px;border-radius:8px;white-space:nowrap;transition:background .16s}button{padding:0 12px}button:hover,select:hover{background:#ebf3ff}button:focus-visible,select:focus-visible{outline:2px solid #1a74ff}
 header{height:var(--header);position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;background:#fffffff7;backdrop-filter:blur(22px);box-shadow:0 1px 0 #142b500e;padding:0 clamp(14px,3vw,52px);gap:12px}
 #start{font-weight:660;font-size:16px;letter-spacing:-.4px;display:flex;align-items:center;gap:10px;padding:0 3px}#start b{color:#1266f3;font-weight:700}#start span{font-size:13px;color:#647897;font-weight:400;letter-spacing:0}
-header>div{display:flex;align-items:center;gap:6px}#jump,#order{max-width:310px;min-width:160px;padding:0 12px}#jump{font-size:14px;color:#364d68}
+#jump,#order{max-width:310px;min-width:160px;padding:0 12px}#jump{font-size:14px;color:#364d68}
 #progress{height:2px;position:absolute;left:0;bottom:0;background:linear-gradient(90deg,#1548ff,#1bbfff);width:0}
-#demo{background:#075CFF;color:#fff;font-size:14px;padding:0 15px;border-radius:18px}#demo:hover{background:#0246df}
+
 #shelf{max-width:1728px;margin:auto;box-shadow:0 12px 50px #182c4812}
 section{position:relative;width:100%;aspect-ratio:8/5;overflow:hidden;isolation:isolate;contain:layout paint}section>svg{width:100%;height:100%;display:block}
 .tap{position:absolute;background:transparent;margin:0;padding:0;border-radius:9px;outline-offset:-2px}
@@ -32,8 +32,8 @@ dialog footer div{display:flex;gap:4px;align-items:center}dialog button:hover,di
 @media(max-width:740px){html{--header:50px}#start{display:none}header{gap:4px}header>div{gap:1px}#jump{min-width:80px;max-width:46vw;font-size:13px;padding:0}#demo{padding:0 10px}#stage{min-height:0}#art{width:min(100vw,calc((100dvh - 130px)*16/9))}dialog footer{font-size:13px;padding:7px 10px}dialog footer>div{flex:auto;justify-content:center}#hint,#count,#wide{display:none}#order{min-width:120px;max-width:48vw}.icon{min-width:30px}#indexBtn{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 html{--notesW:clamp(290px,23vw,382px);background:#ebf0f8}header{padding:0 clamp(12px,2.4vw,48px);gap:8px}#shelf{max-width:min(1728px,calc((100vh - var(--header)) * 1.6));max-width:min(1728px,calc((100dvh - var(--header)) * 1.6));box-shadow:0 0 0 1px #0c244009,0 10px 50px #1022390a}
-#goFilm,#notesBtn{color:#174d9e;font-size:14px;font-weight:550}#goFilm{background:#eff6ff;display:inline-flex;align-items:center;gap:6px;border-radius:18px;padding:0 14px}
-#goFilm:hover,#notesBtn:hover,#notesBtn[aria-pressed=true]{background:#deecff;color:#005afe}#goFilm svg{width:15px;height:15px}
+
+
 button svg{vertical-align:middle}#showcase{background:#061324;color:#fff;display:flex;flex-flow:column;align-items:center;justify-content:center;container-type:inline-size}#screenbox{position:relative;width:100%;aspect-ratio:16/9}
 #film{display:block;width:100%;height:100%;object-fit:contain}
 #playOn{position:absolute;display:grid;place-items:center;inset:0;height:100%;width:100%;padding:0;background:none;color:white}#playOn:hover{background:none}#bigplay{display:grid;place-items:center;width:clamp(52px,5.4vw,82px);aspect-ratio:1;background:#0216338c;backdrop-filter:blur(18px);border:1px solid #ffffffbd;box-shadow:0 6px 56px #06152e30;border-radius:50%;transition:opacity .2s,transform .2s}
@@ -46,7 +46,7 @@ button svg{vertical-align:middle}#showcase{background:#061324;color:#fff;display
 #seek:focus-within #fill::after,#seek:hover #fill::after{opacity:1}
 #scrub{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:20px;opacity:0;cursor:pointer;margin:0}#stamp{font:500 clamp(11px,1.07vw,15px)/1 ui-monospace,monospace;white-space:nowrap;color:#cbd9ef}
 #chapters{display:flex;justify-content:center;align-items:center;gap:4px;flex:auto}#chapters button{color:#a7bdd8}#chapters button.active{color:white;background:#276cdb52}#smallchapter{display:none;font-size:13px}
-#movieBar #proceed{color:white;font-weight:500;gap:8px;border:1px solid #acc9fa52;border-radius:20px;padding:0 16px}#movieBar #proceed span{color:#80d5ff;font-size:18px}#movieBar #proceed:hover{background:#145bde}#noFilm{position:absolute;left:4%;bottom:6%;padding:10px 20px;background:#07192d;color:white}#saveFilm{color:#99eaff}
+#movieBar #proceed{color:white;font-weight:500;gap:8px;border:1px solid #acc9fa52;border-radius:20px;padding:0 16px}#movieBar #proceed span{color:#80d5ff;font-size:18px}#movieBar #proceed:hover{background:#145bde}#noFilm{position:absolute;left:4%;bottom:6%;padding:10px 20px;background:#07192d;color:white}
 #showcase:fullscreen,#showcase.immersive{position:fixed;z-index:14;inset:0;width:100vw;height:100dvh;border:none;aspect-ratio:auto;background:#030915}
 #showcase:is(:fullscreen,.immersive) #screenbox{width:min(100vw, calc((100dvh - 70px) * 16 / 9))}#showcase:is(:fullscreen,.immersive) #movieBar{height:70px;width:min(100vw,calc((100dvh - 70px)*16 / 9))}
 #sideNotes{position:fixed;right:0;bottom:0;top:var(--header);width:var(--notesW);background:#f9fcff;color:#11223e;border-left:1px solid #d6e0ee;padding:26px 23px;z-index:5;overflow:auto;overscroll-behavior:contain}
@@ -62,7 +62,7 @@ button svg{vertical-align:middle}#showcase{background:#061324;color:#fff;display
 @media(max-width:960px){#start b,#wide{display:none}#jump{max-width:200px}#start{font-size:13px}#goFilm{font-size:13px}#demo{padding:0 10px}}
 @media(max-width:900px){body.coach{padding:0}#sideNotes{top:auto;width:100%;max-height:45vh;border-top:1px solid #d0ddf0;padding:14px 22px 25px}#sideNotes h2{margin:5px 0;font-size:19px}#sideNotes p{font-size:15px;margin:0 0 12px;line-height:1.6}#sideNotes #cueText{padding-top:9px}#start{display:none}}
 @media(max-width:740px){#jump{min-width:80px;max-width:31vw}#goFilm{padding:0 7px;gap:4px}#notesBtn{font-size:13px}#notesBtn span,#goFilm span,#goFilm svg,#demo span{display:none}#demo{font-size:12px;padding:0 8px}header{padding:0 7px}#shelf{max-width:100%}#showcase{aspect-ratio:auto}#movieBar{height:48px}#showcase:fullscreen #movieBar{height:48px}}
-@media(max-width:380px){#jump{max-width:23vw}#demo{padding:0 5px}#following,#previous{min-width:23px}}
+@media(max-width:380px){#jump{max-width:23vw}#demo{padding:0 5px}}
 @media print{header,dialog,#sideNotes,#showcase,section button{display:none!important}#shelf,body{width:100%!important;max-width:none!important;padding:0!important}section{break-after:page}}
 
 #movieBar #tryHere{border-radius:24px;background:#195cf3;color:white;font-weight:560;padding:0 15px}
@@ -71,7 +71,7 @@ button svg{vertical-align:middle}#showcase{background:#061324;color:#fff;display
 @container(max-width:1170px){#chapters{display:none}#smallchapter{display:block;flex:auto;text-align:center}}
 @container(max-width:602px){#movieBar #smallchapter,#movieBar #proceed{display:none}#movieBar #tryHere{margin-left:auto;padding:0 10px}#movieBar #zero{margin-left:0}}
 @container(max-width:365px){#movieBar #zero{display:none}#movieBar #tryHere{padding:0 7px}#movieBar{padding:0 5px}}
-#movieBar:has(#saveFilm:not([hidden])) #chapters{display:none}
+
 #showcase:fullscreen #movieBar,#showcase.immersive #movieBar{flex-shrink:0}
 section .tap[data-film]{cursor:pointer}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -105,17 +105,6 @@ section .tap[data-film]{cursor:pointer}
 #folioBack:hover,#folioBack:focus-visible{background:#eaf3ff}
 @media(max-width:480px){#folioBack{padding:0 5px}}
 
-@media(max-width:1280px){#start span{display:none}#jump{max-width:230px}}
-@media(max-width:1040px){#start b{display:none}#jump{max-width:190px}}
-@media(max-width:840px){#goFilm span,#notesBtn span{display:none}}
-@media(max-width:480px){
- html{--header:84px}
- header{flex-wrap:wrap;align-content:center;gap:0}
- #pageNav{order:1;width:100%;justify-content:space-between}
- #pageNav .icon{min-width:40px}
- #jump{flex:1;min-width:0;max-width:none;text-align:center;text-align-last:center}
-}
-
 .mobileCaption{display:none}
 @media screen and (max-width:710px) and (orientation:portrait){
  html:not(.theater):not(:fullscreen) .page{aspect-ratio:auto}
@@ -139,9 +128,15 @@ section .tap[data-film]{cursor:pointer}
  #links button{padding:0}
 }
 </style>
+<link rel="stylesheet" href="../reader.css">
 </head>
-<body><header><div><a id="folioBack" href="../../index.html#work-wukong">← 作品集</a>
-<script>if(new URLSearchParams(location.search).get('from')==='resume'){const back=document.getElementById('folioBack');back.textContent='← 简历';back.href='../../index.html#resume-wukong'}</script><button id="start"><b>AFEE</b>悟空-移动巡检<span>产品与体验设计</span></button></div><div id="pageNav"><button id="previous" class="icon" aria-label="上一页">‹</button><select aria-label="章节索引" id="jump"><option value="0">01　悟空-移动巡检 · 工业巡检协作平台</option><option value="1">▶　产品短片 · 28 秒</option><option value="2">02　项目背景 · 工业现场的三个巡检难题</option><option value="3">03　产品定位 · Apple Vision Pro 与 PC 管理端</option><option value="4">04　交互亮点 · 注视定位、手势确认与语音转写</option><option value="5">05　任务流程 · W6 区晚班巡检</option><option value="6">06　账号注册 · 企业身份与终端绑定</option><option value="7">07　眼镜端认证 · 绑定码与登录码的防错设计</option><option value="8">08　任务派发 · 人员配置与路线预览</option><option value="9">09　难点 01 · 相似机台的空间导航与目标核对</option><option value="10">10　难点 02 · 视野遮挡与信息层级</option><option value="11">11　分步点检 · 润滑口定位与进度反馈</option><option value="12">12　难点 03 · 图像标注与远程协作</option><option value="13">13　巡检总览 · 从区域视图下钻到异常工单</option><option value="14">14　异常工单 · 现场证据与派单决策</option><option value="15">15　报告中心 · 区分点检进度与工单状态</option><option value="16">16　资产管理 · 机台与巡检终端的主从布局</option><option value="17">17　系统设置 · 角色权限、必填校验与弱网同步</option><option value="18">18　设计规范 · 语义色、字号层级与图标网格</option><option value="19">19　设计成果与验证计划</option></select><button id="following" class="icon" aria-label="下一页">›</button></div><div><button id="goFilm" title="产品短片 · 28 秒"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M3 2 Q3 0.3 4.6 1.3 L14 7q1.5 1 0 2l-9.4 5.7Q3 15.7 3 14Z"/></svg>短片<span> 00:28</span></button><button id="notesBtn" aria-pressed="false" title="讲解提示（N）">讲解<span>提示</span></button><button id="indexBtn">目录</button><button id="wide">全屏</button><button id="demo">界面演示<span> ↗</span></button></div><div id="progress"></div></header>
+<body id="reader"><header class="casebar" aria-label="作品导航">
+<div class="home"><a id="folioBack" href="../../index.html#work-wukong">← 作品集</a>
+<script>if(new URLSearchParams(location.search).get('from')==='resume'){const back=document.getElementById('folioBack');back.textContent='← 简历';back.href='../../index.html#resume-wukong'}</script><strong>悟空移动巡检</strong></div>
+<div class="pager"><button class="trial" id="demo" aria-label="体验原型">体验原型</button><button id="previous" aria-label="上一页"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><label class="position"><span id="num">01 / 20</span><select aria-label="章节索引" id="jump"><option value="0">01　悟空-移动巡检 · 工业巡检协作平台</option><option value="1">▶　产品短片 · 28 秒</option><option value="2">02　项目背景 · 工业现场的三个巡检难题</option><option value="3">03　产品定位 · Apple Vision Pro 与 PC 管理端</option><option value="4">04　交互亮点 · 注视定位、手势确认与语音转写</option><option value="5">05　任务流程 · W6 区晚班巡检</option><option value="6">06　账号注册 · 企业身份与终端绑定</option><option value="7">07　眼镜端认证 · 绑定码与登录码的防错设计</option><option value="8">08　任务派发 · 人员配置与路线预览</option><option value="9">09　难点 01 · 相似机台的空间导航与目标核对</option><option value="10">10　难点 02 · 视野遮挡与信息层级</option><option value="11">11　分步点检 · 润滑口定位与进度反馈</option><option value="12">12　难点 03 · 图像标注与远程协作</option><option value="13">13　巡检总览 · 从区域视图下钻到异常工单</option><option value="14">14　异常工单 · 现场证据与派单决策</option><option value="15">15　报告中心 · 区分点检进度与工单状态</option><option value="16">16　资产管理 · 机台与巡检终端的主从布局</option><option value="17">17　系统设置 · 角色权限、必填校验与弱网同步</option><option value="18">18　设计规范 · 语义色、字号层级与图标网格</option><option value="19">19　设计成果与验证计划</option></select></label><button id="following" aria-label="下一页"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<div id="progress"></div>
+</header>
 <main id="shelf"><section id="spread-01" aria-label="悟空-移动巡检 · 工业巡检协作平台">
 <svg
    width="1600"
@@ -539,9 +534,9 @@ section .tap[data-film]{cursor:pointer}
 <button class="tap" data-film="1" aria-label="播放产品短片" style="left:3.5625%;top:26.6%;width:33.125%;height:24%"></button></section>
 <section id="showcase" aria-label="产品短片 · 28 秒">
 <div id="screenbox">
-<video id="film" preload="metadata" playsinline muted disablepictureinpicture poster="media/03.webp" aria-label="悟空移动巡检产品演示。一颗琥珀色小球沿彩色环轨弹跳，穿过旋转通道，点亮三个立体图标。光柱上方浮现字母 W。眼镜端依次演示导航、设备识别、润滑口点检和远程标注，PC 端演示工单派发。"></video>
+<video id="film" controlsList="nodownload" preload="metadata" playsinline muted disablepictureinpicture poster="media/03.webp" aria-label="悟空移动巡检产品演示。一颗琥珀色小球沿彩色环轨弹跳，穿过旋转通道，点亮三个立体图标。光柱上方浮现字母 W。眼镜端依次演示导航、设备识别、润滑口点检和远程标注，PC 端演示工单派发。"></video>
 <button id="playOn" aria-label="播放产品短片" title="播放或暂停（空格）"><span id="bigplay"><svg viewBox="0 0 24 24" width="31" height="31" fill="currentColor"><path d="M6 4.6q0-2.4 2.1-1.2l12 7.4q1.9 1.2 0 2.4l-12 7.4Q6 21.8 6 19.4Z"/></svg></span></button>
-<div id="noFilm" hidden>此浏览器无法解码内嵌短片。可使用下方按钮单独打开 MP4。</div>
+<div id="noFilm" hidden>短片无法播放，可继续查看巡检流程。</div>
 </div>
 <div id="movieBar">
 <div id="seek"><div id="fill"></div><input aria-label="短片进度" type="range" id="scrub" min="0" max="28" step=".05" value="0"></div>
@@ -553,7 +548,7 @@ section .tap[data-film]{cursor:pointer}
 <button id="tryHere" aria-label="试用当前界面" title="进入对应功能原型，退出后继续播放">试用导航 ↗</button>
 <button id="zero" title="从头重播" aria-label="重播"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v6h6M3.6 10A8.5 8.5 0 1 1 5 17"/></svg></button>
 <button id="cinema" title="短片全屏" aria-label="短片全屏"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
-<button id="proceed">项目背景 <span>→</span></button><a id="saveFilm" hidden download="悟空-移动巡检-产品短片.mp4">下载 MP4</a>
+<button id="proceed">项目背景 <span>→</span></button>
 </div>
 </section>
 
@@ -8884,12 +8879,12 @@ section .tap[data-film]{cursor:pointer}
   </g>
 </svg>
 
-<button class="tap" data-section="3" aria-label="返回章节索引" style="left:3.9375%;top:3.7%;width:15.8125%;height:7.3%"></button></section></main><aside id="sideNotes" aria-label="项目讲解" hidden><div><small id="noteNum"></small><button id="shut" aria-label="关闭讲解提示">×</button></div><h2 id="noteTitle"></h2><p id="noteText"></p><p id="cueText"></p><div><button id="notePrev">← 上一屏</button><button id="noteNext">下一屏 →</button></div></aside><dialog id="viewer" aria-label="高保真界面演示">
+<button class="tap" data-section="3" aria-label="返回章节索引" style="left:3.9375%;top:3.7%;width:15.8125%;height:7.3%"></button></section></main><dialog id="viewer" aria-label="高保真界面演示">
 <div id="stage"><h2 id="sceneTitle"></h2><div id="art"><img width="2880" height="1620" id="scene" alt=""/><div id="links"></div></div>
 <div id="sceneGuide"><p id="guideNote" role="status"></p><div id="sceneActions"></div></div></div>
 <footer><div><button id="exit">返回介绍</button><span id="hint">点击界面热点跳转 · 模拟演示</span></div><div><button id="back" class="icon" aria-label="上一界面">‹</button><select id="order" aria-label="切换界面"><optgroup label="PC 管理端"><option value="signin">01　管理端登录</option><option value="signup">02　注册账号</option><option value="dash">03　巡检总览</option><option value="tasks">04　任务管理</option><option value="schedule">05　派发任务</option><option value="assets">06　设备台账</option><option value="issues">07　异常工单</option><option value="detail">08　工单详情</option><option value="reports">09　报告中心</option><option value="gear">10　头显管理</option><option value="team">11　成员权限</option><option value="settings">12　系统设置</option></optgroup><optgroup label="眼镜端"><option value="login">01　头显登录</option><option value="pair">02　头显注册与绑定</option><option value="receive">03　任务接收</option><option value="nav">04　任务导航</option><option value="arm">05　设备识别</option><option value="check">06　分步点检</option><option value="capture">07　异常取证</option><option value="cnc">08　异常协作</option><option value="report">09　巡检报告</option></optgroup></select><span id="count"></span><button id="next" class="icon" aria-label="下一界面">›</button></div><div><button id="show" aria-pressed="false">点击提示</button><button id="zoom">放大</button><button id="screen">全屏</button></div></footer></dialog>
 <script>
-const model={"names":{"login":"头显登录","pair":"头显注册与绑定","receive":"任务接收","nav":"任务导航","arm":"设备识别","check":"分步点检","capture":"异常取证","cnc":"异常协作","report":"巡检报告","signin":"管理端登录","signup":"注册账号","dash":"巡检总览","tasks":"任务管理","schedule":"派发任务","assets":"设备台账","issues":"异常工单","detail":"工单详情","reports":"报告中心","gear":"头显管理","team":"成员权限","settings":"系统设置"},"order":["signin","signup","dash","tasks","schedule","assets","issues","detail","reports","gear","team","settings","login","pair","receive","nav","arm","check","capture","cnc","report"],"links":{"login":[[456,548,320,60,"receive"],[463,625,310,53,"pair"]],"pair":[[550,346,500,144,"signup"],[550,644,500,60,"login"]],"receive":[[184,647,408,60,"nav"],[60,281,60,60,"nav"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"nav":[[477,622,59,58,"receive"],[788,192,226,352,"arm","查看后续机械臂点位"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"arm":[[184,645,276,60,"check"],[1230,339,294,104,"check"],[476,645,60,60,"assets"],[60,281,60,60,"nav"],[60,413,60,60,"cnc"]],"check":[[260,634,276,60,"capture","下一场景 · CNC 主轴异常取证"],[184,634,60,60,"capture"],[60,281,60,60,"nav"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"capture":[[184,601,352,60,"cnc"],[1225,367,305,217,"cnc"],[60,281,60,60,"nav"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"cnc":[[184,655,276,60,"report"],[476,655,60,60,"capture"],[918,397,234,116,"detail","在管理端查看工单"],[60,281,60,60,"nav"],[60,347,60,60,"arm"]],"report":[[924,596,322,56,"detail"],[356,666,480,60,"reports"]],"signin":[[1022,603,426,55,"dash"],[1234,682,116,48,"signup"]],"signup":[[1022,661,426,55,"signin","绑定后返回登录"],[1236,738,116,46,"signin"],[1022,529,426,98,"pair","前往头显查看绑定码"]],"dash":[[1410,113,158,42,"schedule"],[256,186,316,129,"tasks"],[588,186,316,129,"reports"],[920,186,316,129,"tasks"],[1252,186,316,129,"issues"],[337,439,110,97,"detail"],[929,342,54,43,"assets"],[1410,696,145,41,"issues"],[275,739,1268,39,"detail"],[1020,431,530,220,"reports"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"tasks":[[1404,113,164,42,"schedule"],[275,385,1271,57,"report"],[16,208,192,48,"dash"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"schedule":[[250,14,91,47,"tasks"],[1423,113,145,42,"receive","演示头显接收任务"],[1098,798,438,45,"assets"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"assets":[[280,402,700,72,"detail"],[1040,260,500,233,"arm"],[1301,803,241,42,"schedule"],[1043,803,241,42,"reports"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"issues":[[275,386,1271,57,"detail"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"detail":[[249,14,95,47,"issues"],[1407,113,161,42,"issues"],[282,248,749,379,"cnc","回看头显协作画面"],[1106,805,432,46,"issues","返回异常工单示例"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"reports":[[276,630,1271,54,"report"],[1047,253,478,225,"tasks"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"gear":[[1408,113,160,42,"pair"],[278,321,700,64,"login"],[1298,799,241,46,"settings"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"team":[[1408,113,160,42,"signup"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"settings":[[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[160,826,47,48,"signin"]]}}; const notes=[["开场","这是一套面向制造企业设备保障团队的巡检协作方案。我负责双端体验设计，重点解决一个交接问题。现场发现异常后，怎样让下一位接手的人直接找到该检查的部件？","接下来用一条晚班巡检路线，解释眼镜端和 PC 端怎么分工。"],["标注如何跟着工单走","请留意短片最后几秒。专家在眼镜画面里圈出了轴承盖，主管打开 PC 工单时，同一处标注就在现场照片上。这样交接时，双方能直接对照同一个部位。","全片 28 秒，默认静音。按 M 切换声音，按空格暂停，按 F 全屏。「试用」可以打开原型，退出后回到刚才的镜头。"],["项目背景","假设你在晚班接到一句话，CNC-01 主轴有异响。你现在知道是哪台设备，但还不知道要复核哪个位置。这就是我在这套方案里重点解决的交接问题。","往前推一步，还得确保巡检员找对了机台和点位。"],["我的设计范围","我先按任务拆分两端的职责。需要对照实物的判断留在眼镜端，涉及多条记录的比较、输入和派单放在 PC 端。两个端通过任务号和工单号关联。","如果时间有限，可以从目录直接进入第 9 页。"],["为什么选择这种交互","巡检员的视线经常在设备和界面之间移动。如果看一眼就触发操作，很容易误记。所以我把注视设为焦点反馈，互点手指才确认。语音也先生成草稿，最后由本人提交。","这是交互设计假设，还要在实机上验证手势和车间噪声的影响。"],["串起一条任务","用一条晚班任务来串联。主管派发，巡检员按路线检查，专家在照片上指出复核部位。任务结束后，巡检报告和异常工单各自保留状态。","这里的 12 台和 45 分钟是场景示例。"],["端侧取舍","注册需要录入多个字段，所以我把它放在有键盘的 PC 端。眼镜端提供限时绑定码，帮助巡检员把企业账号关联到当前终端。","重点是解释为什么要把操作拆到两个端。"],["如何避免误操作","绑定码和登录码都是六位数。与其让使用者记规则，我在绑定页只展示数字和倒计时，在登录页才给出键盘。能不能输入，本身就在提示下一步。","可点击两张图放大，对照只读态和输入态。"],["派发前的核对","如果人员、终端和路线分散在不同页面，主管需要来回确认。我把配置和路线预览并排，让任务范围、机台顺序和预估时间在派发前就能对照。","接下来切换到执行同一条任务的巡检员。"],["设计难点一 · 找对机台","导航箭头能回答往哪走，却不能单独证明眼前就是目标机台。我把方向放在地面，把机台编号和距离锚定到目标附近，让巡检员能到站复核。","后续要观察单站寻机用时和走错机台的次数。"],["设计难点二 · 看清部件","原稿的边缘高亮和多块面板同时吸引视线。我把常看的参数集中到左侧，要求放在右侧，用短引线定位油路。68 度还没有达到预警线，所以保留常规色。","可以对照右上的旧稿，说明删减信息的判断依据。"],["渐进式披露","巡检员既要知道还剩几项，又不需要同时读完所有说明。右侧保留进度，左侧只展开当前步骤。结果选项和下一步保持相对位置，避免每一步都重新找按钮。","可放大润滑口示例，演示注视、选择和继续。"],["设计难点三 · 异常交接","照片能说明位置，却录不下异响。语音能描述现象，却不一定指得准。我把两者放进同一条异常记录，再由专家圈出轴承盖。后来接单的人能看到当时的判断依据。","专家标注的是复核位置，故障原因仍需现场确认。"],["管理端的信息层级","主管打开页面时先判断班次进度，再定位需要跟进的区域。从异常标记进入工单，可以把注意力从总体指标转到具体处理对象。","点车间图的异常位置，可进入工单详情。"],["工单派发的依据","到了工单详情，左边保留照片、语音和标注，右边选班组、负责人和时间。主管可以边核对现场记录边派单。这里展示的是待派单状态。","22 点 30 分是期望完成时间。"],["指标口径","眼镜端的 100% 指本次 12 台设备都已检查。PC 端的 87.5% 指园区 48 项任务完成了 42 项。即使巡检已经结束，维修仍可能待派单，所以工单状态单独跟踪。","这两组数值是演示数据。"],["复用主从布局","机台和巡检终端都需要检索与核对，我复用列表加详情的主从布局。机台侧强调工况和点检记录，终端侧强调使用人、电量和同步状态。","复用操作方式，同时保留两类对象不同的字段。"],["异常路径","换班、权限和断网决定了这套方案能否适应现场管理。这里把可见区域和操作权限分开配置，异常上报要求附带证据，报告断网暂存，恢复网络后再补传。","试点还需验证弱网重试和重复提交的处理。"],["双端视觉规则","我统一的是主操作、正常、提醒和异常的含义。深底与浅底分别选取色值，再用文字和图标补充状态。这样用户切换终端时不必重新理解一套规则。","眼镜端还需在不同环境亮度下验证可读性。"],["成果与下一步","我交付了 21 个高保真界面、双端交互原型和设计规范。下一步会在相同路线上对照两种流程，记录寻机用时、漏检率和每单补问次数。最想验证的是，维修人员拿到这张工单后，能否少问一次就找对部位。","项目处于概念设计阶段。"]];
+const model={"names":{"login":"头显登录","pair":"头显注册与绑定","receive":"任务接收","nav":"任务导航","arm":"设备识别","check":"分步点检","capture":"异常取证","cnc":"异常协作","report":"巡检报告","signin":"管理端登录","signup":"注册账号","dash":"巡检总览","tasks":"任务管理","schedule":"派发任务","assets":"设备台账","issues":"异常工单","detail":"工单详情","reports":"报告中心","gear":"头显管理","team":"成员权限","settings":"系统设置"},"order":["signin","signup","dash","tasks","schedule","assets","issues","detail","reports","gear","team","settings","login","pair","receive","nav","arm","check","capture","cnc","report"],"links":{"login":[[456,548,320,60,"receive"],[463,625,310,53,"pair"]],"pair":[[550,346,500,144,"signup"],[550,644,500,60,"login"]],"receive":[[184,647,408,60,"nav"],[60,281,60,60,"nav"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"nav":[[477,622,59,58,"receive"],[788,192,226,352,"arm","查看后续机械臂点位"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"arm":[[184,645,276,60,"check"],[1230,339,294,104,"check"],[476,645,60,60,"assets"],[60,281,60,60,"nav"],[60,413,60,60,"cnc"]],"check":[[260,634,276,60,"capture","下一场景 · CNC 主轴异常取证"],[184,634,60,60,"capture"],[60,281,60,60,"nav"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"capture":[[184,601,352,60,"cnc"],[1225,367,305,217,"cnc"],[60,281,60,60,"nav"],[60,347,60,60,"arm"],[60,413,60,60,"cnc"]],"cnc":[[184,655,276,60,"report"],[476,655,60,60,"capture"],[918,397,234,116,"detail","在管理端查看工单"],[60,281,60,60,"nav"],[60,347,60,60,"arm"]],"report":[[924,596,322,56,"detail"],[356,666,480,60,"reports"]],"signin":[[1022,603,426,55,"dash"],[1234,682,116,48,"signup"]],"signup":[[1022,661,426,55,"signin","绑定后返回登录"],[1236,738,116,46,"signin"],[1022,529,426,98,"pair","前往头显查看绑定码"]],"dash":[[1410,113,158,42,"schedule"],[256,186,316,129,"tasks"],[588,186,316,129,"reports"],[920,186,316,129,"tasks"],[1252,186,316,129,"issues"],[337,439,110,97,"detail"],[929,342,54,43,"assets"],[1410,696,145,41,"issues"],[275,739,1268,39,"detail"],[1020,431,530,220,"reports"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"tasks":[[1404,113,164,42,"schedule"],[275,385,1271,57,"report"],[16,208,192,48,"dash"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"schedule":[[250,14,91,47,"tasks"],[1423,113,145,42,"receive","演示头显接收任务"],[1098,798,438,45,"assets"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"assets":[[280,402,700,72,"detail"],[1040,260,500,233,"arm"],[1301,803,241,42,"schedule"],[1043,803,241,42,"reports"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"issues":[[275,386,1271,57,"detail"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"detail":[[249,14,95,47,"issues"],[1407,113,161,42,"issues"],[282,248,749,379,"cnc","回看头显协作画面"],[1106,805,432,46,"issues","返回异常工单示例"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"reports":[[276,630,1271,54,"report"],[1047,253,478,225,"tasks"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"gear":[[1408,113,160,42,"pair"],[278,321,700,64,"login"],[1298,799,241,46,"settings"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,630,192,48,"team"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"team":[[1408,113,160,42,"signup"],[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,684,192,48,"settings"],[160,826,47,48,"signin"]],"settings":[[16,208,192,48,"dash"],[16,266,192,48,"tasks"],[16,324,192,48,"assets"],[16,382,192,48,"issues"],[16,440,192,48,"reports"],[16,576,192,48,"gear"],[16,630,192,48,"team"],[160,826,47,48,"signin"]]}};
 const $=id=>document.getElementById(id),{order,names,links}=model;
 const pages=Array.from(document.querySelectorAll('main section')),pop=$('viewer');
 const pictures=document.querySelectorAll('image[data-src]')
@@ -8904,33 +8899,57 @@ if ('IntersectionObserver' in window) {
  pictures.forEach(image=>observer.observe(image))
  window.addEventListener('beforeprint',()=>pictures.forEach(loadImage))
 }else pictures.forEach(loadImage)
-pages.forEach((page,i)=>{
- const [title,copy]=notes[i]
- const caption=document.createElement('article'),heading=document.createElement('h2'),text=document.createElement('p')
+const highlights={
+ "0": [
+  "工业巡检协作",
+  "我负责头显与 PC 端的概念设计，重点解决现场异常如何交接。"
+ ],
+ "9": [
+  "先核对机台，再开始点检",
+  "相邻机台外形相似，路线终点同时显示设备编号与位置。"
+ ],
+ "11": [
+  "一次只看一个步骤",
+  "把当前检查项放在视线内，完成后再展开下一项。"
+ ],
+ "14": [
+  "让工单保留现场标记",
+  "维修人员可以对照照片上的标注和语音记录，确认异常部位。"
+ ],
+ "19": [
+  "交付范围",
+  "头显端 9 个界面，PC 端 12 个界面，另含双端原型和设计规范。"
+ ]
+}
+for (const [i, [title, copy]] of Object.entries(highlights)) {
+ const caption=document.createElement('article'), heading=document.createElement('h2'), text=document.createElement('p')
  caption.className='mobileCaption'
- heading.textContent=i===0?page.getAttribute('aria-label').replace(/^1　/,''):title
+ heading.textContent=title
  text.textContent=copy
  caption.append(heading,text)
- page.after(caption)
-})
-let current=0,showing=0,queued=false,lastFocus=null;
+ pages[i].after(caption)
+}
+let requestedPage=-1,current=0,showing=0,queued=false,lastFocus=null;
 function navigate(n){
  n=Math.min(Math.max(0,n),pages.length-1);
- pages[n].scrollIntoView({block:'start'});$('jump').value=String(n);current=n;
+ requestedPage=n;pages[n].scrollIntoView({block:'start'});queue()
 }
 function watch(){
  queued=false;
- const y=innerHeight*.43;
+ const y=document.querySelector('header').offsetHeight+Math.min(135,innerHeight*.36);
  let i=0;
  for(let it=0;it<pages.length;it++){if(pages[it].getBoundingClientRect().top<=y)i=it;}
  if(scrollY<8)i=0;
- if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)i=pages.length-1;
- current=i;note(i);followMovie();$('jump').value=String(i);$('progress').style.width=(100*(i+1)/pages.length)+'%';
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)i=requestedPage>=0&&pages[requestedPage].getBoundingClientRect().top>=document.querySelector('header').offsetHeight-2?requestedPage:pages.length-1;
+ current=i;followMovie();
+ $('num').textContent=String(i+1).padStart(2,'0')+' / '+pages.length;
+ $('previous').disabled=i===0;$('following').disabled=i===pages.length-1;
+ $('jump').value=String(i);$('progress').style.width=(100*(i+1)/pages.length)+'%';
 }
 const queue=()=>{if(!queued){queued=true;requestAnimationFrame(watch)}};
 window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',queue);
-$('start').onclick=()=>navigate(0);$('previous').onclick=()=>navigate(current-1);$('following').onclick=()=>navigate(current+1);
-$('indexBtn').onclick=()=>navigate(3);$('jump').onchange=e=>{navigate(+e.target.value);e.target.blur()};
+$('previous').onclick=()=>navigate(current-1);$('following').onclick=()=>navigate(current+1);
+$('jump').onchange=e=>{navigate(+e.target.value);e.target.blur()};
 function scale(v){
  $('stage').classList.toggle('big',v);$('zoom').textContent=v?'适应窗口':'放大';
  $('stage').scrollTop=0;$('stage').scrollLeft=0
@@ -8980,7 +8999,7 @@ function preview(id){
 const slide=inc=>preview(order[(showing+inc+order.length)%order.length]);
 $('shelf').addEventListener('click',e=>{
  const target=e.target.closest('button.tap');if(!target)return;
- if(target.dataset.frame)preview(target.dataset.frame);else if(target.dataset.film)$('goFilm').click();else if(target.dataset.section){const p=Number(target.dataset.section);navigate(p===1?0:p)};
+ if(target.dataset.frame)preview(target.dataset.frame);else if(target.dataset.film)playFilm();else if(target.dataset.section){const p=Number(target.dataset.section);navigate(p===1?0:p)};
 });
 $('exit').onclick=()=>pop.close();pop.addEventListener('close',()=>{document.documentElement.classList.remove('open');$('scene').removeAttribute('src');if(lastFocus)lastFocus.focus({preventScroll:true})});
 $('demo').onclick=()=>{fromDemo=true;preview('nav')};$('back').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
@@ -8990,15 +9009,14 @@ $('zoom').onclick=()=>scale(!$('stage').classList.contains('big'));
 async function screenToggle(){
  try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{}
 }
-if(!document.documentElement.requestFullscreen){$('wide').style.display='none';$('screen').style.display='none'}
-$('wide').onclick=screenToggle;$('screen').onclick=screenToggle;
-document.addEventListener('fullscreenchange',()=>{$('wide').textContent=$('screen').textContent=document.fullscreenElement?'退出全屏':'全屏'});
+if(!document.documentElement.requestFullscreen){$('screen').style.display='none'}
+screenToggle;$('screen').onclick=screenToggle;
+document.addEventListener('fullscreenchange',()=>{$('screen').textContent=document.fullscreenElement?'退出全屏':'全屏'});
 document.addEventListener('keydown',e=>{
  if(e.target.tagName==='SELECT'||e.ctrlKey||e.altKey||e.metaKey)return;
  const key=e.key.toLowerCase();
  if(e.target.tagName==='INPUT'&&key!==' ')return;
  if(key==='escape'&&reel.classList.contains('immersive')){toggleCinema();return}
- if(key==='n'&&!pop.open){toggleCoach($('sideNotes').hidden);return}
  if(!pop.open&&onStage()&&key===' '){toggleMovie();e.preventDefault();return}
  if(!pop.open&&onStage()&&key==='f'){toggleCinema();e.preventDefault();return}
  if((document.fullscreenElement===reel||reel.classList.contains('immersive'))&&(key==='arrowleft'||key==='arrowright')){film.currentTime=Math.max(0,Math.min(27.99,film.currentTime+(key==='arrowleft'?-3:3)));e.preventDefault();return}
@@ -9011,7 +9029,7 @@ document.addEventListener('keydown',e=>{
 
 const reel=$('showcase'),film=$('film'),range=$('scrub'),chapters=Array.from($('chapters').querySelectorAll('button'));
 const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-let playingAllowed=!reduce,uiUpdate=0,activeClip=false,activeNote=-1,autoSeek=false;
+let playingAllowed=!reduce,uiUpdate=0,activeClip=false,autoSeek=false;
 let fromMovie=false,fromDemo=false;
 let technician=false;
 pop.addEventListener('close',()=>{fromMovie=fromDemo=false;technician=false;$('hint').textContent='点击界面热点跳转 · 模拟演示';$('exit').textContent='返回介绍'});
@@ -9127,18 +9145,6 @@ function followMovie(){
  if(visible!==activeClip){activeClip=visible;if(visible&&playingAllowed&&!film.ended)playNow();if(!visible)film.pause()}
 }
 function goClip(t){film.currentTime=Math.min(27.99,t);playNow();paintMovie()}
-function note(n){
- if(n===activeNote)return;
- activeNote=n;const [title,script,extra]=notes[n];
- $('noteNum').textContent=n===1?'产品短片   /   28 秒':'讲解提示    /    '+String(n===0?1:n).padStart(2,'0');
- $('noteTitle').textContent=title;$('noteText').textContent=script;$('cueText').textContent=extra;
- $('sideNotes').scrollTop=0;
- $('noteNext').textContent=n===19?'回到封面':'下一屏 →'
-}
-function toggleCoach(v){
- const keep=current;document.body.classList.toggle('coach',v);$('sideNotes').hidden=!v;$('notesBtn').setAttribute('aria-pressed',String(v));
- note(keep);pages[keep].scrollIntoView({block:'start',behavior:'instant'});queue()
-}
 function toggleCinema(){
  if(document.fullscreenElement===reel){return document.exitFullscreen().catch(()=>{})}
  if(reel.classList.contains('immersive')){reel.classList.remove('immersive');return}
@@ -9147,21 +9153,20 @@ function toggleCinema(){
 $('vb').onclick=$('playOn').onclick=toggleMovie;
 $('zero').onclick=()=>goClip(0);
 $('cinema').onclick=toggleCinema;
-$('goFilm').onclick=()=>{playingAllowed=true;navigate(1);if(film.ended||film.currentTime>27.96)film.currentTime=0;if(onStage())playNow()};
-$('shut').onclick=()=>toggleCoach(false);
-$('notesBtn').onclick=()=>toggleCoach($('sideNotes').hidden);
-$('noteNext').onclick=()=>navigate(current===19?0:current+1);
-$('notePrev').onclick=()=>navigate(current-1);
+function playFilm(){playingAllowed=true;navigate(1);if(film.ended||film.currentTime>27.96)film.currentTime=0;if(onStage())playNow()};
 $('proceed').onclick=async()=>{if(document.fullscreenElement===reel)await document.exitFullscreen().catch(()=>{});reel.classList.remove('immersive');film.pause();navigate(2)};
 for(const b of chapters)b.onclick=()=>goClip(Number(b.dataset.when));
 range.addEventListener('input',()=>{autoSeek=true;film.currentTime=+range.value;paintMovie()});
 range.addEventListener('change',()=>{autoSeek=false;paintMovie()});
 for(const name of ['play','pause','timeupdate','loadedmetadata','seeked'])film.addEventListener(name,paintMovie);
 film.addEventListener('ended',()=>{playingAllowed=false;paintMovie()});
-film.addEventListener('error',()=>{$('noFilm').hidden=false;$('saveFilm').hidden=false;playingAllowed=false;film.pause()});
+film.addEventListener('error',()=>{$('noFilm').hidden=false;playingAllowed=false;film.pause()});
 document.addEventListener('visibilitychange',followMovie);
 document.addEventListener('fullscreenchange',()=>requestAnimationFrame(followMovie));
 pop.addEventListener('close',followMovie);
-$('saveFilm').href=film.src='media/demo.mp4';film.muted=true;volumeUI();paintMovie();watch();
+film.src='media/demo.mp4';film.muted=true;volumeUI();paintMovie();watch();
 
+document.addEventListener('contextmenu',event=>{
+ if(event.target.closest('.sheet img, #shelf svg, #scene, #film, .oldScreen'))event.preventDefault()
+})
 </script></body></html>
