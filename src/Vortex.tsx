@@ -1,140 +1,160 @@
-import { useEffect, useRef } from 'react'
-import painting from './assets/vortex.webp'
+import { useLayoutEffect, useRef } from 'react'
+import { bloom, prism, ribbon } from './Optics'
+
+function ease(value: number) {
+  const t = Math.min(1, Math.max(0, value))
+  return t * t * (3 - 2 * t)
+}
 
 export default function Vortex() {
   const ref = useRef<HTMLCanvasElement>(null)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const canvas = ref.current!
-    const context = canvas.getContext('2d')
-    if (!context) return
-    const ctx = context
-    const image = canvas.parentElement!.querySelector('img')!
-
+    const ctx = canvas.getContext('2d')
+    const page = canvas.parentElement!
+    const links = document.querySelectorAll<HTMLAnchorElement>('.dock a')
+    const letter = page.querySelector<SVGElement>('.studio')!
+    const title = page.querySelector('h1')!
     const reduce = matchMedia('(prefers-reduced-motion: reduce)')
-    const colors = ['#ff8f4e', '#ffdab0', '#738fff', '#4286ff', '#70f4ff', '#c2faff']
-    const strands = Array.from({ length: 560 }, (_, i) => ({
-      angle: i % 6 * Math.PI / 3 + (Math.random() - .5) * .75,
-      distance: Math.random() * 8,
-      light: Math.random(),
-      color: colors[i % 6],
-    }))
-    let width = 0, height = 0, top = 0, frame = 0, last = 0
-    let hover = 0, bloom = 0, travel = 0
+    const sections = ['hero', 'about', 'projects', 'contact'].map(id => document.getElementById(id)!)
+    const stops = ['.grip', '.anchor', '.endpoint'].map(selector => page.querySelector(selector)!)
+    const paths = [0, 1].map(() => document.createElementNS('http://www.w3.org/2000/svg', 'path'))
+    let lengths: number[], sizes: number[], starts: number[], gripX = 0, compact = false
+    let frame = 0, active = -1, finished = false, radius = 0, last = 0
+    let hover = 0, open = 0, gaze = 0, angle = 0, timer = 0
 
     function draw(now: number) {
       frame = 0
-      const elapsed = Math.min(48, now - last)
+      const y = window.scrollY
+      const current = starts.filter(top => top <= y + innerHeight * .5).length - 1
+      if (current !== active) {
+        active = current
+        links.forEach(link => {
+          if (link.hash === '#' + sections[active]?.id) link.setAttribute('aria-current', 'location')
+          else link.removeAttribute('aria-current')
+        })
+      }
+      if (!ctx || reduce.matches || (finished && y >= starts[2])) return
+      finished = y >= starts[2]
+      const i = y < starts[1] ? 0 : 1
+      const end = starts[i + 1]
+      const u = Math.min(1, 1 + (y - end) / Math.min(end - starts[i], innerHeight))
+      const t = ease(i ? u + u * (1 - u) * .45 : u)
+      const path = paths[i]
+      const length = lengths[i]
+      const pos = path.getPointAtLength(t * length)
+      const elapsed = Math.min(now - last, 48)
       last = now
-      const target = Math.min(1, Math.max(0, (scrollY - top) / height))
-      const ease = 1 - Math.exp(-elapsed / 90)
-      travel += (target - travel) * ease
-      bloom += (hover - bloom) * ease
-      ctx.clearRect(0, 0, width, height)
+      open = hover ? Math.min(1, open + elapsed / 850) : Math.max(0, open - elapsed / 540)
+      angle += (gaze - angle) * (1 - Math.exp(-elapsed / 130))
+      const flight = Math.sin(t * Math.PI)
+      const spread = ease(open) * (1 - ease(t * 4))
+      const side = sizes[i] + (sizes[i+1] - sizes[i]) * t
+      const clearance = i && compact ? ease((pos.y - starts[2] + 58) / 90) : 1
+      const face = side + Math.min(radius * .117, 44) * flight * clearance
+      const twist = (i ? -1 : 1) * t * Math.PI + angle * spread * .04
+      canvas.style.transform = 'translate3d(' + (pos.x-radius) + 'px,' + (pos.y-radius) + 'px,0)'
+      letter.style.setProperty('--trace', String(i ? 1 : ease((t - .18) / .72)))
+      sections[0].style.setProperty('--bloom', String(spread))
+      ctx.clearRect(-radius, -radius, 2 * radius, 2 * radius)
+      ctx.save()
       ctx.globalCompositeOperation = 'lighter'
-      ctx.lineCap = 'round'
-      if (reduce.matches || target === 1 || (!hover && bloom < .001 && target === 0 && travel < .001)) {
-        image.style.opacity = ''
-        travel = target
-        return
+      if (spread > .001) bloom(ctx, radius * .89 * spread, spread, angle, pos.x)
+      if (flight > .001) {
+        const distance = Math.min(length * t, radius * .86 * Math.sqrt(flight))
+        const tail = Array.from({length: 53}, (_, j) => {
+          const p = path.getPointAtLength(length * t - j / 52 * distance)
+          return { x: p.x - pos.x, y: p.y - pos.y }
+        })
+        ribbon(ctx, tail, Math.sqrt(flight), twist * 2, radius * .14 * flight * (.16 + .84 * clearance))
       }
-      const pulse = Math.sin(Math.PI * travel)
-      const flight = Math.sin(Math.PI * Math.min(1, travel * 1.45))
-      const x = width * (.735 - .15 * travel)
-      const y = height * (.47 + .44 * travel)
-      const glow = pulse + bloom * .68
-      const radius = height * (.85 + bloom * .25)
-      image.style.opacity = String(1 - flight * .75)
-      const halo = ctx.createRadialGradient(x, y, 0, x, y, height * .47)
-      halo.addColorStop(0, 'rgba(255,198,135,0)')
-      halo.addColorStop(.24, 'rgba(255,162,79,.28)')
-      halo.addColorStop(.56, 'rgba(41,151,255,.16)')
-      halo.addColorStop(1, 'rgba(21,74,237,0)')
-      ctx.globalAlpha = Math.min(1, glow)
-      ctx.fillStyle = halo
-      ctx.fillRect(0, 0, width, height)
-
-      // Trace the bright edges of six ribbons down the tunnel.
-      const strength = flight + .34 * bloom
-      if (strength > .001) {
-        for (let arm = 0; arm < 6; arm++) {
-          ctx.strokeStyle = colors[arm]
-          for (let i = 0; i < 18; i++) {
-            ctx.beginPath()
-            for (let j = 0; j <= 88; j++) {
-              const z = 10 * Math.exp(-j * .045)
-              const theta = arm * Math.PI / 3 + 1.38 * Math.log(z) + travel * 2.4 + bloom * .25
-                + .27 * Math.sin(z * .72 + i * .07 + arm + travel * 4)
-                + .08 * Math.sin(i * .4 + z * .4 - travel * 3) + i * .015
-              const r = radius / z
-              ctx.lineTo(x + Math.cos(theta) * r, y + Math.sin(theta) * r * .84)
-            }
-            ctx.lineWidth = i < 4 ? 17 * (5 - i) : (i % 3 === 0 ? 2.4 : .75)
-            ctx.globalAlpha = strength * (i < 4 ? .052 : .32 + .22 * Math.cos(i))
-            ctx.stroke()
-          }
-        }
-      }
-
-      // The camera advances down a helical tube. Near filaments sweep past faster.
-      for (const s of strands) {
-        const depth = (s.distance + 8 - travel * 7 - bloom * .7) % 8 + .18
-        const a = s.angle + travel * 2.4 + bloom * .25
-        const tail = .006 + pulse * (.08 + s.light * .33)
-        ctx.beginPath()
-        for (let i = 0; i <= 5; i++) {
-          const z = depth + i / 5 * tail
-          const theta = a + 1.38 * Math.log(z)
-          const r = radius / z
-          ctx.lineTo(x + Math.cos(theta) * r, y + Math.sin(theta) * r * .84)
-        }
-        ctx.strokeStyle = s.color
-        ctx.globalAlpha = Math.min(1, (.12 + glow * 1.2) * s.light * (1 - depth / 8.18))
-        ctx.lineWidth = .52 + Math.min(3, 2.5 / depth) * s.light
-        ctx.stroke()
-      }
-      if (Math.abs(hover - bloom) + Math.abs(target - travel) > .001) queue()
+      prism(ctx, face, flight, twist, spread)
+      ctx.restore()
+      if (hover !== open || (hover && Math.abs(gaze - angle) > .002)) queue()
     }
     function queue() {
       if (!frame) frame = requestAnimationFrame(draw)
     }
-    function resize() {
-      const rect = canvas.getBoundingClientRect()
-      width = rect.width
-      height = rect.height
-      top = rect.top + scrollY
-      const scale = Math.min(devicePixelRatio, 1.6)
-      canvas.width = width * scale
-      canvas.height = height * scale
-      ctx.scale(scale, scale)
+    function measure() {
+      finished = false
+      const root = page.getBoundingClientRect()
+      starts = sections.map(section => section.getBoundingClientRect().top + scrollY)
+      if (!ctx || reduce.matches) {
+        letter.style.removeProperty('--trace')
+        sections[0].style.removeProperty('--bloom')
+        open = hover = 0
+        queue()
+        return
+      }
+      const boxes = stops.map(stop => stop.getBoundingClientRect())
+      const x = boxes.map(box => box.left - root.left + box.width / 2)
+      const y = boxes.map(box => box.top - root.top + box.height / 2)
+      sizes = boxes.map(box => box.width)
+      gripX = x[0]
+      compact = root.width < 761 || matchMedia('(max-aspect-ratio: 4/5)').matches
+      radius = Math.round(Math.min(420, innerHeight * .46, Math.max(168, root.width * .27)))
+      const pixels = Math.round(2 * radius * Math.min(1.75, devicePixelRatio))
+      canvas.width = canvas.height = pixels
+      canvas.style.width = canvas.style.height = radius * 2 + 'px'
+      ctx.setTransform(pixels/(2*radius), 0, 0, pixels/(2*radius), pixels/2, pixels/2)
+      const edge = root.width - (compact ? 11 : root.width * .054)
+      const bend = Math.min(innerHeight * .32, root.width * .2)
+      paths[0].setAttribute('d', `M${x[0]},${y[0]} C${x[0]},${y[0]+bend} ${x[1]+bend},${y[1]-bend} ${x[1]},${y[1]}`)
+      const space = compact ? Math.min(120, innerHeight * .14) : innerHeight * .36
+      const curl = root.width * (compact ? .48 : .62)
+      const low = y[2] - space
+      paths[1].setAttribute('d', `M${x[1]},${y[1]} C${edge},${y[1]-bend*.42} ${edge},${y[1]+bend*.36} ${edge},${y[1]+bend}
+        V${low} C${edge},${low+space*.64} ${curl},${low+space*.12} ${curl},${low+space*.47}
+        S${x[2]-bend*.57},${y[2]} ${x[2]},${y[2]}`)
+      lengths = paths.map(path => path.getTotalLength())
       queue()
     }
-    function scroll() {
-      if (!reduce.matches && (scrollY - top < height || travel < 1)) queue()
+    function leave() {
+      clearTimeout(timer)
+      hover = 0
+      queue()
     }
-    function enter(event: PointerEvent) {
-      if (event.pointerType === 'mouse') { hover = 1; queue() }
+    function exit(event: PointerEvent) {
+      if (event.pointerType === 'mouse') leave()
     }
-    function leave() { hover = 0; queue() }
-    resize()
-    canvas.addEventListener('pointerenter', enter)
-    canvas.addEventListener('pointerleave', leave)
-    window.addEventListener('scroll', scroll, { passive: true })
-    window.addEventListener('resize', resize)
-    reduce.addEventListener('change', queue)
+    function move(event: PointerEvent) {
+      if (!ctx || reduce.matches || !gripX || scrollY > starts[1] * .13) return
+      const touch = event.pointerType !== 'mouse'
+      if (touch && event.type !== 'pointerdown') return
+      const x = event.clientX, y = event.pageY
+      const onTitle = event.target === title
+      const onArm = x > gripX - radius * .33 && y > starts[1] * .2
+      if ((!onTitle && !onArm) || (event.target as Element).closest('a')) return leave()
+      if (onTitle) {
+        const rect = title.getBoundingClientRect()
+        title.style.setProperty('--spot', x - rect.left + 'px')
+      }
+      gaze = x / innerWidth * 2 - 1 + (y / starts[1] - .5) * .65
+      hover = 1
+      clearTimeout(timer)
+      if (touch) timer = window.setTimeout(leave, 1750)
+      queue()
+    }
+    const observer = new ResizeObserver(measure)
+    observer.observe(page)
+    observer.observe(stops[2].parentElement!)
+    measure()
+    sections[0].addEventListener('pointermove', move)
+    sections[0].addEventListener('pointerdown', move)
+    sections[0].addEventListener('pointerleave', exit)
+    window.addEventListener('scroll', leave, { passive: true })
+    reduce.addEventListener('change', measure)
     return () => {
+      clearTimeout(timer)
       cancelAnimationFrame(frame)
-      canvas.removeEventListener('pointerenter', enter)
-      canvas.removeEventListener('pointerleave', leave)
-      window.removeEventListener('scroll', scroll)
-      window.removeEventListener('resize', resize)
-      reduce.removeEventListener('change', queue)
+      observer.disconnect()
+      links.forEach(link => link.removeAttribute('aria-current'))
+      sections[0].removeEventListener('pointermove', move)
+      sections[0].removeEventListener('pointerdown', move)
+      sections[0].removeEventListener('pointerleave', exit)
+      window.removeEventListener('scroll', leave)
+      reduce.removeEventListener('change', measure)
     }
   }, [])
-
-  return (
-    <div className="vortex" aria-hidden="true">
-      <img src={painting} alt="" fetchPriority="high" />
-      <canvas ref={ref} />
-    </div>
-  )
+  return <canvas className="vortex" ref={ref} aria-hidden="true" />
 }

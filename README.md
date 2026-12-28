@@ -17,8 +17,8 @@ npm run dev
 
 ## 修改入口
 
-- `src/App.tsx` 维护项目顺序、个人经历、荣誉和邮箱。
+- `src/App.tsx` 维护首页、简介、项目顺序、简历和联系方式。
 - `src/index.css` 控制首页、简历、打印与移动端样式。
-- `src/Vortex.tsx` 在悬停与滚动时绘制光轨。减少动态效果模式下显示静态主视觉。
+- `src/Vortex.tsx` 控制悬停、轻触和滚动，蓝色棱镜从机械臂移动到字形曲线，再落到项目标题旁。`src/Optics.ts` 绘制折射面、绽放光纹与飞行尾迹。系统设置为减少动态效果时，页面按普通文档滚动。
 - `static/cases/` 中的 `wukong`、`adesign` 和 `pocket` 分别存放三个案例。每份 `index.html` 和同目录的 `media/` 需要一起保留。
 - Vite 从 `static/` 复制发布资源。原 `public/` 里的旧案例和其他历史素材不进入本版构建。

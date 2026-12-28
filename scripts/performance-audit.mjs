@@ -4,7 +4,7 @@ import { basename, extname, join, relative } from 'node:path'
 
 const root = process.cwd()
 const distDir = join(root, 'dist')
-const sourceFiles = ['App.tsx', 'Vortex.tsx', 'index.css'].map((name) => join(root, 'src', name))
+const sourceFiles = ['App.tsx', 'Vortex.tsx', 'Optics.ts', 'index.css'].map((name) => join(root, 'src', name))
 
 function walk(directory) {
   return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
@@ -65,7 +65,19 @@ const failures = []
 for (const file of distFiles) {
   if (statSync(file).size > 24 * 1024 * 1024) failures.push(`${relative(distDir, file)} exceeds the 24 MB upload budget`)
 }
-if (statSync(join(root, 'src', 'assets', 'vortex.webp')).size > 400 * 1024) failures.push('vortex.webp exceeds 400 KB')
+const sceneMediaBudgets = [
+  ['factory.webp', 400 * 1024],
+  ['portrait.webp', 240 * 1024],
+  ['wukong.webp', 150 * 1024],
+  ['adesign.webp', 150 * 1024],
+  ['pocket.webp', 200 * 1024],
+]
+console.log('- Portfolio scene budgets:')
+sceneMediaBudgets.forEach(([name, budget]) => {
+  const size = statSync(join(root, 'src', 'assets', name)).size
+  console.log(`  ${name}: ${formatBytes(size)} / ${formatBytes(budget)}`)
+  if (size > budget) failures.push(`${name} exceeds ${formatBytes(budget)} (${formatBytes(size)})`)
+})
 const heroMediaBudgets = [
   ['earth-mobile.mp4', 400 * 1024],
   ['earth-desktop.mp4', 1024 * 1024],

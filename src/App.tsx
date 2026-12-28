@@ -1,6 +1,9 @@
-import { useLayoutEffect, useState } from 'react'
-import { ArrowDown, ArrowDownRight, ArrowUp, ArrowUpRight, Mail, Printer } from 'lucide-react'
+import { useLayoutEffect, useRef, useState } from 'react'
+import { ArrowDownRight, ArrowUpRight, Download, MessageCircle, Printer, X } from 'lucide-react'
 import Vortex from './Vortex'
+import factory from './assets/factory.webp'
+import portrait from './assets/portrait.webp'
+import wechat from './assets/wechat-qr.jpg'
 import wukong from './assets/wukong.webp'
 import adesign from './assets/adesign.webp'
 import pocket from './assets/pocket.webp'
@@ -16,64 +19,125 @@ import awardShenzhenFiveSmall from './assets/awards/shenzhen-five-small.jpg'
 import awardSmartInnovation from './assets/awards/smart-innovation.jpg'
 import awardSupervisorTraining from './assets/awards/supervisor-training.jpg'
 
+const phone = '17759153261'
 const email = 'afee0719@gmail.com'
 const projects = [
   {
     id: 'wukong', name: '悟空移动巡检', cover: wukong, preview: inspection,
-    type: '头显巡检与工单派发 · Vision Pro / PC', role: '双端体验设计',
+    type: 'Vision Pro 与 PC 端的巡检协作', role: '双端体验设计',
     summary: '巡检员在头显里标注异常，主管在工单里就能看到要复核的部位。',
   },
   {
     id: 'adesign', name: 'A-Design 企业设计平台', cover: adesign, preview: quickPage,
-    type: '图标库、模板编辑与 Quick Page · Web', role: 'UI 团队负责人',
+    type: '图标库、模板编辑与 AI 原型工具', role: 'UI 团队负责人',
     summary: '把图标检索、模板改稿和交互原型制作放到同一个设计平台。',
   },
   {
     id: 'pocket', name: '爱口袋 6.0', cover: pocket, preview: attendance,
-    type: '员工查班与考勤体验改版 · 移动端', role: '信息架构、交互与视觉设计',
+    type: '员工查班与考勤的移动端改版', role: '信息架构、交互与视觉设计',
     summary: '把班次放在打卡入口旁，员工上班前能核对时间，打卡后能查到记录。',
   },
 ]
 
-function Header({ resume }: { resume: boolean }) {
+function Navigation({ resume, onChat }: { resume: boolean; onChat: () => void }) {
   return (
-    <header className="masthead frame">
-      <a className="brand" href="#hero"><strong>AFEE</strong><span>张海涛</span></a>
-      <nav aria-label="主导航">
-        <a href="#projects">{resume ? '返回项目' : '代表项目'}</a>
-        <a href="#resume" aria-current={resume ? 'page' : undefined}>关于与简历</a>
-        <a href="#contact" className="contact-link"><Mail size={16} />联系我</a>
-      </nav>
-    </header>
+    <nav className="dock" aria-label="主导航">
+      <a href="#hero" aria-label="AFEE 首页">AFEE</a>
+      <a href="#about" aria-label="About 个人简介">ABOUT</a>
+      <a href="#projects" aria-label="Work 代表项目">WORK</a>
+      <a href="#resume" aria-label="CV 网页版简历" aria-current={resume ? 'page' : undefined}>CV</a>
+      <a href="#contact" aria-label="Contact 联系方式">CONTACT</a>
+      <button onClick={onChat} aria-label="微信联系" title="微信联系"><MessageCircle /></button>
+    </nav>
+  )
+}
+
+function Letterform() {
+  return (
+    <svg className="studio" viewBox="0 0 600 460" aria-hidden="true">
+      <defs>
+        <linearGradient id="ink" x1="0" y1="0" x2=".62" y2="1">
+          <stop stopColor="#fff" />
+          <stop offset=".58" stopColor="#d6d8dc" />
+          <stop offset="1" stopColor="#888e99" />
+        </linearGradient>
+        <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="1" cy="1" r="1.15" fill="#c6cbd4" opacity=".21" />
+        </pattern>
+      </defs>
+      <rect width="600" height="460" fill="url(#points)" />
+      <g fill="none" stroke="#9fa7b9" opacity=".38">
+        <path d="M26 80H561 M56 380H575 M46 320H561 M281 30L67 427 M444 30L511 427" />
+        <path strokeDasharray="4 5" d="M332 20V434 M139 24V428 M490 25V428 M58 257H566" />
+      </g>
+      <path className="contour" pathLength="1" fill="url(#ink)" fillRule="evenodd" stroke="#488aff" strokeWidth="2"
+        d="M93 380L225 135Q253 80 315 80H452L503 380H399L391 320H237L207 380Z M269 257H382L368 150H325Q318 150 314 162Z" />
+      <g className="nodes" stroke="#428aff" strokeWidth="2" fill="#f8f9fb">
+        <path d="M231 80H399 M203 178L247 92" />
+        <circle cx="231" cy="80" r="5" /><circle cx="399" cy="80" r="5" />
+        <circle cx="203" cy="178" r="5" /><circle cx="247" cy="92" r="5" />
+        {[[225,135],[452,80],[503,380],[399,380],[391,320],[237,320],[207,380],[93,380],[269,257],[382,257],[368,150],[325,150],[314,162]].map(([x,y]) =>
+          <rect key={x} x={x - 4} y={y - 4} width="8" height="8" />)}
+        <rect className="anchor" x="309" y="74" width="12" height="12" fill="#347bff" stroke="white" />
+      </g>
+      <path className="pointer" d="M322 89L335 133L342 117L359 113Z" fill="#0b0c0e" stroke="white" strokeWidth="3" strokeLinejoin="round" />
+    </svg>
   )
 }
 
 function Home() {
   return (
-    <main>
-      <section className="intro" aria-labelledby="direction">
-        <Vortex />
-        <div className="frame intro-copy">
-          <p className="eyebrow" lang="en"><i /> PORTFOLIO <span>2026</span></p>
-          <h1 id="direction">企业产品体验设计<br /><em>&amp;</em> 设计管理</h1>
-          <p className="bio">我是张海涛，富士康 UI 设计主管。<br />专注工业巡检、设计工具与员工服务体验。</p>
-          <a className="explore" href="#projects"><span><ArrowDown size={18} /></span>浏览项目</a>
+    <main className="journey">
+      <section className="cover" id="hero" aria-labelledby="direction" tabIndex={-1}>
+        <div className="factory">
+          <picture>
+            <source media="(max-aspect-ratio: 4/5)" srcSet={portrait} />
+            <img src={factory} alt="" fetchPriority="high" />
+          </picture>
+          <span className="grip" aria-hidden="true" />
+        </div>
+        <header className="masthead frame">
+          <a className="brand" href="#hero"><strong>AFEE</strong><span>张海涛</span></a>
+          <a className="skip" href="#projects">查看作品 <ArrowDownRight size={17} /></a>
+        </header>
+        <div className="headline frame">
+          <p className="edition" lang="en">UI/UX DESIGN <i /> 2026</p>
+          <h1 id="direction">PORTFOLIO</h1>
+          <p className="tagline">企业产品体验设计 <i /> 设计管理</p>
         </div>
       </section>
-      <section className="frame works" id="projects" tabIndex={-1} aria-label="代表项目">
+      <section id="about" tabIndex={-1} aria-labelledby="about-title">
+        <div className="profile frame">
+          <div className="identity">
+            <h2 className="display" id="about-title">ABOUT ME</h2>
+            <h3>张海涛 <span>AFEE</span></h3>
+            <p className="role">富士康 UI 设计主管 <i /> 深圳</p>
+            <p className="bio">我为制造业团队设计数字产品。做巡检系统时，我把头显里的异常标记带进电脑端工单，让主管打开工单就能看到需要复核的部位。</p>
+            <p className="bio">我负责团队的设计评审，也和同事一起把常用的交互规则整理成组件与模板。</p>
+            <a className="action" href="#resume">查看网页版简历 <ArrowUpRight size={18} /></a>
+          </div>
+          <Letterform />
+        </div>
+      </section>
+      <section className="works frame" id="projects" tabIndex={-1} aria-labelledby="project-title">
+        <div className="project-intro">
+          <h2 className="display" id="project-title">SELECTED WORK</h2>
+          <span className="endpoint" aria-hidden="true" />
+        </div>
         <div className="gallery">
           {projects.map((project, i) => (
             <a key={project.id} id={'work-' + project.id} className="project" href={'./cases/' + project.id + '/index.html'}>
-              <h2><span>0{i + 1}</span>{project.name}<ArrowUpRight size={21} /></h2>
               <div className="art">
-                <img src={project.cover} alt="" />
+                <img src={project.cover} alt="" loading="lazy" />
                 <img className="product" width="1080" height="608" src={project.preview} alt="" loading="lazy" />
               </div>
+              <h3><span>0{i + 1}</span>{project.name}<ArrowUpRight size={21} /></h3>
               <p>{project.type}</p>
             </a>
           ))}
         </div>
       </section>
+      <Vortex />
     </main>
   )
 }
@@ -171,7 +235,7 @@ function Resume() {
     </li>
   ))
   return (
-    <main className="resume frame">
+    <main className="resume frame" id="resume" tabIndex={-1}>
       <div className="resume-top">
         <h1>张海涛 <span>AFEE</span></h1>
         <button type="button" onClick={() => window.print()}><Printer size={17} />打印 / 保存 PDF</button>
@@ -216,17 +280,15 @@ function Resume() {
   )
 }
 
-function Footer() {
+function Footer({ onChat }: { onChat: () => void }) {
   return (
-    <footer id="contact" className="frame" tabIndex={-1}>
-      <div className="reach">
-        <h2>联系我 <ArrowDownRight size={22} /></h2>
-        <a href={'mailto:' + email}>{email}</a>
-      </div>
-      <div className="credits">
-        <span>© 2026 AFEE · 张海涛</span>
-        <a href="#resume">关于与简历 <ArrowUpRight size={16} /></a>
-        <a href="#hero" aria-label="返回首页顶部"><ArrowUp size={19} /></a>
+    <footer id="contact" tabIndex={-1}>
+      <h2 className="display">CONTACT</h2>
+      <a href={'tel:' + phone}>{phone}</a>
+      <a href={'mailto:' + email}>{email}</a>
+      <div className="contact-actions">
+        <button className="action" onClick={onChat}><MessageCircle size={18} />微信联系</button>
+        <a className="action" href="#resume">查看网页版简历 <ArrowUpRight size={18} /></a>
       </div>
     </footer>
   )
@@ -234,7 +296,9 @@ function Footer() {
 
 export default function App() {
   const [hash, setHash] = useState(location.hash)
-  const resume = /^#(about|ability|leadership|resume|recruiter)/.test(hash)
+  const resume = /^#(ability|leadership|resume|recruiter)/.test(hash)
+  const qr = useRef<HTMLDialogElement>(null)
+  const showChat = () => qr.current?.showModal()
   useLayoutEffect(() => {
     function route() { setHash(location.hash) }
     window.addEventListener('hashchange', route)
@@ -248,10 +312,10 @@ export default function App() {
       location.replace('./cases/' + oldProject + '/index.html')
       return
     }
-    document.title = '张海涛 AFEE · ' + (resume ? '关于与简历' : '产品设计作品集')
+    document.title = '张海涛 AFEE · ' + (resume ? '网页版简历' : 'PORTFOLIO')
     const target = document.getElementById(hash.slice(1))
     if (target) {
-      target.scrollIntoView({ block: 'start', behavior: hash.includes('-') ? 'instant' : 'auto' })
+      target.scrollIntoView({ block: 'start', behavior: hash.includes('-') || resume ? 'instant' : 'auto' })
       target.focus({ preventScroll: true })
     } else if (hash) {
       window.scrollTo({ top: 0, behavior: 'instant' })
@@ -259,10 +323,22 @@ export default function App() {
   }, [hash, resume])
 
   return (
-    <div id="hero" className={resume ? 'is-resume' : ''}>
-      <Header resume={resume} />
+    <>
+      <Navigation resume={resume} onChat={showChat} />
       {resume ? <Resume /> : <Home />}
-      <Footer />
-    </div>
+      <Footer onChat={showChat} />
+      <dialog ref={qr} aria-label="微信联系" onClick={event => {
+        if (event.target === qr.current) qr.current?.close()
+      }}>
+        <div>
+          <button className="close" aria-label="关闭" onClick={() => qr.current?.close()}><X size={20} /></button>
+          <h2>微信联系</h2>
+          <img src={wechat} alt="张海涛的微信二维码" loading="lazy" />
+          {location.protocol === 'file:'
+            ? <a href={wechat} target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> 查看二维码原图</a>
+            : <a href={wechat} download="AFEE-WeChat.jpg"><Download size={16} /> 保存二维码</a>}
+        </div>
+      </dialog>
+    </>
   )
 }
