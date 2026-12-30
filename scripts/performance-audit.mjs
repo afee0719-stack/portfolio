@@ -66,11 +66,11 @@ for (const file of distFiles) {
   if (statSync(file).size > 24 * 1024 * 1024) failures.push(`${relative(distDir, file)} exceeds the 24 MB upload budget`)
 }
 const sceneMediaBudgets = [
-  ['factory.webp', 400 * 1024],
-  ['portrait.webp', 240 * 1024],
-  ['wukong.webp', 150 * 1024],
-  ['adesign.webp', 150 * 1024],
-  ['pocket.webp', 200 * 1024],
+  ['showcase/arm.webp', 400 * 1024],
+  ['showcase/key.webp', 240 * 1024],
+  ['showcase/workspace.webp', 160 * 1024],
+  ...['system', 'factory', 'mobile', 'grid-8', 'grid-6', 'headset', 'order', 'schedule', 'location', 'check-in']
+    .map(name => ['showcase/' + name + '.webp', 150 * 1024]),
 ]
 console.log('- Portfolio scene budgets:')
 sceneMediaBudgets.forEach(([name, budget]) => {
