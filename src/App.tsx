@@ -1,9 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import {
   ArrowDown, ArrowDownRight, ArrowLeft, ArrowRight, ArrowUp, ArrowUpRight, Check,
-  ChevronLeft, ChevronRight, Copy, Mail, Maximize2, Phone, Printer, Trophy, X,
+  ChevronLeft, ChevronRight, Copy, Mail, Maximize2, Phone, Printer, Trophy, X, ZoomIn, ZoomOut,
 } from 'lucide-react'
-import Vortex from './Vortex'
+import ProjectFan from './ProjectFan'
 import arm from './assets/showcase/arm.webp'
 import workspace from './assets/showcase/workspace.webp'
 import keycap from './assets/showcase/key.webp'
@@ -32,39 +32,39 @@ const email = 'afee0719@gmail.com'
 const projects = [
   {
     id: 'adesign', name: 'A-Design 企业设计平台', short: 'A-Design', cover: system,
-    role: 'UI 团队负责人', scope: '规范与原型设计',
-    summary: '图标跨分类复用，改文案时保留模板版式。',
-    contribution: '负责团队评审，主导图标检索、模板编辑与 Quick Page 原型设计。',
-    category: 'A-DESIGN　 /　 QUICK PAGE', question: ['图表和排行，', '各该占多宽？'],
-    description: '我用同一组数据做了两种布局。查看趋势时，把更多空间留给折线和柱形。对照区域排名时，两栏改成等宽。',
+    role: 'UI 团队负责人', scope: '设计系统与原型',
+    summary: '产品经理输入需求生成看板，设计师在同一份原型里调整布局，共同验证操作。',
+    contribution: '主持设计评审，主导图标跨分类检索、模板原位编辑和 Quick Page 的交互设计。',
+    category: 'A-DESIGN　 /　 QUICK PAGE', question: ['同一组数据，', '评审时先看什么？'], preview: '比较两种布局',
+    description: '我用 12 栏栅格设计看板。看样本分布时，柱状图占 8 栏。需要同时核对区域排行时，两边各占 6 栏。切换布局时，其他模块保持原位。',
     views: [
-      { label: '图表优先  8 : 4', image: wide, caption: '图表占 8 列，先看样本分布的变化。' },
-      { label: '等宽对照  6 : 6', image: even, caption: '左右各 6 列，同时核对分布和排行。' },
+      { label: '图表优先  8 : 4', image: wide, focus: '46% 58%', caption: '分布图加宽，柱形之间的间距拉开。' },
+      { label: '等宽对照  6 : 6', image: even, focus: '46% 58%', caption: '排行区域加宽，便于比较各区域的差距。' },
     ],
   },
   {
     id: 'wukong', name: '悟空移动巡检', short: '悟空移动巡检', cover: factory,
     role: '双端体验设计', scope: '概念设计',
-    summary: '让巡检员和派单主管看到同一处异常。',
-    contribution: '设计 9 个头显界面和 12 个 PC 界面，串联现场取证与主管派单。',
-    category: 'WUKONG　 /　 VISION PRO + PC', question: ['派单时，怎样看清', '现场的异常位置？'],
-    description: '我把照片、语音和标注放进同一张工单。巡检员在头显里圈出主轴异常位置，主管在 PC 端对照原图，决定派给哪个维修组。',
+    summary: '让专家标注随工单传递，主管派单和机修复核时都能对照同一张现场照片。',
+    contribution: '设计头显与 PC 端概念原型，串联现场取证、远程标注与主管派单。',
+    category: 'WUKONG　 /　 VISION PRO + PC', question: ['主轴有异响，', '机修该查哪里？'], preview: '对照头显与工单',
+    description: '仅凭「主轴异响」四个字，机修人员很难判断要检查哪个部件。我让现场照片保留远程专家的标注，连同巡检员的语音记录一起进入工单。',
     views: [
-      { label: '头显标注', image: headset, caption: '巡检员在主轴照片上标记异响位置。' },
-      { label: 'PC 端派单', image: order, caption: '主管核对同一处标记和语音，再选维修组。' },
+      { label: '头显标注', image: headset, focus: '54% 39%', caption: '专家圈出轴承盖，巡检员确认异常等级。' },
+      { label: 'PC 端派单', image: order, focus: '44% 46%', caption: '主管对照原图标注和语音记录，选择维修组。' },
     ],
   },
   {
     id: 'pocket', name: '爱口袋 6.0', short: '爱口袋 6.0', cover: mobile,
-    role: '移动产品', scope: '信息架构与交互设计',
-    summary: '把查班、打卡和记录放进同一条操作路径。',
-    contribution: '负责信息架构、交互与视觉设计，重排班次、打卡和记录入口。',
-    category: 'IPOCKET 6.0　 /　 MOBILE', question: ['上班前，', '先看班次再打卡。'],
-    description: '员工要先知道今天几点上班、在哪里能打卡。我把班次和打卡放在一起，提交前确认考勤范围，成功后显示时间和记录入口。',
+    role: '移动端体验设计', scope: '员工服务',
+    summary: '比较三种班表布局后，我把打卡键放在上下班时间之间，方便员工核对当天班次。',
+    contribution: '负责信息架构、交互与视觉设计。比较三种班表布局，设计定位等待和识别失败后的重试流程。',
+    category: 'IPOCKET 6.0　 /　 MOBILE', question: ['已经到岗，', '现在能打卡吗？'], preview: '查看打卡流程',
+    description: '员工到岗后，最关心自己是否在考勤范围内。我缩小地图，把原先藏在地址末尾的提示移到打卡键上方。定位完成后才能打卡，人脸识别失败可以原地重试。',
     views: [
-      { label: '查班次', image: schedule, caption: '上下班时间和打卡入口在同一区域。' },
-      { label: '确认位置', image: locationView, caption: '确认已在考勤范围内，再发起打卡。' },
-      { label: '确认结果', image: checkIn, caption: '核对打卡时间，查看当天的考勤记录。' },
+      { label: '查班次', image: schedule, focus: '0% 47%', caption: '把打卡键放在两个时刻之间，先核对班次。' },
+      { label: '确认位置', image: locationView, focus: '50% 48%', caption: '确认已在考勤范围内，再发起打卡。' },
+      { label: '确认结果', image: checkIn, focus: '100% 47%', caption: '核对打卡时间，查看当天的考勤记录。' },
     ],
   },
 ]
@@ -140,10 +140,15 @@ function About() {
           <h2 id="name">张海涛 <small>ZHANG HAITAO</small></h2>
           <h3>富士康集团 <i>·</i> UI 设计主管</h3>
           <p className="place">深圳 <i /> 2021.06 — 至今</p>
-          <p className="intro">我负责制造业数字产品的<strong>多端体验设计与团队管理</strong>，聚焦跨岗位协作，让一线人员的现场记录成为管理者可追溯的决策依据。</p>
+          <p className="intro">我带领团队设计<strong>制造业数字产品</strong>。梳理跨岗位流程时，我会对照现场人员和接手人的任务，找出交接时容易遗漏的信息。</p>
           <a className="pill" href="#resume">查看完整简历 <ArrowUpRight /></a>
         </div>
-        <figure className="workspace">
+        <figure className="workspace" onPointerMove={event => {
+          if (event.pointerType !== 'mouse') return
+          const frame = event.currentTarget
+          const { left, width } = frame.getBoundingClientRect()
+          frame.style.setProperty('--spot', (event.clientX - left) / width * 100 + '%')
+        }}>
           <img src={workspace} width="1774" height="887" loading="lazy" decoding="async"
             alt="制造业多端工作场景概念示意，头显辅助现场作业，桌面端对照设备状态与趋势，手机端确认任务。" />
           <svg className="rim" viewBox="0 0 800 400" aria-hidden="true">
@@ -154,25 +159,37 @@ function About() {
       </div>
       <dl className="expertise">
         <div>
-          <dt>多端体验设计</dt>
-          <dd><strong>头显</strong>在作业视野内提供操作指引，<strong>桌面端</strong>对照现场影像与设备数据，<strong>移动端</strong>简化录入与确认流程。</dd>
+          <dt>跨端任务设计</dt>
+          <dd><strong>头显</strong>提示当前操作，<strong>桌面端</strong>并排展示影像与设备数据，<strong>手机</strong>保留简短的录入和确认步骤。</dd>
         </div>
         <div>
           <dt>产品方案验证</dt>
-          <dd>通过交互原型推演<strong>主流程与异常分支</strong>，与业务、研发共同确定可合并的步骤和必要的复核节点。</dd>
+          <dd>用原型模拟<strong>中断、失败和重试</strong>，和研发一起确认哪些输入要保留、任务从哪一步恢复。</dd>
         </div>
         <div>
-          <dt>设计体系建设</dt>
-          <dd>主持团队设计评审，将通用交互规则纳入组件与模板规范，明确<strong>跨端复用和独立适配</strong>的边界。</dd>
+          <dt>设计评审与规范</dt>
+          <dd>主持设计评审，把反复出现的交互问题整理成<strong>组件和模板规范</strong>，明确跨端复用的边界。</dd>
         </div>
       </dl>
       <div className="honours">
         <h3><Trophy />荣誉</h3>
         {resumeAwards.slice(0,2).map(a =>
           <a href={a.image} key={a.title} target="_blank" rel="noreferrer"><time>{a.year}</time>{a.title}{a.year === '2025' ? '一等奖' : ''}</a>)}
-        <a href="#resume-awards">全部履历 <ArrowUpRight /></a>
+        <a href="#resume-awards">全部荣誉 <ArrowUpRight /></a>
       </div>
     </section>
+  )
+}
+
+function Snapshot({ slide }: { slide: typeof projects[number]['views'][number] }) {
+  const [zoomed, setZoomed] = useState(false)
+  return (
+    <button className="inspect" aria-pressed={zoomed} aria-label={'放大界面细节 · ' + slide.label}
+      onClick={() => setZoomed(!zoomed)}>
+      <img src={slide.image} alt={slide.label + '，' + slide.caption} width="1031" height="670"
+        style={{ transformOrigin: slide.focus }} draggable="false" />
+      <span>{zoomed ? <ZoomOut /> : <ZoomIn />}</span>
+    </button>
   )
 }
 
@@ -196,26 +213,29 @@ function Gallery() {
   }
 
   return (
-    <section className="panel frame" id="projects" tabIndex={-1} aria-labelledby="works-title">
-      <div className="works-title">
+    <section className="panel" id="projects" tabIndex={-1} aria-labelledby="works-title">
+      <div className="frame works-title">
         <h2 className="display" id="works-title">SELECTED WORK</h2>
-        <span>代表项目</span><small>01 — 03</small>
+        <span>代表项目</span>
       </div>
-      <div className="gallery">
+      <div className="gallery frame">
         {projects.map((project,i) => (
           <article key={project.id} className="project">
             <a id={'work-' + project.id} href={'./cases/' + project.id + '/index.html'}>
-              <div className="art"><img src={project.cover} alt="" loading="lazy" width="536" height="343" /></div>
+              <div className="art">
+                <img src={project.cover} alt="" loading="lazy" width="536" height="343" />
+                <span style={{ backgroundImage: `url(${project.views[0].image})` }} />
+              </div>
               <p className="scope"><span className="num">0{i+1}</span><span><strong>{project.role}</strong>　/　{project.scope}</span></p>
               <h3>{project.name}<ArrowUpRight /></h3>
               <p>{project.summary}</p>
             </a>
-            <button className="preview" aria-label={'界面预览 · ' + project.name} onClick={event => {
+            <button className="preview" aria-label={project.preview + ' · 界面预览 · ' + project.name} onClick={event => {
               trigger.current = event.currentTarget
               setIndex(i)
               setView(0)
               setOpened(true)
-            }}><Maximize2 />界面预览</button>
+            }}><Maximize2 />{project.preview}</button>
           </article>
         ))}
       </div>
@@ -249,8 +269,8 @@ function Gallery() {
               <a className="pill primary full-case" href={'./cases/' + active.id + '/index.html'}>查看完整案例 <ArrowUpRight /></a>
             </div>
             <div className="comparison">
-              <div id="snapshot" role="tabpanel" aria-labelledby={'tab-' + view}>
-                <img key={slide.image} src={slide.image} alt={slide.label + '，' + slide.caption} width="1031" height="670" draggable="false" />
+              <div id="snapshot" data-project={active.id} role="tabpanel" aria-labelledby={'tab-' + view}>
+                <Snapshot key={slide.image} slide={slide} />
               </div>
               <div className="compare-bar">
                 <div role="tablist" aria-label="切换界面">
@@ -304,16 +324,17 @@ function Home() {
               <path pathLength="1" d="M584 267C590 243 700 241 710 266" />
               <path pathLength="1" d="M598 472L602 401Q602 395 610 395L675 390Q683 390 683 398L682 472Q682 481 674 481L601 486Q594 486 594 478" />
             </svg>
-            <Vortex />
+            <div className="filaments" aria-hidden="true" />
           </div>
+          <ProjectFan projects={projects} />
         </div>
         <div className="frame hero-text">
           <p className="kicker">UI/UX DESIGN <i /> 2026</p>
           <h1 id="direction" className="display">PORTFOLIO</h1>
-          <p className="role"><strong>富士康 <em>UI 设计主管</em></strong><i />企业产品体验设计与设计管理</p>
+          <p className="role"><strong>富士康 <em>UI 设计主管</em></strong><i />带队设计跨端产品，服务制造一线</p>
           <div className="actions">
-            <a className="pill primary" href="#projects">查看代表作 <ArrowDownRight /></a>
-            <a href="#resume">查看简历 <ArrowUpRight /></a>
+            <a className="pill primary" href="#projects">查看 {projects.length} 个案例 <ArrowDownRight /></a>
+            <a href="#resume">个人简历 <ArrowUpRight /></a>
           </div>
         </div>
       </section>
@@ -341,7 +362,7 @@ const careerTimeline = [
     period: '2021.06 — 至今',
     org: '富士康集团 A事业群 IT',
     role: 'UI 设计主管',
-    tasks: ['负责制造业 IT 产品体验与项目推进', '承担方案评审与设计规范建设', '协同跨职能团队覆盖研究、交互与视觉流程', '沉淀组件、模板与设计审查机制'],
+    tasks: ['带领团队负责制造业数字产品的交互与视觉设计', '与业务和研发梳理跨岗位流程', '用原型验证关键操作与异常分支', '主持设计评审并维护组件及模板规范'],
   },
 ] as const
 
@@ -422,7 +443,7 @@ function Resume() {
         <p className="kicker">RÉSUMÉ</p>
         <h1>张海涛</h1>
         <h3>富士康集团 · UI 设计主管</h3>
-        <p>深圳　/　企业产品体验设计与设计管理</p>
+        <p>深圳　/　制造业数字产品与跨端体验设计</p>
         <div className="direct">
           <a href={'mailto:' + email}><Mail />{email}</a>
           <a href={'tel:' + phone}><Phone />177 5915 3261</a>
@@ -499,7 +520,7 @@ function Contact() {
       <div className="frame contact-copy">
         <p className="kicker">CONTACT</p>
         <h2 id="contact-title" className="display">LET’S TALK</h2>
-        <p className="contact-role"><b>张海涛</b>深圳　/　企业产品体验设计与设计管理</p>
+        <p className="contact-role"><b>张海涛</b>深圳　/　制造业数字产品与跨端体验设计</p>
         <a className="email" ref={address} href={'mailto:' + email}>{email} <ArrowUpRight /></a>
         <a className="phone" href={'tel:' + phone}>177 5915 3261</a>
         <div className="actions">

@@ -4,7 +4,7 @@ import { basename, extname, join, relative } from 'node:path'
 
 const root = process.cwd()
 const distDir = join(root, 'dist')
-const sourceFiles = ['App.tsx', 'Vortex.tsx', 'Optics.ts', 'index.css'].map((name) => join(root, 'src', name))
+const sourceFiles = ['App.tsx', 'ProjectFan.tsx', 'index.css'].map((name) => join(root, 'src', name))
 
 function walk(directory) {
   return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
@@ -69,7 +69,7 @@ const sceneMediaBudgets = [
   ['showcase/arm.webp', 400 * 1024],
   ['showcase/key.webp', 240 * 1024],
   ['showcase/workspace.webp', 160 * 1024],
-  ...['system', 'factory', 'mobile', 'grid-8', 'grid-6', 'headset', 'order', 'schedule', 'location', 'check-in']
+  ...['silk', 'system', 'factory', 'mobile', 'grid-8', 'grid-6', 'headset', 'order', 'schedule', 'location', 'check-in']
     .map(name => ['showcase/' + name + '.webp', 150 * 1024]),
 ]
 console.log('- Portfolio scene budgets:')
